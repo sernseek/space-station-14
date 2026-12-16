@@ -430,7 +430,7 @@ ent-CarrotPlants = 胡萝卜
 ent-CartridgeImpactBolt = 冲击弹
     .desc = 栓动武器使用的标准无壳爆炸弹药。
 
-ent-CentCommSectoralConsoleFilled = 功能设备
+ent-CentCommSectoralConsoleFilled = 中央指挥部区域控制台
     .desc = 用这个可以同时把所有空间站的舰长烦个遍。
 
 ent-CentcommComputerCommsFilled = 中央指挥部通讯计算机
@@ -903,25 +903,25 @@ ent-ComputerCombustionTurbineFlatpack = 燃烧涡轮控制计算机平板包装
 ent-ComputerCommsBreakingNews = 突发新闻控制台
     .desc = 记者用来发布全站突发新闻公告的计算机。
 
-ent-ComputerCommsCargoFilled = 货运 通讯控制台
+ent-ComputerCommsCargoFilled = 货运通讯控制台
     .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
-ent-ComputerCommsEngineeringFilled = 工程 通讯控制台
+ent-ComputerCommsEngineeringFilled = 工程通讯控制台
     .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
 ent-ComputerCommsFilled = 通讯控制台
     .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
-ent-ComputerCommsMedicalFilled = 医疗 通讯控制台
+ent-ComputerCommsMedicalFilled = 医疗通讯控制台
     .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
-ent-ComputerCommsScienceFilled = 科研 通讯控制台
+ent-ComputerCommsScienceFilled = 科研通讯控制台
     .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
-ent-ComputerCommsSecurityFilled = 安保 通讯控制台
+ent-ComputerCommsSecurityFilled = 安保通讯控制台
     .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
-ent-ComputerCommsServiceFilled = 服务 通讯控制台
+ent-ComputerCommsServiceFilled = 服务通讯控制台
     .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
 ent-ComputerSurveillanceWirelessMedTakCameraMonitor = MedTak 摄像头监视器
@@ -2379,7 +2379,7 @@ ent-PoppyPlants = 罂粟
 ent-PortableATM = 便携式ATM
     .desc = 人质谈判从未如此轻松！
 
-ent-PosterLegitLawPoster = 标识装饰
+ent-PosterLegitLawPoster = 法律咨询广告
     .desc = 一张宣传同名律师事务所“屠夫 A. Hemmel”的海报，非常适合打赢谋杀官司！
 
 ent-PosterLegitNeverTooDead = 永远不算死透！
@@ -2652,7 +2652,7 @@ ent-SignDrone = 无人机标志牌
 ent-SnapshotPhotograph = 照片
     .desc = 一张照片，拍的是某人觉得值得记住的东西。
 
-ent-SolgovComputerCommsFilled = 功能设备
+ent-SolgovComputerCommsFilled = SolGov 通讯计算机
     .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
 ent-SolutionOrganBrain = 溶液
@@ -2936,7 +2936,7 @@ ent-WeaponPistolPDW9 = PDW-9 泰瑟手枪
 ent-WeaponPistolPDW9TaserBorg = PDW-9 内置泰瑟
     .desc = 直接集成在安保赛博格底盘中的自充电 PDW-9 泰瑟。致命模式需要红色警戒或更高等级。
 
-ent-WeaponPistolStechkinAPS = APS 武器
+ent-WeaponPistolStechkinAPS = 斯捷奇金 APS
     .desc = 配发给 SNKVD 精英和高官的高品质枪械。一半是手枪，一半是结案陈词。使用 .40 弹药。
 
 ent-WeaponRegulator = 调校者
@@ -2948,7 +2948,7 @@ ent-WeaponRifleBolt = 栓动步枪
 ent-WeaponRifleIK60 = IK-60 激光卡宾枪
     .desc = 一种短小紧凑、形似步枪的卡宾枪，更依赖电池供能的弹药，而非内置电池。纳米传讯太空部队在战斗行动中使用。
 
-ent-WeaponRifleLr30 = 30 武器
+ent-WeaponRifleLr30 = LR-30 能量卡宾枪
     .desc = 带有致命模式的能量卡宾枪。
 
 ent-WeaponRifleVerdict = 裁决
@@ -2958,7 +2958,7 @@ ent-WeaponRifleVerdict = 裁决
 ent-WeaponSPKA = SPKA
     .desc = 在近距离连发一轮低伤害的动能弹。
 
-ent-WeaponSniperEnergy = 武器“LWAP”
+ent-WeaponSniperEnergy = LWAP 能量狙击枪
 
 ent-WeaponSubMachineGunEnergy = 原型 5X 能量枪
     .desc = 独一无二的原型能量冲锋枪。它能提供高能火力，并拥有强大的自充能能力。
@@ -2976,7 +2976,7 @@ ent-WorldPeaPlants = 世界豆藤
 ent-XenoArtifactTurret = 效果
     .desc = 强制释放物质
 
-ent-XenoTailSpear = xen'kara 之尾
+ent-XenoTailSpear = 泽恩卡拉之尾
     .desc = 你可靠的小尾巴。锋利，很适合用来捅东西！
 
 ent-XenoborgiClearCollarPDA = 异种赛博格透明项圈
@@ -3041,9 +3041,9 @@ ent-ClothingShoesHighheelBootsFilled = 高跟靴
 ent-DoorElectronicsSalvageMining = 门控电子元件
     .desc = 用于门和气闸门的电子板。
 
-ent-Grenade20mmGas = 物品
+ent-Grenade20mmGas = 剪刀
 
-ent-Grenade20mmStinger = 物品
+ent-Grenade20mmStinger = 剪刀
 
 ent-HandheldStationMap = 空间站地图
     .desc = 显示当前空间站的布局图。

@@ -183,13 +183,13 @@ ent-Magic9Ball = 魔法九号球
     .desc = 一座无尽的智慧源泉……现在内置扬声器了！
 
 
-ent-PersonalAI = 个人 AI 设备
+ent-PersonalAI = 个人AI设备
     .desc = 你的电子伙伴，相伴乐趣多！
 
-ent-SyndicatePersonalAI = 辛迪加个人 AI 设备
+ent-SyndicatePersonalAI = 辛迪加个人AI设备
     .desc = 你的辛迪加好伙伴，陪你玩得开心！
 
-ent-GoldenPersonalAI = 黄金个人 AI 设备
+ent-GoldenPersonalAI = 金色个人AI设备
     .desc = 你的电子伙伴，乐趣无穷！特别黄金版！
 
 ent-PotatoAI = 土豆人工智能
@@ -659,10 +659,10 @@ ent-ScrapMedkit = 断裂的医疗箱
 ent-ScrapMopBucket = 半个拖把桶
     .desc = 灰潮分子会死，清洁工永存。
 
-ent-ScrapPAI = 个人 AI 设备
+ent-ScrapPAI = 个人AI设备
     .desc = 一个小伙伴！你还在里面吗？喂？小伙伴？？？
 
-ent-ScrapPAIGold = 镀金个人 AI 设备
+ent-ScrapPAIGold = 鎏金个人 AI 设备
     .desc = 哇！真是万里挑一的发现！这玩意儿能值一大笔钱……前提是它状况完好。
 
 ent-ScrapTube = 破碎样本管

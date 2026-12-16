@@ -136,7 +136,7 @@ ent-ClothingHeadHatCatEars = 猫耳朵
 ent-ActionBecomeValid = 变为有效猎物
     .desc = *注意到你的击杀标记* owo 这是什么？
 
-ent-ClothingHeadHatDogEars = doggy耳朵
+ent-ClothingHeadHatDogEars = 狗狗耳朵
     .desc = 只给乖狗狗戴。
 
 ent-ClothingHeadHatSquid = 小鱿鱿帽
@@ -322,7 +322,7 @@ ent-ClothingMaskBreath = 呼吸面罩
 ent-ClothingMaskClownBase = 小丑假发与面具
     .desc = 真正恶作剧者的面部行头。小丑要是没了假发和面具，可就不完整了。
 
-ent-ClothingMaskClownBanana = banana小丑假发与面具
+ent-ClothingMaskClownBanana = 香蕉小丑假发和面具
     .desc = 真正恶作剧者的面部行头。小丑要是没了假发和面具，可就不完整了。
 
 ent-ClothingMaskClownSecurity = 安保小丑假发与面具
@@ -355,7 +355,7 @@ ent-ClothingMaskGasMerc = 雇佣兵防毒面具
 ent-ClothingMaskGasERT = ert防毒面具
     .desc = 应急响应队精锐小队的防毒面具。
 
-ent-ClothingMaskGasDeathSquad = ntsf防毒面具
+ent-ClothingMaskGasDeathSquad = NTSF 防毒面具
     .desc = 为NT最精锐小队打造的独特防毒面具。
 
 ent-ClothingMaskRat = 老鼠面具
@@ -400,7 +400,7 @@ ent-ClothingMaskScaredMime = 惊恐哑剧面具
 ent-ClothingMaskMimeSecurity = 安保哑剧面具
     .desc = 你有权保持沉默。
 
-ent-ClothingMaskItalianMoustache = 意大利moustache
+ent-ClothingMaskItalianMoustache = 意大利式胡须
     .desc = 由正宗意大利八字胡须制成。让佩戴者忍不住疯狂地比划手势。
 
 ent-ClothingMaskNinja = 忍者面具
@@ -442,10 +442,10 @@ ent-TowelColorOrange = 橙色毛巾
 ent-TowelColorBlack = 黑色毛巾
     .desc = 想在这里活下来，你得知道你的毛巾在哪儿。
 
-ent-TowelColorNT = 纳米传讯brand毛巾
+ent-TowelColorNT = 纳米传讯牌毛巾
     .desc = 想在这里活下来，你得知道你的毛巾在哪儿。
 
-ent-TowelColorCentcom = centcom毛巾
+ent-TowelColorCentcom = 中央指挥部毛巾
     .desc = 想在这里活下来，你得知道你的毛巾在哪儿。
 
 ent-TowelColorSyndicate = 辛迪加毛巾
@@ -475,13 +475,13 @@ ent-ClothingNeckCloakQm = 军需官的斗篷
 ent-ClothingNeckCloakHop = 人事主管的斗篷
     .desc = 一件蓝色披风，红色肩部与金色纽扣，证明你是站上任何气闸门的守门人。
 
-ent-ClothingNeckCloakHerald = herald的斗篷
+ent-ClothingNeckCloakHerald = 传令官斗篷
     .desc = 一件看起来邪恶的红色披风，肩部带有尖刺。
 
 ent-ClothingNeckCloakNanotrasen = 纳米传讯斗篷
     .desc = 一件庄重的蓝色披风，代表纳米传讯。
 
-ent-ClothingNeckCloakCapFormal = 舰长的formal斗篷
+ent-ClothingNeckCloakCapFormal = 舰长礼仪斗篷
     .desc = 一件华丽而装饰繁复的斗篷，适合特殊场合。
 
 ent-ClothingNeckCloakAdmin = weh斗篷
@@ -496,7 +496,7 @@ ent-ClothingNeckCloakTrans = 吸血鬼斗篷
 ent-ClothingNeckCloakGoliathCloak = 歌利亚斗篷
     .desc = 这件披风由遥远星球上坚韧动物的皮制成，不过它的防护价值已随岁月流逝而衰退。
 
-ent-ClothingNeckCloakHonk = honk斗篷
+ent-ClothingNeckCloakHonk = 呵叫斗篷
     .desc = 一件常由呵叫之母某个教派成员穿着的披风。
 
 ent-ClothingNeckCloakPirateCap = 海盗舰长斗篷
@@ -520,7 +520,7 @@ ent-ClothingNeckCloakAroace = aero飞行员的斗篷
 ent-ClothingNeckCloakBi = 剧毒斗篷
     .desc = 紫色清楚表明你有毒。
 
-ent-ClothingNeckCloakIntersex = cyclops斗篷
+ent-ClothingNeckCloakIntersex = 独眼巨人斗篷
     .desc = 这件披风上的圆圈代表独眼巨人的眼睛。
 
 ent-ClothingNeckCloakLesbian = 诗人斗篷
@@ -529,7 +529,7 @@ ent-ClothingNeckCloakLesbian = 诗人斗篷
 ent-ClothingNeckCloakGay = 骄傲斗篷
     .desc = 这件披风在纳米传讯营销办公室里备受追捧。
 
-ent-ClothingNeckCloakEnby = 宝藏hunter斗篷
+ent-ClothingNeckCloakEnby = 寻宝猎人斗篷
     .desc = 这件披风曾属于一个贪婪的寻宝者。
 
 ent-ClothingNeckCloakPan = 厨师的斗篷
@@ -585,7 +585,7 @@ ent-ClothingNeckAllyPin = 异性恋盟友胸针
 ent-ClothingNeckAromanticPin = 无浪漫倾向胸针
     .desc = 做无浪漫倾向者，干坏事。
 
-ent-ClothingNeckAroacePin = aroace胸针
+ent-ClothingNeckAroacePin = 无浪漫无性恋徽章
     .desc = 做无浪漫无性恋者，干坏事。
 
 ent-ClothingNeckAsexualPin = 无性恋胸针
@@ -615,10 +615,10 @@ ent-ClothingNeckPluralPin = 多意识体胸针
 ent-ClothingNeckOmnisexualPin = 全性恋胸针
     .desc = 做全性恋，犯点罪。
 
-ent-ClothingNeckGenderqueerPin = genderqueer胸针
+ent-ClothingNeckGenderqueerPin = 性别酷儿徽章
     .desc = 去犯罪，搞性别。
 
-ent-ClothingNeckGenderfluidPin = genderfluid胸针
+ent-ClothingNeckGenderfluidPin = 性别流动徽章
     .desc = 性别流动，随心而变。
 
 ent-ClothingNeckTransPin = 跨性别胸针
@@ -627,7 +627,7 @@ ent-ClothingNeckTransPin = 跨性别胸针
 ent-ClothingNeckAutismPin = 神经多样性胸针
     .desc = 做神经多样性者，干坏事。
 
-ent-ClothingNeckGoldAutismPin = autism胸针
+ent-ClothingNeckGoldAutismPin = 自闭症徽章
     .desc = 自闭一点，犯点罪。
 
 ent-SprayFlowerPin = 花朵胸针
@@ -675,7 +675,7 @@ ent-ClothingNeckScarfStripedAce = 条纹无性恋围巾
 ent-ClothingNeckScarfStripedAro = 条纹无浪漫倾向围巾
     .desc = 一条时尚的条纹无浪漫倾向围巾。对于有敏锐时尚感的人，以及那些脖子受不了冷风的人来说，都是完美的冬季配饰。
 
-ent-ClothingNeckScarfStripedAroace = 条纹aroace围巾
+ent-ClothingNeckScarfStripedAroace = 条纹无浪漫无性恋围巾
     .desc = 一条时尚的条纹无浪漫无性恋围巾。对于有敏锐时尚感的人，以及那些脖子受不了冷风的人来说，都是完美的冬季配饰。
 
 ent-ClothingNeckScarfStripedBiSexual = 条纹双性恋围巾
@@ -699,7 +699,7 @@ ent-ClothingNeckScarfStripedNonBinary = 条纹非二元围巾
 ent-ClothingNeckScarfStripedRainbow = 彩虹围巾
     .desc = 一条时尚的彩虹围巾。对于那些时尚嗅觉敏锐的人，以及那些只是受不了脖子被冷风吹的人来说，是完美的冬季配饰。
 
-ent-ClothingNeckScarfStripedTrans = 条纹trans围巾
+ent-ClothingNeckScarfStripedTrans = 条纹跨性别围巾
     .desc = 一条时尚的跨性别条纹围巾。对于那些时尚嗅觉敏锐的人，以及那些只是受不了脖子被冷风吹的人来说，是完美的冬季配饰。
 
 ent-ClothingNeckScarfStripedLesbianLong = 长条纹围巾（培根款）
@@ -771,13 +771,13 @@ ent-ClothingOuterArmorMagusblue = 蓝色术士护甲
 ent-ClothingOuterArmorMagusred = 红色术士护甲
     .desc = 一套红色装甲服，提供良好的防护。
 
-ent-ClothingOuterArmorChangeling = chitinous护甲
+ent-ClothingOuterArmorChangeling = 几丁质护甲
     .desc = 将拟形怪的身体膨胀成一团吞噬一切的几丁质护甲。
 
 ent-ClothingOuterArmorBone = 骨质护甲
     .desc = 像第二层皮肤一样贴在你身上。
 
-ent-ClothingOuterArmorPodWars = ironcladII护甲
+ent-ClothingOuterArmorPodWars = 铁甲 II 护甲
     .desc = 一套改作他用的铁甲II型护甲，荚舱战争的遗物。
 
 ent-CardArmour = 纸板装甲
@@ -816,13 +816,13 @@ ent-ClothingOuterCoatDetective = 侦探装甲风衣
 ent-ClothingOuterCoatDetectiveLoadoutGrey = 黑色电影风装甲风衣
     .desc = 啊，你那件可靠的外套。上面有几处裂口，反倒显得更有年代感。至少，当你发现修补它要花掉你 200 spesos 时，你是这么对自己说的。
 
-ent-ClothingOuterCoatGentle = gentle外套
+ent-ClothingOuterCoatGentle = 优雅大衣
     .desc = 一件温柔的外套，适合温柔的男士——或女士。
 
 ent-ClothingOuterCoatHoSTrench = 安保主管的装甲风衣
     .desc = 一件用特殊合金强化过的大衣，为气场威严的人增添额外防护与风度。
 
-ent-ClothingOuterCoatJensen = jensen外套
+ent-ClothingOuterCoatJensen = 詹森大衣
     .desc = 一件 jensen 外套。
 
 ent-ClothingOuterCoatTrench = 风衣
@@ -876,7 +876,7 @@ ent-ClothingOuterCoatRD = 研究主管实验服
 ent-ClothingOuterCoatRDOpened = 研究主管实验服
     .desc = 采用顶尖技术编织而成，这件实验服能像实验型硬质宇航服那样帮助抵御辐射。
 
-ent-ClothingOuterCoatPirate = 海盗garb
+ent-ClothingOuterCoatPirate = 海盗装束
     .desc = 呀哈。
 
 ent-ClothingOuterCoatWarden = 典狱长的armoredjacket
@@ -903,7 +903,7 @@ ent-ClothingOuterCoatSyndieCap = 辛迪加的外套
 ent-ClothingOuterCoatSyndieCapArmored = 辛迪加的装甲外套
     .desc = 辛迪加的装甲外套由耐用面料制成，上面带有镀金纹样。
 
-ent-ClothingOuterCoatAMG = armored医疗gown
+ent-ClothingOuterCoatAMG = 装甲医疗长袍
     .desc = 医疗长袍的变体，融入了防弹背心的元素，看起来很奇怪，但你的心脏受到了保护。
 
 ent-ClothingOuterCoatLabSeniorResearcher = 资深研究员实验服
@@ -918,7 +918,7 @@ ent-ClothingOuterCoatLabSeniorPhysician = 资深医师实验服
 ent-ClothingOuterCoatLabSeniorPhysicianOpened = 资深医师实验服
     .desc = 一件能防护轻微化学品飞溅的实验服。有浅蓝色袖子和橙色腰部饰边。
 
-ent-ClothingOuterCoatSpaceAsshole = 外套of太空asshole
+ent-ClothingOuterCoatSpaceAsshole = 太空混蛋大衣
     .desc = 而他，就站在那里……
 
 ent-ClothingOuterCoatExpensive = 昂贵外套
@@ -927,7 +927,7 @@ ent-ClothingOuterCoatExpensive = 昂贵外套
 ent-ClothingOuterCoatExpensiveOpened = 昂贵外套
     .desc = 一件非常蓬松的粉色外套，用非常昂贵的毛皮做成（显然）。
 
-ent-ClothingOuterHardsuitAtmos = atmos硬装宇航服
+ent-ClothingOuterHardsuitAtmos = 大气硬质宇航服
     .desc = 一套特殊的硬装宇航服，能防护危险的低压环境。具备隔热层。
 
 ent-ClothingOuterHardsuitEngineering = 工程硬装宇航服
@@ -963,7 +963,7 @@ ent-ClothingOuterHardsuitEngineeringWhite = 工程主管的硬装宇航服
 ent-ClothingOuterHardsuitMedical = 医疗主管的硬装宇航服
     .desc = 一套特殊的硬装宇航服，能防护危险的低压环境。采用轻质材料制造，便于活动。
 
-ent-ClothingOuterHardsuitRd = 实验型research硬装宇航服
+ent-ClothingOuterHardsuitRd = 实验性研究太空服
     .desc = 一件特殊防护服，可抵御危险的低压环境。额外加装了一层装甲。
 
 ent-ClothingOuterHardsuitSecurityRed = 安保主管的硬装宇航服
@@ -978,7 +978,7 @@ ent-ClothingOuterHardsuitSyndieMedic = 血红色医疗人员硬装宇航服
 ent-ClothingOuterHardsuitSyndieElite = 辛迪加精英硬装宇航服
     .desc = 血红色硬服的精英版，提升了防辐射与防火性能。归 Gorlex 掠夺者所有。
 
-ent-ClothingOuterHardsuitSyndieCommander = 辛迪加commander硬装宇航服
+ent-ClothingOuterHardsuitSyndieCommander = 辛迪加指挥官太空服
     .desc = 血红色硬服的强化版，专为辛迪加特工小队指挥官打造。为应对致命的前线交火，其装甲得到了显著提升。
 
 ent-ClothingOuterHardsuitJuggernaut = cybersunjuggernaut服
@@ -990,7 +990,7 @@ ent-ClothingOuterHardsuitWizard = 巫师硬装宇航服
 ent-ClothingOuterHardsuitLing = 有机宇航服
     .desc = 一块适用于太空的生物质，由耐压、耐温组织构成。
 
-ent-ClothingOuterHardsuitPirateEVA = deep太空舱外服
+ent-ClothingOuterHardsuitPirateEVA = 深空 EVA 太空服
     .desc = 一件重型太空服，为深空冷酷严苛的现实提供一些基础防护。
 
 ent-ClothingOuterHardsuitPirateCap = 海盗舰长的硬装宇航服

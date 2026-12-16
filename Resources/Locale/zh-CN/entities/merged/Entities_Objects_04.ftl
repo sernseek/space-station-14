@@ -235,7 +235,7 @@ ent-GeigerCounter = 盖革计数器
 ent-Holoprojector = 全息标牌投影仪
     .desc = 一台方便好用的全息投影仪，会显示清洁警示牌。
 
-ent-HoloprojectorBorg = 全息标牌投影仪
+ent-HoloprojectorBorg = 全息标志投影仪
     .desc = 供清洁赛博格使用的改装全息标牌投影仪，能够自动充能。
 
 ent-HoloprojectorClownBorg = 全息蕉皮投影仪

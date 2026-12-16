@@ -936,7 +936,7 @@ ent-OrganReptilianStomach = 蜥蜴人胃
 ent-OrganVulpkaninHeart = 伏尔卡宁心脏
     .desc = 一台恶心地过度亢奋的泵，用来维持事物的活性。
 
-ent-PartVirtual = 物品
+ent-PartVirtual = 剪刀
 
 ent-PianoInstrument = 钢琴
     .desc = 现在就弹《Needles》钢琴曲。

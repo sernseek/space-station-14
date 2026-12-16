@@ -34,7 +34,7 @@ ent-FoodSnackMREBrownieOpen = 布朗尼
 ent-FoodSnackSwirlLollipop = 漩涡棒棒糖
     .desc = 由高浓度纯糖制成的漩涡圆盘。现在谁才是游乐场里最大的小孩？
 
-ent-FoodPacketBoritosTrash = Boritos 包装袋
+ent-FoodPacketBoritosTrash = Boritos 薯片袋
     .desc = 这是垃圾。
 
 ent-FoodPacketCnDsTrash = C&Ds 包装袋
@@ -705,7 +705,7 @@ ent-OreProcessorMachineCircuitboard = 矿石处理机 机器主板
 
 ent-OreProcessorIndustrialMachineCircuitboard = 工业 矿石处理机 机器主板
 
-ent-SheetifierMachineCircuitboard = sheet-meister 2000 机器主板
+ent-SheetifierMachineCircuitboard = 板材大师 2000 机器电路板
 
 ent-MicrowaveMachineCircuitboard = 微波炉 机器主板
 

@@ -361,7 +361,7 @@ ent-CrateCybersunJuggernautBundle = 赛博之日无畏战士套装
 ent-CrateSyndicateSuperSurplusBundle = 辛迪加超级剩余物资箱
     .desc = 内含价值 125 遥晶的完全随机辛迪加物品。
 
-ent-BriefcaseWeaponHushpupFilled = Hushpup 安全武器箱
+ent-BriefcaseWeaponHushpupFilled = 安全 Hushpup 手提箱
     .desc = 对有志成为雇佣兵的人来说相当实用，无论你是在为公司、为国家还是为别的什么势力而战。或者只是想打一份超大的煎蛋卷。
 
 ent-BriefcaseWeaponC20Filled = C-20r 安全武器箱

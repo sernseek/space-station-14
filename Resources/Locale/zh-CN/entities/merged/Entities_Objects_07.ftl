@@ -274,7 +274,7 @@ ent-OatSeeds = 燕麦种子包
 
 ent-BananaSeeds = 包香蕉籽
 
-ent-MimanaSeeds = 一包 mimana 种子
+ent-MimanaSeeds = 一包米玛娜种子
 
 ent-CarrotSeeds = 胡萝卜种子包
 
@@ -420,9 +420,9 @@ ent-BluePumpkinSeeds = 蓝色南瓜籽包
 
 ent-CottonSeeds = 包棉籽
 
-ent-PyrottonSeeds = 一包 Pyrotton 种子
+ent-PyrottonSeeds = 一包火棉种子
 
-ent-RealCapfruitSeeds = 一包Capfruit种子
+ent-RealCapfruitSeeds = 一包帽果种子
     .desc = 是真的还是假的？
 
 ent-CherrySeeds = 包樱桃籽
@@ -680,7 +680,7 @@ ent-HandheldHealthAnalyzer = 健康分析仪
 ent-Hypospray = 下喷
     .desc = 一种无菌注射器，用于向患者快速给药。
 
-ent-SyndiHypo = Gorlex 注射器
+ent-SyndiHypo = Gorlex 无针注射器
     .desc = 用于快速给药的无菌注射器。 Cyber​​sun 根据 NanoTrasen 设计进行逆向工程，为 Gorlex Marauders 的医护兵限量生产这些产品。
 
 ent-BorgHypo = 博吉波

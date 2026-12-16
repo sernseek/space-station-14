@@ -555,7 +555,7 @@ ent-MobCargorilla = 货运猩猩
 ent-BaseMobBluespaceHarvester = 蓝空间生物
     .desc = 来自蓝空间彼端的恐怖实体。
 
-ent-MobBluespaceHarvesterMiGo = 生物
+ent-MobBluespaceHarvesterMiGo = 蓝空间异虫
     .desc = 来自蓝空间深处的迅捷昆虫状生物。它行动飘忽，难以预测。
 
 ent-MobBluespaceHarvesterBlankBody = 空白躯壳

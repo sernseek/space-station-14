@@ -140,7 +140,7 @@ ent-TearGasSmokeYellow = 催泪瓦斯
 
 ent-EffectThermalVisionRevenant = 热成像视觉
 
-ent-StatusEffectTheDarkMap = 状态效果
+ent-StatusEffectTheDarkMap = 黑暗
 
 ent-RMCStairsCorner = 楼梯
     .desc = 自火箭推进榴弹以来最伟大的发明。
@@ -274,19 +274,19 @@ ent-StairBlack = 楼梯
 ent-StairStageBlack = 楼梯
     .desc = 自火箭推进榴弹以来最伟大的发明。
 
-ent-AbyssTwo = 物品
+ent-AbyssTwo = 深渊岩
     .desc = 岩石。
 
-ent-AbyssThree = 物品
+ent-AbyssThree = 深渊岩
     .desc = 岩石。
 
-ent-AbyssFour = 物品
+ent-AbyssFour = 深渊岩
     .desc = 岩石。
 
-ent-AbyssFive = 物品
+ent-AbyssFive = 深渊岩
     .desc = 岩石。
 
-ent-AbyssRandom = 物品
+ent-AbyssRandom = 深渊岩
     .desc = 岩石。
 
 ent-DarkTile2 = 黑暗
@@ -337,76 +337,76 @@ ent-TurnstileArmory = 单向闸机
 ent-TurnstileSyndicate = 单向闸机
     .desc = 一扇机械门，允许单向通行并防止尾随。
 
-ent-BenchRedComfy = 舒适 长椅
+ent-BenchRedComfy = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchRedComfyCorner = 舒适 长椅
+ent-BenchRedComfyCorner = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchRedComfyEndLeft = 舒适 长椅
+ent-BenchRedComfyEndLeft = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchRedComfyEndRight = 舒适 长椅
+ent-BenchRedComfyEndRight = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchRedComfyMiddle = 舒适 长椅
+ent-BenchRedComfyMiddle = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchBlueComfy = 舒适 长椅
+ent-BenchBlueComfy = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchBlueComfyCorner = 舒适 长椅
+ent-BenchBlueComfyCorner = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchBlueComfyEndLeft = 舒适 长椅
+ent-BenchBlueComfyEndLeft = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchBlueComfyEndRight = 舒适 长椅
+ent-BenchBlueComfyEndRight = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchBlueComfyMiddle = 舒适 长椅
+ent-BenchBlueComfyMiddle = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchGrayComfy = 舒适 长椅
+ent-BenchGrayComfy = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchGrayComfyCorner = 舒适 长椅
+ent-BenchGrayComfyCorner = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchGrayComfyEndLeft = 舒适 长椅
+ent-BenchGrayComfyEndLeft = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchGrayComfyEndRight = 舒适 长椅
+ent-BenchGrayComfyEndRight = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchGrayComfyMiddle = 舒适 长椅
+ent-BenchGrayComfyMiddle = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchGreenComfy = 舒适 长椅
+ent-BenchGreenComfy = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchGreenComfyCorner = 舒适 长椅
+ent-BenchGreenComfyCorner = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchGreenComfyEndLeft = 舒适 长椅
+ent-BenchGreenComfyEndLeft = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchGreenComfyEndRight = 舒适 长椅
+ent-BenchGreenComfyEndRight = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-BenchGreenComfyMiddle = 舒适 长椅
+ent-BenchGreenComfyMiddle = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
-ent-DresserBox = 衣柜
+ent-DresserBox = 梳妆台
     .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
-ent-DresserRound = 衣柜
+ent-DresserRound = 梳妆台
     .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
-ent-DresserBoxFilled = 衣柜
+ent-DresserBoxFilled = 梳妆台
     .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
-ent-DresserRoundFilled = 衣柜
+ent-DresserRoundFilled = 梳妆台
     .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-FancyWardrobeFilled = 衣柜
@@ -460,7 +460,7 @@ ent-AlwaysPoweredLightBlackLight = 灯
 ent-CoffeeDispenser = 咖啡分配器
     .desc = 一台提供多种咖啡和茶的饮料分配器，带有一个容器填充槽。
 
-ent-MachineDarkBreacherPowered = 功能设备
+ent-MachineDarkBreacherPowered = 黑暗突破者
     .desc = 通往黑暗的传送门……
 
 ent-HolopadServiceLawyer = 全息通讯板
@@ -556,22 +556,22 @@ ent-VendingMachineMedicalBaseEmpty = 纳米医疗民用型
 ent-VendingMachineMedicalEmpty = 纳米医疗加强版
     .desc = 这是一台医疗药品售货机。仅限天然化学物质！
 
-ent-VendingMachineMedicalBaseSyndicateEmpty = 功能设备
+ent-VendingMachineMedicalBaseSyndicateEmpty = Interdyne 商用医疗售货机
     .desc = 这是一台由 Interdyne 制药公司出品的医疗药品售货机。为了人类的健康。
 
-ent-VendingMachineMedicalSyndicateEmpty = 功能设备
+ent-VendingMachineMedicalSyndicateEmpty = Interdyne 企业型医疗售货机
     .desc = 这是一台由 Interdyne 制药公司出品的医疗药品售货机。为了人类的健康。
 
-ent-VendingMachineMedicalBaseDeforestEmpty = 功能设备
+ent-VendingMachineMedicalBaseDeforestEmpty = DeForest 行星型医疗售货机
     .desc = 这是 DeForest Medical 出品的医疗药品售货机。触及天空的健康。
 
-ent-VendingMachineMedicalDeforestEmpty = 功能设备
+ent-VendingMachineMedicalDeforestEmpty = DeForest 星际型医疗售货机
     .desc = 这是 DeForest Medical 出品的医疗药品售货机。触及天空的健康。
 
-ent-VendingMachineMedicalBaseGoldEmpty = 功能设备
+ent-VendingMachineMedicalBaseGoldEmpty = NanoMed 民用黄金版
     .desc = 你能在此刻来到这儿——更准确地说，来到这台 NanoMed GOLD 前——这本身就堪称奇迹。这让我欣喜若狂。
 
-ent-VendingMachineMedicalGoldEmpty = GOLD 功能设备
+ent-VendingMachineMedicalGoldEmpty = NanoMed Plus 黄金版
     .desc = 你能在此刻来到这儿——更准确地说，来到这台 NanoMed GOLD 前——这本身就堪称奇迹。这让我欣喜若狂。
 
 ent-VendingMachineNutriEmpty = 营养至上
@@ -715,55 +715,55 @@ ent-VendingMachineWallMedicalCivilianEmpty = NanoMed 创可贴
 ent-VendingMachineWallMedicalEmpty = 纳米医疗壁挂机
     .desc = 壁挂式医疗设备供应机。只用天然化学品！
 
-ent-VendingMachineWallMedicalCivilianSyndicateEmpty = 功能设备
+ent-VendingMachineWallMedicalCivilianSyndicateEmpty = Interdyne 商用生命援助售货机
     .desc = 这是一台由 Interdyne 制药公司出品的壁挂式医疗设备售货机。为了人类的健康。
 
-ent-VendingMachineWallMedicalSyndicateEmpty = 功能设备
+ent-VendingMachineWallMedicalSyndicateEmpty = Interdyne 企业型生命援助售货机
     .desc = 这是一台由 Interdyne 制药公司出品的壁挂式医疗设备售货机。为了人类的健康。
 
-ent-VendingMachineWallMedicalCivilianDeforestEmpty = 功能设备
+ent-VendingMachineWallMedicalCivilianDeforestEmpty = DeForest 行星型壁挂医疗售货机
     .desc = 这是一台由 DeForest 医疗公司出品的壁挂式医疗设备售货机。健康，直抵苍穹。
 
-ent-VendingMachineWallMedicalDeforestEmpty = 功能设备
+ent-VendingMachineWallMedicalDeforestEmpty = DeForest 星际型生命援助售货机
     .desc = 这是一台由 DeForest 医疗公司出品的壁挂式医疗设备售货机。健康，直抵苍穹。
 
-ent-VendingMachineWallMedicalCivilianGoldEmpty = GOLD 功能设备
+ent-VendingMachineWallMedicalCivilianGoldEmpty = NanoMed 黄金版创可贴售货机
     .desc = 这是一台豪华的壁挂式医疗设备售货机。它让你欣喜若狂。
 
-ent-VendingMachineWallMedicalGoldEmpty = GOLD 功能设备
+ent-VendingMachineWallMedicalGoldEmpty = NanoMed 黄金版售货机
     .desc = 这是一台豪华的壁挂式医疗设备售货机。它让你欣喜若狂。
 
-ent-VendingMachineDonkEmpty = 功能设备
+ent-VendingMachineDonkEmpty = Donk 随行售货机
     .desc = 奔波途中也能吃上热乎的！Donk 夹心饼——合法意义上的食物。
 
-ent-VendingMachineIceCreamEmpty = 功能设备
+ent-VendingMachineIceCreamEmpty = 尖叫冰淇淋售货机
     .desc = 一台装满美味冰淇淋的自动售货机。ScaryCorp 保证你其实不必尖叫什么。
 
-ent-VendingMachineLegalDrobeEmpty = 功能设备
+ent-VendingMachineLegalDrobeEmpty = 法务衣橱售货机
     .desc = 反对！这个衣柜分发法治……等等，你以前没见过这个吗？
 
-ent-VendingMachineMedicalSecurityEmpty = 功能设备
+ent-VendingMachineMedicalSecurityEmpty = NanoMed 安保型医疗售货机
     .desc = 这是一台医疗药品售货机。仅限天然化学物质！
 
 ent-APCShadekin = APC 配电箱
     .desc = 控制区域电气系统的终端。
 
-ent-SMESBlueEmpty = 物品
+ent-SMESBlueEmpty = 超高级 SMES
     .desc = 一种容量更高的超导磁储能（SMES）单元。
 
-ent-Cascad2 = 物品
+ent-Cascad2 = 级联失效
     .desc = 超物质晶体级联失控的产物。
 
-ent-Cascad3 = 物品
+ent-Cascad3 = 级联失效
     .desc = 超物质晶体级联失控的产物。
 
-ent-Cascad4 = 物品
+ent-Cascad4 = 级联失效
     .desc = 超物质晶体级联失控的产物。
 
-ent-Cascad5 = 物品
+ent-Cascad5 = 级联失效
     .desc = 超物质晶体级联失控的产物。
 
-ent-Cascad6 = 物品
+ent-Cascad6 = 级联失效
     .desc = 超物质晶体级联失控的产物。
 
 ent-WallSafe = 墙式保险箱
@@ -775,7 +775,7 @@ ent-WeaponEnergyTurretSiliconControlPanel = 哨戒炮塔控制面板
 ent-WeaponEnergyTurretSolgovControlPanel = 哨戒炮塔控制面板
     .desc = 用于远程配置已连接哨戒炮塔运行参数的壁挂式界面。
 
-ent-RetroShuttleWindowDiagonal = 结构
+ent-RetroShuttleWindowDiagonal = 复古穿梭机窗
     .desc = 别把下面的玻璃弄脏了。
 
 ent-TintedWindowTransparent = 调光窗
@@ -856,10 +856,10 @@ ent-HeliumCanisterEmpty = 氦气储气罐
 ent-AntiNobliumCanisterEmpty = 反惰气储气罐
     .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
-ent-UlnitraniumCanisterEmpty = 储物容器
+ent-UlnitraniumCanisterEmpty = Ulnitranium 气罐
     .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
-ent-ZXACanisterEmpty = 储物容器
+ent-ZXACanisterEmpty = ZXA 储气罐
     .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-LiquidOxygenCanisterBroken = 损坏的 气罐
@@ -880,13 +880,13 @@ ent-UlnitraniumCanisterBroken = 损坏的 气罐
 ent-ZXACanisterBroken = 损坏的 气罐
     .desc = 损坏的气罐。还不算毫无用处，可以拆出高品质材料。
 
-ent-LockerJanitorCC = 储物容器
+ent-LockerJanitorCC = 清洁工储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-AnomalyBanana = 异常
+ent-AnomalyBanana = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-PortalShadekin = 异常
+ent-PortalShadekin = 异常体
     .desc = 通往黑暗的传送门……
 
 ent-AnomalyCoreBanana = 异常核心
@@ -2020,10 +2020,10 @@ ent-PlumbingDuctManifoldAlt1 = 流体歧管
 ent-PlumbingDuctManifoldAlt2 = 流体歧管
     .desc = 一种歧管，用于连接所有层级的管道。
 
-ent-PlumbingFilterFlipped = 管路 过滤器
+ent-PlumbingFilterFlipped = 管道过滤器
     .desc = 从管道网络中过滤最多 10 种特定试剂。被过滤的试剂送往侧边出口，其余试剂则直接通过。
 
-ent-ComputerSurveillanceCameraMonitorDesktopIsolatedNetwork = 功能设备
+ent-ComputerSurveillanceCameraMonitorDesktopIsolatedNetwork = 摄像头监视器
     .desc = 一台监控摄像头监视器。你正看着他们。大概吧。
 
 ent-FaxMachineCargo = 长程传真机
@@ -2239,13 +2239,13 @@ ent-AirlockCourtroomGlassLocked = 玻璃气闸门
 ent-AirlockAttorneyGlassLocked = 玻璃气闸门
     .desc = 它会开，会关，还可能把你压扁。
 
-ent-AirlockXenoborgGlassLocked = 结构
+ent-AirlockXenoborgGlassLocked = 异形赛博格玻璃气闸门
     .desc = 它会开，会关，还可能把你压扁。
 
-ent-AirlockHatchPirateLocked = 结构
+ent-AirlockHatchPirateLocked = 气密舱口
     .desc = 它会开，会关，还可能把你压扁。
 
-ent-AirlockHatchSyndicatePirateLocked = 结构
+ent-AirlockHatchSyndicatePirateLocked = 气密舱口
     .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSyndicateGlassPirateLocked = 玻璃气闸门
@@ -2257,7 +2257,7 @@ ent-AirlockBrigmedGlassLocked = 玻璃气闸门
 ent-AirlockBrigmedParaGlassLocked = 玻璃气闸门
     .desc = 它会开，会关，还可能把你压扁。
 
-ent-AirlockHatchSolgovLocked = 结构
+ent-AirlockHatchSolgovLocked = 气密舱口
     .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchMaintenanceSolgovLocked = 维护舱口
@@ -2266,7 +2266,7 @@ ent-AirlockHatchMaintenanceSolgovLocked = 维护舱口
 ent-AirlockCommunistGlassLocked = 玻璃气闸门
     .desc = 它会开，会关，还可能把你压扁。
 
-ent-AirlockHatchCommunistLocked = 结构
+ent-AirlockHatchCommunistLocked = 气密舱口
     .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchMaintenanceCommunistLocked = 维护舱口
@@ -2278,7 +2278,7 @@ ent-HighSecCommunistLocked = 高安防门
 ent-AirlockWizardGlassLocked = 玻璃气闸门
     .desc = 它会开，会关，还可能把你压扁。
 
-ent-AirlockHatchWizardLocked = 结构
+ent-AirlockHatchWizardLocked = 气密舱口
     .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchMaintenanceWizardLocked = 维护舱口
@@ -2290,7 +2290,7 @@ ent-HighSecWizardLocked = 高安防门
 ent-AirlockBlackstarGlassLocked = 玻璃气闸门
     .desc = 它会开，会关，还可能把你压扁。
 
-ent-AirlockHatchBlackstarLocked = 结构
+ent-AirlockHatchBlackstarLocked = 气密舱口
     .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchMaintenanceBlackstarLocked = 维护舱口
@@ -2549,19 +2549,19 @@ ent-CassetteTapeInterview = 盒式磁带
 ent-EncryptionKeySyndiePAI = 血红加密密钥
     .desc = 一枚加密密钥，供……等等……这块芯片是谁的？
 
-ent-FakeAnomalyPyroclastic = 异常
+ent-FakeAnomalyPyroclastic = 异常体
     .desc = 太空中一个无法理解的笑话。你真该站得离它这么近吗？
 
-ent-FakeAnomalyGravity = 异常
+ent-FakeAnomalyGravity = 异常体
     .desc = 太空中一个无法理解的笑话。你真该站得离它这么近吗？
 
-ent-FakeAnomalyElectricity = 异常
+ent-FakeAnomalyElectricity = 异常体
     .desc = 太空中一个无法理解的笑话。你真该站得离它这么近吗？
 
-ent-FakeAnomalyFlesh = 异常
+ent-FakeAnomalyFlesh = 异常体
     .desc = 太空中一个无法理解的笑话。你真该站得离它这么近吗？
 
-ent-FakeAnomalyBluespace = 异常
+ent-FakeAnomalyBluespace = 异常体
     .desc = 太空中一个无法理解的笑话。你真该站得离它这么近吗？
 
 ent-WizCoin1 = 巫师币
@@ -2843,7 +2843,7 @@ ent-SyndieMiniBombWorn = 辛迪加微型炸弹
 ent-SingularityGrenadeWorn = 奇点手榴弹
     .desc = 模拟奇点力量的手榴弹，能把周围物体吸成一团。
 
-ent-20mmBullet = 弹药
+ent-20mmBullet = 基础子弹
     .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-Bullet50mmRocketStarlight = 弱效火箭弹
@@ -3002,13 +3002,13 @@ ent-Bullet48RifleFMJ = 基础激光射线
 
 ent-LaserBeamEmitter = 基础激光射线
 
-ent-BaseBulletRubber = 弹药
+ent-BaseBulletRubber = 基础子弹
     .desc = 如果你能看见这东西，那你多半已经死了！
 
-ent-BulletEnergySMGLaser = 弹药
+ent-BulletEnergySMGLaser = 基础子弹
     .desc = 如果你能看见这东西，那你多半已经死了！
 
-ent-BulletEnergySMGDisabler = 弹药
+ent-BulletEnergySMGDisabler = 基础子弹
     .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-WeaponRifleEstocWorn = 刺剑精确射手步枪
@@ -3195,13 +3195,13 @@ ent-AutoMenderBruteFilled = 外伤自动治疗仪
 ent-AutoMenderBurnFilled = 灼伤自动治疗仪
     .desc = 用于治疗患者外伤、灼伤或两者兼有的设备。使用德玛林工作。
 
-ent-BorgModulePaperStampPlaceholder = 物品
+ent-BorgModulePaperStampPlaceholder = 剪刀
 
-ent-BorgModuleOrganPlaceholder = 物品
+ent-BorgModuleOrganPlaceholder = 剪刀
 
-ent-BorgModuleBountyPaperPlaceholder = 物品
+ent-BorgModuleBountyPaperPlaceholder = 剪刀
 
-ent-BorgModuleMailPlaceholder = 物品
+ent-BorgModuleMailPlaceholder = 剪刀
 
 ent-SheetGlass15 = 玻璃
     .desc = 一片玻璃，空间站上常用于各种用途。
@@ -3662,52 +3662,52 @@ ent-ZXATankFilled = ZXA 气罐
 ent-MechAirTankFilled = 外骨骼装甲气罐
     .desc = 能够容纳大量空气的特制气罐。
 
-ent-LockerSalvageLeadFilled = 储物容器
+ent-LockerSalvageLeadFilled = 打捞主管储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerSalvageLeadFilledHardsuit = 储物容器
+ent-LockerSalvageLeadFilledHardsuit = 打捞主管储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerSalvageSpecialistLargeFilledHardsuit = 大型打捞专员's 储物柜
+ent-LockerSalvageSpecialistLargeFilledHardsuit = 大型打捞专员储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerSalvageSpecialistLargeFilled = 大型打捞专员's 储物柜
+ent-LockerSalvageSpecialistLargeFilled = 大型打捞专员储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerMiningSpecialistFilledHardsuit = 储物容器
+ent-LockerMiningSpecialistFilledHardsuit = 采矿专员储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerMiningSpecialistFilled = 储物容器
+ent-LockerMiningSpecialistFilled = 采矿专员储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerMiningSpecialistLargeFilledHardsuit = 储物容器
+ent-LockerMiningSpecialistLargeFilledHardsuit = 大型采矿专员储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerMiningSpecialistLargeFilled = 储物容器
+ent-LockerMiningSpecialistLargeFilled = 大型采矿专员储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerCargoFilled = 货运技师's 储物柜
+ent-LockerCargoFilled = 货运技师储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerCargoLargeFilled = 大型货运技师's 储物柜
+ent-LockerCargoLargeFilled = 大型货运技师储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerMailFilled = 储物容器
+ent-LockerMailFilled = 邮件技师储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerMailLargeFilled = 储物容器
+ent-LockerMailLargeFilled = 大型邮件技师储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerSurgeonFilled = 储物容器
+ent-LockerSurgeonFilled = 外科医生储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerCoronerFilled = 储物容器
+ent-LockerCoronerFilled = 验尸官储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerVirologistFilled = 储物容器
+ent-LockerVirologistFilled = 病毒学家储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerGeneticistFilled = 储物容器
+ent-LockerGeneticistFilled = 遗传学家储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerRepresentativeFilled = 纳米传讯代表储物柜
@@ -3716,31 +3716,31 @@ ent-LockerRepresentativeFilled = 纳米传讯代表储物柜
 ent-LockerRepresentativeFilledBluespaced = 纳米传讯代表储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerMagistrateFilled = 储物容器
+ent-LockerMagistrateFilled = 地方法官储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerMagistrateFilledBluespaced = 储物容器
+ent-LockerMagistrateFilledBluespaced = 地方法官储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerIAAFilled = 内部事务特工's 储物柜
+ent-LockerIAAFilled = 内务特工储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerNCTFilled = 储物容器
+ent-LockerNCTFilled = 纳米传讯职业培训师储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerBlueshieldFilled = 储物容器
+ent-LockerBlueshieldFilled = 蓝盾军官储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerBlueshieldFilledBluespaced = 储物容器
+ent-LockerBlueshieldFilledBluespaced = 蓝盾军官储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerRoboticistFilled = 储物容器
+ent-LockerRoboticistFilled = 机器人专家储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerSecurityLargeFilled = 大型安保干员's 储物柜
+ent-LockerSecurityLargeFilled = 大型安保干员储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerBrigmedicLargeFilled = 储物容器
+ent-LockerBrigmedicLargeFilled = 大型狱医储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerClownFilled = 小丑储物柜
@@ -4406,7 +4406,7 @@ ent-TurnstileGenpopEnter = 单向闸机
 ent-TurnstileGenpopLeave = 单向闸机
     .desc = 一扇机械门，允许单向通行并防止尾随。
 
-ent-BenchColorfulComfy = 舒适 长椅
+ent-BenchColorfulComfy = 舒适长椅
     .desc = 一张靠背极其舒适的长椅。
 
 ent-Carpet = 地毯
@@ -4442,7 +4442,7 @@ ent-CarpetWhite = 地毯
 ent-ChairFoldingSpawnFolded = 折叠椅
     .desc = 要是能一次扛起六把，你就是教堂里最酷的崽。
 
-ent-DresserFilled = 衣柜
+ent-DresserFilled = 梳妆台
     .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-PottedPlant0 = 盆栽
@@ -5486,58 +5486,58 @@ ent-LockerPrisoner7 = 囚犯壁橱
 ent-LockerPrisoner8 = 囚犯壁橱
     .desc = 安全储物柜，用于在囚犯服刑期间存放其个人物品。
 
-ent-AnomalyPyroclastic = 异常
+ent-AnomalyPyroclastic = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyGravity = 异常
+ent-AnomalyGravity = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyElectricity = 异常
+ent-AnomalyElectricity = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyFlesh = 异常
+ent-AnomalyFlesh = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyBluespace = 异常
+ent-AnomalyBluespace = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyIce = 异常
+ent-AnomalyIce = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyRockUranium = 异常
+ent-AnomalyRockUranium = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyRockBananium = 异常
+ent-AnomalyRockBananium = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyRockQuartz = 异常
+ent-AnomalyRockQuartz = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyRockSilver = 异常
+ent-AnomalyRockSilver = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyRockGold = 异常
+ent-AnomalyRockGold = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyRockIron = 异常
+ent-AnomalyRockIron = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyRockCoal = 异常
+ent-AnomalyRockCoal = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyFlora = 异常
+ent-AnomalyFlora = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyLiquid = 异常
+ent-AnomalyLiquid = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyShadow = 异常
+ent-AnomalyShadow = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalyTech = 异常
+ent-AnomalyTech = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
-ent-AnomalySanta = 异常
+ent-AnomalySanta = 异常体
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
 ent-AnomalyTrapPyroclastic = 异常注入器
@@ -5637,7 +5637,7 @@ ent-GasVentPumpFreezer = 通风口
 ent-GasVentScrubberFreezer = 空气洗涤器
     .desc = 附带一个阀门和一台泵。
 
-ent-AirAlarmFreezer = 空气警报器
+ent-AirAlarmFreezer = 冷冻机空气警报器
     .desc = 一个为冷冻库使用而设置的空气警报器。它不会因寒冷而报警。
 
 ent-AirSensorVox = 空气传感器
@@ -5649,7 +5649,7 @@ ent-GasVentPumpVox = 通风口
 ent-GasVentScrubberVox = 空气洗涤器
     .desc = 附带一个阀门和一台泵。
 
-ent-AirAlarmVox = 空气警报器
+ent-AirAlarmVox = 沃克斯空气警报器
     .desc = 一个为沃克斯居住区使用而设置的空气警报器。它期望氮气，并将氧气视为危险。
 
 ent-AmeControllerUnanchored = AME 控制器
@@ -5999,7 +5999,7 @@ ent-HighSecCaptainLocked = 高安防门
 ent-HighSecArmoryLocked = 高安防门
     .desc = 把坏人挡在外面，把好人留在里面。
 
-ent-AirlockHatchSyndicateLocked = 结构
+ent-AirlockHatchSyndicateLocked = 气密舱口
     .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchMaintenanceLocked = 维护舱口
@@ -7230,16 +7230,16 @@ ent-MeteorMedium = 流星
 ent-MeteorLarge = 流星
     .desc = 你还是更喜欢它们在大气层里烧光的样子。
 
-ent-BaseBulletTrigger = 弹药
+ent-BaseBulletTrigger = 基础子弹
     .desc = 如果你能看见这东西，那你多半已经死了！
 
-ent-BulletDisabler = 弹药
+ent-BulletDisabler = 基础子弹
     .desc = 如果你能看见这东西，那你多半已经死了！
 
-ent-BulletDisablerPractice = 弹药
+ent-BulletDisablerPractice = 基础子弹
     .desc = 如果你能看见这东西，那你多半已经死了！
 
-ent-BulletKineticShuttle = 弹药
+ent-BulletKineticShuttle = 基础子弹
     .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-AnomalousParticleDeltaStrong = 德尔塔粒子
@@ -7251,16 +7251,16 @@ ent-AnomalousParticleEpsilonStrong = 艾普西隆粒子
 ent-AnomalousParticleZetaStrong = 泽塔粒子
     .desc = 如果你能看见这东西，那你多半已经死了！
 
-ent-BulletDisablerSmg = 弹药
+ent-BulletDisablerSmg = 基础子弹
     .desc = 如果你能看见这东西，那你多半已经死了！
 
-ent-BulletEnergyTurretBase = 弹药
+ent-BulletEnergyTurretBase = 基础子弹
     .desc = 如果你能看见这东西，那你多半已经死了！
 
-ent-BulletEnergyTurretLaser = 弹药
+ent-BulletEnergyTurretLaser = 基础子弹
     .desc = 如果你能看见这东西，那你多半已经死了！
 
-ent-BulletEnergyTurretDisabler = 弹药
+ent-BulletEnergyTurretDisabler = 基础子弹
     .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-WeaponRevolverMatebaAP = 马特巴
@@ -7719,7 +7719,7 @@ ent-BeakerSmallLace = 烧杯
 ent-Syringe = 注射器
     .desc = 用于从小怪身上抽取血样，或者给它们注射试剂。
 
-ent-FakeCapfruitSeeds = 一包Capfruit种子
+ent-FakeCapfruitSeeds = 一包帽果种子
     .desc = 是真的还是假的？
 
 ent-WetFloorSignMineExplosive = 湿地标志
@@ -7819,7 +7819,7 @@ ent-SyringeStimulants = 注射器
 ent-Hypopen = 钢笔
     .desc = 一支使用深色墨水的钢笔。
 
-ent-BaseScissors = 物品
+ent-BaseScissors = 剪刀
 
 ent-AnomalyLocator = 异常定位器
     .desc = 一种旨在帮助定位异常的设备。你检查过煤气矿工吗？
@@ -7836,7 +7836,7 @@ ent-AnomalyLocatorWideEmpty = 广谱异常定位仪
 ent-TechnologyDiskRare = 科技盘
     .desc = 包含研究技术的研发服务器磁盘。
 
-ent-BorgModuleConstructionMaterialPlaceholder = 物品
+ent-BorgModuleConstructionMaterialPlaceholder = 剪刀
 
 ent-MMIFilled = 人机接口
     .desc = 一种能让生物脑与电子设备通信的机器，使船员在工伤事故后仍能继续创造价值。
@@ -9025,7 +9025,7 @@ ent-ClothingOuterArmorBasic = 防弹背心
 ent-ClothingOuterCoatDetectiveLoadout = 侦探装甲风衣
     .desc = 一件18世纪的多用途风衣。穿上它的人一看就是来办正事的。
 
-ent-ClothingOuterCoatJensenSyndie = jensen外套
+ent-ClothingOuterCoatJensenSyndie = 詹森大衣
     .desc = 一件 jensen 外套。
 
 ent-ClothingOuterHardsuitCarp = 太空鲤鱼服
@@ -9277,28 +9277,28 @@ ent-LockerSalvageSpecialistFilledHardsuit = 打捞专员装备柜
 ent-LockerSalvageSpecialistFilled = 打捞专员装备柜
     .desc = 别管镐子的事了。
 
-ent-DresserCaptainFilled = 衣柜
+ent-DresserCaptainFilled = 梳妆台
     .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
-ent-DresserChiefEngineerFilled = 衣柜
+ent-DresserChiefEngineerFilled = 梳妆台
     .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
-ent-DresserChiefMedicalOfficerFilled = 衣柜
+ent-DresserChiefMedicalOfficerFilled = 梳妆台
     .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
-ent-DresserHeadOfPersonnelFilled = 衣柜
+ent-DresserHeadOfPersonnelFilled = 梳妆台
     .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
-ent-DresserHeadOfSecurityFilled = 衣柜
+ent-DresserHeadOfSecurityFilled = 梳妆台
     .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
-ent-DresserQuarterMasterFilled = 衣柜
+ent-DresserQuarterMasterFilled = 梳妆台
     .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
-ent-DresserResearchDirectorFilled = 衣柜
+ent-DresserResearchDirectorFilled = 梳妆台
     .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
-ent-DresserWardenFilled = 衣柜
+ent-DresserWardenFilled = 梳妆台
     .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-ClosetToolFilled = 工具柜
@@ -9781,25 +9781,25 @@ ent-XenoArtifactEffectCreationGasNitrousOxide = 效果
 ent-XenoArtifactEffectCreationGasCarbonDioxide = 效果
     .desc = 喷出一股神秘气体
 
-ent-CosmicPolymorphEntHuman = ？？？
+ent-CosmicPolymorphEntHuman = ???
     .desc = 困在此处与彼处之间的裂隙中。
 
-ent-CosmicPolymorphEntArachnid = ？？？
+ent-CosmicPolymorphEntArachnid = ???
     .desc = 困在此处与彼处之间的裂隙中。
 
-ent-CosmicPolymorphEntDiona = ？？？
+ent-CosmicPolymorphEntDiona = ???
     .desc = 困在此处与彼处之间的裂隙中。
 
-ent-CosmicPolymorphEntMoth = ？？？
+ent-CosmicPolymorphEntMoth = ???
     .desc = 困在此处与彼处之间的裂隙中。
 
-ent-CosmicPolymorphEntVox = ？？？
+ent-CosmicPolymorphEntVox = ???
     .desc = 困在此处与彼处之间的裂隙中。
 
-ent-CosmicPolymorphEntSnail = ？？？
+ent-CosmicPolymorphEntSnail = ???
     .desc = 困在此处与彼处之间的裂隙中。
 
-ent-CosmicPolymorphEntDecapoid = ？？？
+ent-CosmicPolymorphEntDecapoid = ???
     .desc = 困在此处与彼处之间的裂隙中。
 
 ent-ScanGate = 扫描门
@@ -9928,7 +9928,7 @@ ent-UraniumReinforcedWindowDirectionalHoneypot = 定向强化铀窗
 ent-UraniumReinforcedWindowDirectionalHoneypotIndestructible = 定向强化铀窗
     .desc = 受损时会通知管理员，而且暗地里无法被摧毁。
 
-ent-AnomalyClown = 异常
+ent-AnomalyClown = 异常体
     .desc = 这是一辆看似普通、却似乎能扭曲其内部空间的汽车。你感觉到里面的生物正不惜一切代价要让你发笑……
 
 ent-AnomalyCoreClown = 异常核心
@@ -9943,7 +9943,7 @@ ent-BookOfCantripsDebug = 精简魔典
 ent-ImmovableRodSlug = 不动杆
     .desc = 它正朝我们飞来！
 
-ent-WeaponLauncherHydraEMP = 改装九头蛇
+ent-WeaponLauncherHydraEMP = 改装型九头蛇
     .desc = 噗噜…… 滋啪
 
 ent-WeaponPistolTSFBorg = TSF-Model17

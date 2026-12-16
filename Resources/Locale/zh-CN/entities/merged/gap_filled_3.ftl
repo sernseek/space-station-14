@@ -34,7 +34,7 @@ ent-AirlockMaintJournalismLocked = 维护通道入口
 ent-AlwaysPoweredLightWarm = 灯
     .desc = 一盏始终通电的灯。
 
-ent-BarSignLightsOff = 酒吧招牌
+ent-BarSignLightsOff = 酒吧招牌灯
     .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-BoxFoodHappyHonkBigBite = 快乐呵叫大口餐配送
@@ -70,7 +70,7 @@ ent-BoxSurvivalSyndicateBlood = 扩容生存箱
 ent-ChemistryBottlePhenylpiperidine = 瓶子
     .desc = 一个小瓶子。
 
-ent-ClinicSignLightsOff = 标识装饰
+ent-ClinicSignLightsOff = 诊所招牌
     .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-ClothingBeltHolsterColdCase = 肩挂枪套
@@ -310,13 +310,13 @@ ent-KitchenReagentGrinderBeakerLarge = 试剂研磨机
 ent-LabellerRefillPaper999 = 标签机补充纸
     .desc = 一种原材料。
 
-ent-LockerSalvageLeadFilledHardsuitITG = 储物容器
+ent-LockerSalvageLeadFilledHardsuitITG = 打捞主管储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerSalvageLeadFilledITG = 储物容器
+ent-LockerSalvageLeadFilledITG = 打捞主管储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerSalvageLeadITG = 储物容器
+ent-LockerSalvageLeadITG = 打捞主管储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerSalvageSpecialistFilledHardsuitITG = 打捞专员装备柜
@@ -328,13 +328,13 @@ ent-LockerSalvageSpecialistFilledITG = 打捞专员装备柜
 ent-LockerSalvageSpecialistITG = 打捞专员装备柜
     .desc = 别管镐子的事了。
 
-ent-LockerSalvageSpecialistLargeFilledHardsuitITG = 大型打捞专员's 储物柜
+ent-LockerSalvageSpecialistLargeFilledHardsuitITG = 大型打捞专员储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerSalvageSpecialistLargeFilledITG = 大型打捞专员's 储物柜
+ent-LockerSalvageSpecialistLargeFilledITG = 大型打捞专员储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerSalvageSpecialistLargeITG = 大型打捞专员's 储物柜
+ent-LockerSalvageSpecialistLargeITG = 大型打捞专员储物柜
     .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-MailSyndicateSpamLetterAdmin = 选择辛迪加的理由！
@@ -405,13 +405,13 @@ ent-MoffEffectSparksSilent = 火花
 
 ent-MoffEffectSparksWelding = 火花
 
-ent-OnAirSignLightsOff = 标识装饰
+ent-OnAirSignLightsOff = 直播中指示灯
     .desc = 一个灯具。装上空灯管后会耗电并发光。
 
-ent-OpenBarSignLightsOff = 标识装饰
+ent-OpenBarSignLightsOff = 酒吧营业指示灯
     .desc = 一个灯具。装上空灯管后会耗电并发光。
 
-ent-OpenSignLightsOff = 标识装饰
+ent-OpenSignLightsOff = 营业指示灯
     .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-OrganAbductorTongue = 舌头
@@ -480,7 +480,7 @@ ent-PoweredlightWarm = 灯
 ent-ProjectileEruption = 弹丸（球形，低致命）
     .desc = 如果你能看见这东西，那你多半已经死了！
 
-ent-ProjectileIceGlare = 弹药
+ent-ProjectileIceGlare = 基础子弹
     .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-ReagentSlimePhenylpiperidine = 试剂史莱姆

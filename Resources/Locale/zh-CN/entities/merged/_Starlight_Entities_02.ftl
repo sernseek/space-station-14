@@ -79,10 +79,10 @@ ent-ClothingOuterReactiveArmourShell = 反应式护甲外壳
 ent-ClothingOuterArmorSovietPlate = 苏维埃护甲背心
     .desc = 一件苏联时代的旧式防弹背心，旨在减轻爆炸伤害，并具有轻微的抗穿透能力。然而，这只是廉价的复刻品。质量可能参差不齐。
 
-ent-ClothingOuterVestRetroOfficer = TSF干员's勤务背心
+ent-ClothingOuterVestRetroOfficer = TSF 军官执勤背心
     .desc = 来自跨太阳联邦的战术背心。提供基础防护和一些储物空间，适合巡逻任务。
 
-ent-ClothingOuterVestRetroOfficerHiVis = TSF干员's高可见度背心
+ent-ClothingOuterVestRetroOfficerHiVis = TSF 军官高可视背心
     .desc = 来自跨太阳联邦的高可见度战术背心。对于交通管制和在危险情况下保持可见性至关重要。
 
 ent-ClothingOuterVestGreenshield = 绿盾背心
@@ -115,10 +115,10 @@ ent-ClothingOuterCoatLabSeniorChemistOpened = 资深药剂师实验服
 ent-ClothingOuterCoatCorpsman = 战地医护兵装甲夹克
     .desc = 时尚的黑红夹克，带有战术感十足地布置的装甲板。
 
-ent-ClothingOuterCoatLabBrigmedic = 狱医's怀旧大衣
+ent-ClothingOuterCoatLabBrigmedic = 狱医的回忆大衣
     .desc = 一件来自令人怀念的和平岁月的实验服。它已经被反复加固过多次。
 
-ent-ClothingOuterCoatLabBrigmedicOpened = 狱医's怀旧大衣
+ent-ClothingOuterCoatLabBrigmedicOpened = 狱医的回忆大衣
     .desc = 一件来自令人怀念的和平岁月的实验服。它已经被反复加固过多次。
 
 ent-ClothingOuterCoatLabCorpsman = 战地医护兵怀旧大衣
@@ -136,7 +136,7 @@ ent-ClothingOuterCoatSquidPrisoner = 最后的外套
 ent-ClothingOuterCoatInspector = 监察员外套
     .desc = 一件来自旧时代的严苛监察员外套。
 
-ent-ClothingOuterSovietCoat = 苏维埃great外套
+ent-ClothingOuterSovietCoat = 苏联军大衣
     .desc = 闻起来像潮湿的混凝土和过期的口粮。
 
 ent-ClothingOuterCoatGreytiderTrenchcoat = 灰色潮客战壕外套
@@ -160,16 +160,16 @@ ent-ClothingOuterWindbreakerCargo = 货运风衣
 ent-ClothingOuterWindbreakerCargoOpened = 货运风衣
     .desc = 一件简单的风衣，带有毛领。
 
-ent-ClothingOuterWindbreakerEngineering = engineering风衣
+ent-ClothingOuterWindbreakerEngineering = 工程部防风夹克
     .desc = 一件为工程师设计的反光风衣。
 
-ent-ClothingOuterWindbreakerEngineeringOpened = engineering风衣
+ent-ClothingOuterWindbreakerEngineeringOpened = 工程部防风夹克
     .desc = 一件为工程师设计的反光风衣。
 
-ent-ClothingOuterWindbreakerMedical = medical风衣
+ent-ClothingOuterWindbreakerMedical = 医疗部防风夹克
     .desc = 一件轻便风衣，让你在不小心割断动脉时也能被看见。
 
-ent-ClothingOuterWindbreakerMedicalOpened = medical风衣
+ent-ClothingOuterWindbreakerMedicalOpened = 医疗部防风夹克
     .desc = 一件轻便风衣，让你在不小心割断动脉时也能被看见。
 
 ent-ClothingOuterCoatLabSeniorChemistLong = 长款资深药剂师实验服
@@ -196,28 +196,28 @@ ent-ClothingOuterCoatLabCoronerLong = 长款验尸官实验服
 ent-ClothingOuterCoatLabCoronerLongOpened = 长款验尸官实验服
     .desc = 一件纳米传讯医疗人员标准实验服，黑色款，带白色点缀。
 
-ent-ClothingOuterWindbreakerScience = science风衣
+ent-ClothingOuterWindbreakerScience = 科研部防风夹克
     .desc = 一件实验服风格的风衣，带有一个可放所有笔的口袋。
 
-ent-ClothingOuterWindbreakerScienceOpened = science风衣
+ent-ClothingOuterWindbreakerScienceOpened = 科研部防风夹克
     .desc = 一件实验服风格的风衣，带有一个可放所有笔的口袋。
 
 ent-ClothingOuterCoatWardenCentcomm = 中央指挥部装甲冬季外套
     .desc = 一件极其耐用且时尚的冬季外套，专为中央指挥部干员打造，让他们在最严寒的冬天也能生存。
 
-ent-ClothingOuterCoatNCT = NT职业导师's夹克
+ent-ClothingOuterCoatNCT = NT 职业训练师夹克
     .desc = 一件利落的黑色外套，袖口和衣领有米色饰边，兼具专业感与亲和力。
 
 ent-ClothingOuterCoatRatvarRobes = 拉塔瓦长袍
     .desc = 一件皮质外套，装饰着暗淡的宝石、黄铜纽扣，以及刻有发条图案的黄铜片。
 
-ent-ClothingOuterCoatPirateDark = dark海盗装束
+ent-ClothingOuterCoatPirateDark = 暗黑海盗装束
     .desc = 呀哈，不过是深色款。
 
-ent-ClothingOuterCoatField = field夹克
+ent-ClothingOuterCoatField = 野战夹克
     .desc = 一件厚实、穿旧的野战夹克。
 
-ent-ClothingOuterCoatChefSenior = 资深厨师's夹克
+ent-ClothingOuterCoatChefSenior = 高级厨师夹克
     .desc = 一件崭新的黑色夹克，由厨房主管穿着。品味十足，还透着一丝威严。
 
 ent-ClothingOuterHardsuitBlueshield = 蓝盾硬服
@@ -241,7 +241,7 @@ ent-ClothingOuterHardsuitInfiltration = 辛迪加渗透硬服
 ent-ClothingOuterHardsuitSovietMarine = SSF陆战队硬服
     .desc = 立正！
 
-ent-ClothingOuterHardsuitLuxmax = QM'sluxurymaxim硬服
+ent-ClothingOuterHardsuitLuxmax = 军需官的奢华 Maxim 硬质宇航服
     .desc = 这套豪华 Maxim 硬装宇航服改装了纯金配件与装饰，因此比标准 Maxim 硬装宇航服更笨重，防护性也更差。
 
 ent-ClothingOuterHardsuitSecurityExperimental = 实验型安保硬服
@@ -250,16 +250,16 @@ ent-ClothingOuterHardsuitSecurityExperimental = 实验型安保硬服
 ent-ClothingOuterHardsuitSpatioLead = 太空领航员领队硬服
     .desc = 一套装饰过的轻型硬服，专为零重力环境下的工业舱外活动而设计。
 
-ent-ClothingOuterHardsuitAdvancedMining = 高级mining硬服
+ent-ClothingOuterHardsuitAdvancedMining = 高级采矿硬质宇航服
     .desc = 一套配备喷气背包的高级硬装宇航服，专为采矿作业设计。
 
-ent-ClothingOuterHardsuitMining = mining硬服
+ent-ClothingOuterHardsuitMining = 采矿硬质宇航服
     .desc = 一件特殊防护服，可抵御太空采矿中遇到的危险低压环境。
 
-ent-ClothingOuterHardsuitAtmosGolden = 金色atmos硬服
+ent-ClothingOuterHardsuitAtmosGolden = 黄金大气硬质宇航服
     .desc = 一套金色的硬装宇航服，能防护危险的低压环境。具备隔热层。
 
-ent-ClothingOuterHardsuitEngineeringGolden = 金色engineering硬服
+ent-ClothingOuterHardsuitEngineeringGolden = 黄金工程硬质宇航服
     .desc = 一套金色的硬装宇航服，能防护危险的低压环境。具备辐射防护层。
 
 ent-ClothingOuterHardsuitNTSF = 纳米传讯特种部队硬服
@@ -322,16 +322,16 @@ ent-ClothingOuterWizardPurple = 紫色巫师长袍
 ent-ClothingOuterWizardOrange = 橙色巫师长袍
     .desc = 一件奇异的镶宝石橙色长袍，散发着魔法能量。
 
-ent-ClothingOuterWizardPeach = peach巫师长袍
+ent-ClothingOuterWizardPeach = 桃色巫师长袍
     .desc = 一件奇异的镶宝石桃色长袍，散发着魔法能量。
 
-ent-ClothingOuterBurnedRobes = burned长袍
+ent-ClothingOuterBurnedRobes = 烧焦的长袍
     .desc = 上面布满烧痕，散发着灰烬的气味。
 
 ent-ClothingOutercorset = 束腰
     .desc = 有点紧。
 
-ent-ClothingOuterRedLeather = 红色leather夹克
+ent-ClothingOuterRedLeather = 红色皮夹克
     .desc = 真利落。要是再配上一副墨镜，就更油滑了。
 
 ent-ClothingOuterRoughSweater = 粗织毛衣
@@ -343,7 +343,7 @@ ent-ClothingOuterSoftSweater = 柔软毛衣
 ent-ClothingOuterLargeShirt = 宽大衬衫
     .desc = 这能装下两个你！
 
-ent-ClothingUniformApron = elegant围裙
+ent-ClothingUniformApron = 优雅围裙
     .desc = 用高品质光滑面料制成的围裙，泛着柔和的光泽。合身至极。
 
 ent-ClothingOuterBrimstoneDT4 = 地狱印记
@@ -382,10 +382,10 @@ ent-ClothingOuterSoftsuitCBURN = CBURN隔热舱外服
 ent-ClothingOuterArmorTSF = 联邦陆战队战斗护甲
     .desc = 一套由跨太阳系陆战队使用的半动力突击护甲全身服。在不影响行动的情况下为所有部位提供出色防护。
 
-ent-ClothingOuterArmorTSFLeader = 联邦陆战队干员's护甲
+ent-ClothingOuterArmorTSFLeader = 联邦陆战队军官护甲
     .desc = 一套由跨太阳系陆战队使用的半动力突击护甲全身服。在不影响行动的情况下为所有部位提供出色防护。这套护甲带有金色条纹，而非典型的白色。
 
-ent-ClothingOuterSoftsuitWizard = 巫师void长袍
+ent-ClothingOuterSoftsuitWizard = 巫师虚空长袍
     .desc = 一件笨重的镶宝石长袍，对太空虚空有魔法抗性。
 
 ent-ClothingOuterWinterChemSenior = 资深化学冬季外套
@@ -394,10 +394,10 @@ ent-ClothingOuterWinterChemSenior = 资深化学冬季外套
 ent-ClothingOuterWinterCargoSenior = 礼服货运冬季外套
     .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
-ent-ClothingOuterWinterDutyOfficer = 值班干员's装甲冬季外套
+ent-ClothingOuterWinterDutyOfficer = 执勤军官装甲冬季大衣
     .desc = 一件结实、实用的冬季大衣，旨在保护值班干员免受任何嚣张的终身囚犯伤害。
 
-ent-ClothingOuterWinterCapUnarmored = 舰长's冬季外套
+ent-ClothingOuterWinterCapUnarmored = 舰长冬季大衣
     .desc = 一件结实的大衣，一件保暖的大衣，但不是装甲大衣。
 
 ent-ClothingShoesBootsSalvageMerc = 拾荒者靴子
@@ -409,10 +409,10 @@ ent-ClothingShoesBootsMail = 邮件技师靴子
 ent-ClothingShoesBootsSeniorMail = 资深邮件技师靴子
     .desc = 专为资历最深的邮件技师保留的时髦靴子。
 
-ent-ClothingShoesBootsWinterChem = 化学winter靴子
+ent-ClothingShoesBootsWinterChem = 化学冬季靴
     .desc = 毛茸茸的靴子，帮你熬过最寒冷的严冬。
 
-ent-ClothingShoesBootsWinterSeniorCourier = 礼服货运winter靴子
+ent-ClothingShoesBootsWinterSeniorCourier = 正式货运冬季靴
     .desc = 毛茸茸的靴子，帮你熬过最寒冷的严冬。
 
 ent-ClothingUniformBootsVampir = 染血贵族靴子
@@ -526,58 +526,58 @@ ent-ClothingUniformTurtleneckColorBrown = 棕色高领衫
 ent-ClothingUniformTurtleneckColorMaroon = 栗色高领衫
     .desc = 一件普通的栗色高领衫，没有任何军衔标识。
 
-ent-ClothingUniformTurtleneckSkirtColorWhite = 白色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorWhite = 白色高领短裙
     .desc = 一件普通的白色高领衫，没有任何军衔标识。
 
-ent-ClothingUniformTurtleneckSkirtColorGrey = 灰色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorGrey = 灰色高领短裙
     .desc = 一件雅致的灰色高领衫，让你想起过去的美好时光。
 
-ent-ClothingUniformTurtleneckSkirtColorBlack = 黑色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorBlack = 黑色高领短裙
     .desc = 一件普通的黑色高领衫，没有任何军衔标记。
 
-ent-ClothingUniformTurtleneckSkirtColorBlue = 蓝色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorBlue = 蓝色高领短裙
     .desc = 一件普通的蓝色高领衫，没有任何军衔标记。
 
-ent-ClothingUniformTurtleneckSkirtColorDarkBlue = 深蓝色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorDarkBlue = 深蓝色高领短裙
     .desc = 一件普通的深蓝色高领衫，没有任何军衔标记。
 
-ent-ClothingUniformTurtleneckSkirtColorTeal = 青色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorTeal = 青色高领短裙
     .desc = 一件普通的青色高领衫，没有任何军衔标识。
 
-ent-ClothingUniformTurtleneckSkirtColorGreen = 绿色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorGreen = 绿色高领短裙
     .desc = 一件普通的绿色高领衫，没有任何军衔标记。
 
-ent-ClothingUniformTurtleneckSkirtColorDarkGreen = 深绿色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorDarkGreen = 深绿色高领短裙
     .desc = 一件普通的深绿色高领衫，没有任何军衔标记。
 
-ent-ClothingUniformTurtleneckSkirtColorOrange = 橙色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorOrange = 橙色高领短裙
     .desc = 一件普通的橙色高领衫，没有任何军衔标识。
 
-ent-ClothingUniformTurtleneckSkirtColorPink = 粉色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorPink = 粉色高领短裙
     .desc = 一件普通的粉色高领衫，没有任何军衔标识。
 
-ent-ClothingUniformTurtleneckSkirtColorRed = 红色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorRed = 红色高领短裙
     .desc = 一件普通的红色高领衫，没有任何军衔标识。
 
-ent-ClothingUniformTurtleneckSkirtColorYellow = 黄色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorYellow = 黄色高领短裙
     .desc = 一件普通的黄色高领衫，没有任何军衔标识。
 
-ent-ClothingUniformTurtleneckSkirtColorPurple = 紫色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorPurple = 紫色高领短裙
     .desc = 一件普通的浅紫色高领衫，没有任何军衔标识。
 
-ent-ClothingUniformTurtleneckSkirtColorLightBrown = 浅棕色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorLightBrown = 浅棕色高领短裙
     .desc = 一件普通的浅棕色高领衫，没有任何军衔标识。
 
-ent-ClothingUniformTurtleneckSkirtColorBrown = 棕色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorBrown = 棕色高领短裙
     .desc = 一件普通的棕色高领衫，没有任何军衔标记。
 
-ent-ClothingUniformTurtleneckSkirtColorMaroon = 栗色高领衫with裙装
+ent-ClothingUniformTurtleneckSkirtColorMaroon = 栗色高领短裙
     .desc = 一件普通的栗色高领衫，没有任何军衔标识。
 
 ent-BodysuitJeansUniformSuit = 紧身衣配牛仔裤
     .desc = 时尚又实用。你可以穿着它和人打一架。
 
-ent-DarkTurtleneckSuit = dark高领衫
+ent-DarkTurtleneckSuit = 深色高领毛衣
     .desc = 这身打扮可以让你看起来像创新者，也可以是杀手，全看具体场合。
 
 ent-CamoUniformSuit = 迷彩连体衣
@@ -670,7 +670,7 @@ ent-SpottedClownUniformSuit = 斑点小丑
 ent-ClothingUniformJumpskirtNtrep = NT代表裙装
     .desc = 那条裙子，最好还是别看到为妙。
 
-ent-ClothingUniformJumpskirtNtrepTurtleneck = NT代表's高领衫裙装
+ent-ClothingUniformJumpskirtNtrepTurtleneck = NT代表高领连体短裙
     .desc = 适合工作时想穿得更休闲的造型。
 
 ent-ClothingUniformJumpskirtBlueShield = 蓝盾裙装
@@ -679,7 +679,7 @@ ent-ClothingUniformJumpskirtBlueShield = 蓝盾裙装
 ent-ClothingUniformJumpskirtEliteBlueShield = 精英蓝盾裙装
     .desc = 精英蓝盾军官的裙子。能爬到这种级别，你一定曾保护指挥部免遭[已编辑]的毒手。
 
-ent-ClothingUniformJumpskirtBlueShieldSkirt = 蓝盾干员's铅笔裙
+ent-ClothingUniformJumpskirtBlueShieldSkirt = 蓝盾军官铅笔裙
     .desc = 一件有领衬衫和铅笔裙，适合喜欢商务休闲风的蓝盾干员。
 
 ent-ClothingUniformJumpskirtSeniorChemist = 资深药剂师裙装
@@ -712,7 +712,7 @@ ent-ClothingUniformJumpskirtFormalSeniorSecoff = 礼服资深安保裙装
 ent-ClothingUniformJumpskirtFormalWarden = 典狱长礼服裙装
     .desc = 典狱长的正式服装，可惜少了挂警棍的皮套……
 
-ent-ClothingUniformJumpskirtDutyOfficer = 值班干员's制服
+ent-ClothingUniformJumpskirtDutyOfficer = 执勤军官制服
     .desc = 一条鲜艳的安保裙，专供典狱长那戴着镣铐的搭档穿着。
 
 ent-ClothingUniformJumpskirtServiceWorkerBartender = 侍者裙装
@@ -727,7 +727,7 @@ ent-ClothingUniformJumpskirtServiceWorkerChef = 副厨师裙装
 ent-ClothingUniformJumpskirtPerformerClown = 助理小丑裙装
     .desc = 还不够格呵叫。
 
-ent-ClothingUniformJumpskirtPerformerMime = 哑剧演员apprentice裙装
+ent-ClothingUniformJumpskirtPerformerMime = 哑剧学徒连体短裙
     .desc = 还得学会怎么保持安静……
 
 ent-ClothingUniformJumpskirtPerformerMusician = 伴奏乐手裙装
@@ -748,7 +748,7 @@ ent-ClothingUniformJumpskirtLawyerPink = 粉色律师西装裙
 ent-ClothingUniformJumpskirtLawyerBlackTwo = 表演律师西装裙
     .desc = 一件时尚的黑色单品，律师和演艺人士都爱穿。
 
-ent-ClothingUniformJumpskirtLawyerBad = 无良律师's西装裙
+ent-ClothingUniformJumpskirtLawyerBad = 糟糕律师西装裙
     .desc = 一条大胆的西装裙。非常适合找到属于你的那条路，想去哪儿就去哪儿。
 
 ent-ClothingUniformJumpskirtGothic = 哥特式连衣裙
@@ -775,16 +775,16 @@ ent-ClothingUniformJumpskirtJournalist = 新闻记者裙装
 ent-ClothingUniformJumpskirtVictorianrRed = 维多利亚式红色连衣裙
     .desc = 受维多利亚风格启发，这条红色连衣裙洋溢着激情与奢华。蕾丝、泡泡袖与蓬松裙摆等精致细节，使其成为特殊场合的完美之选——在那里，脱颖而出、令人过目难忘才是关键。
 
-ent-ClothingUniformJumpskirtSuitNurse = 护士's制服
+ent-ClothingUniformJumpskirtSuitNurse = 护士制服
     .desc = 这套护士制服兼具实用与风格。耐穿舒适的裤子搭配衬衫和标志性护士帽，营造出专业整洁的形象，是医护人员的理想选择。
 
-ent-ClothingUniformJumpskirtPencilTan = 米色"pencil"style裙装
+ent-ClothingUniformJumpskirtPencilTan = 米色“铅笔”式短裙
     .desc = 米色“铅笔”风格裙装散发着柔和与优雅。合身的西装外套与直筒裙勾勒出精致轮廓，适合从商务会议到晚宴等各种场合。
 
-ent-ClothingUniformJumpskirtPencilCentcomOfficial = CentComm"pencil"style裙装
+ent-ClothingUniformJumpskirtPencilCentcomOfficial = 中央指挥部“铅笔”式短裙
     .desc = 一条严肃的绿色“铅笔”裙，散发着权威与沉稳。合身的西装外套与直筒裙勾勒出优雅轮廓，适用于各种场合——从商务会议到舰长被解职。
 
-ent-ClothingUniformJumpskirtPencilSpecialOperationsOfficer = SOC干员"pencil"裙装
+ent-ClothingUniformJumpskirtPencilSpecialOperationsOfficer = SOC军官“铅笔”短裙
     .desc = 一条正式的黑色特种作战部队军官“铅笔”裙，彰显权威与老练。剪裁合体的西装外套与直筒裙塑造出优雅轮廓，适用于各种场合——从战略会议到……嗯，不那么常规的行动。
 
 ent-ClothingUniformJumpskirtCargoSalvage = 打捞专员裙装
@@ -793,10 +793,10 @@ ent-ClothingUniformJumpskirtCargoSalvage = 打捞专员裙装
 ent-ClothingUniformJumpskirtCargoSalvageFormal = 礼服打捞裙装
     .desc = 与镐子完美搭配，这款粗犷而时尚的裙式连体服融合了功能性与坚韧性，凭借实用高效的设计，非常适合打捞工作。
 
-ent-ClothingUniformJumpskirtSalvageLead = 打捞领队s's裙装
+ent-ClothingUniformJumpskirtSalvageLead = 打捞组长连体短裙
     .desc = 这是一条利落的连体裙，搭配一套结实的工装背带裤。它非常脏。
 
-ent-ClothingUniformJumpskirtMiningSpecialist = 采矿专员's裙装
+ent-ClothingUniformJumpskirtMiningSpecialist = 采矿专家连体裙
     .desc = 一套传承了许多代的服装。身后总拖着一层薄薄的灰尘。
 
 ent-ClothingUniformJumpskirtCargoFormal = 礼服货运裙装
@@ -814,13 +814,13 @@ ent-ClothingUniformJumpskirtScientistFormal = 礼服科学家裙装
 ent-ClothingUniformJumpskirtCoroner = 验尸官裙装
     .desc = 由特殊纤维制成，对生物危害提供最低限度的防护，这件连体服证明风格不必与病人一同死去。非常适合有黑色幽默感的专业人士。
 
-ent-ClothingUniformJumpskirtCentcomOfficial = CentComm干员's西装裙
+ent-ClothingUniformJumpskirtCentcomOfficial = 中央指挥部军官西装裙
     .desc = 这是中央指挥部最高级别指挥官所穿的西装裙。
 
 ent-ClothingUniformJumpskirtCentcomOfficer = CentComm高领衫裙装
     .desc = 中央指挥部高领衫的裙子版本，比原版更稀有、更抢手。
 
-ent-ClothingUniformJumpskirtElegantMaid = elegant女仆制服
+ent-ClothingUniformJumpskirtElegantMaid = 优雅女仆制服
     .desc = 叫我主人，再给我拿点啤酒来。
 
 ent-ClothingUniformColorJumpskirtRainbow = 彩虹裙装
@@ -829,25 +829,25 @@ ent-ClothingUniformColorJumpskirtRainbow = 彩虹裙装
 ent-ClothingUniformJumpskirtSchool = 校服裙装
     .desc = 时尚又舒适的校服裙。
 
-ent-ClothingUniformJumpskirtCapTurtleneck = 舰长's高领衫
+ent-ClothingUniformJumpskirtCapTurtleneck = 舰长高领衫
     .desc = 真正的舰长高领衫。
 
 ent-ClothingUniformJumpskirtHoPTurtleneck = 人事主管高领短裙
     .desc = 这是人事主管的高领衫。
 
-ent-ClothingUniformJumpskirtHoSBlack = 安保主管's黑色裙装
+ent-ClothingUniformJumpskirtHoSBlack = 安保主管黑色短裙
     .desc = 这是安保主管的黑色裙子。
 
-ent-ClothingUniformJumpskirtRDClassical = 研究主管's古典式裙装
+ent-ClothingUniformJumpskirtRDClassical = 研究主管古典短裙
     .desc = 这是研究主管的古典式裙子。
 
 ent-ClothingUniformJulianneVA11HALLA = 烟熏味酒保制服
     .desc = 烟气附着其上，沉重而令人窒息。不知怎的，让你想哭。先生，再来一轮如何？
 
-ent-ClothingUniformJumpskirtBartenderBlackAlt = fancy酒保制服
+ent-ClothingUniformJumpskirtBartenderBlackAlt = 精致酒保制服
     .desc = 一套漂亮整洁的制服，配有相称的紧身裤。
 
-ent-ClothingUniformElegantLadyDress = 优雅淑女's连衣裙
+ent-ClothingUniformElegantLadyDress = 优雅女士连衣裙
     .desc = 蓬松的白衬衫配黑色裙子——完美衬托你的美貌，亲爱的！
 
 ent-ClothingUniformPastryDress = 甜点连衣裙
@@ -859,39 +859,39 @@ ent-ClothingUniformTimelessSkirt = 永恒裙装
 ent-ClothingUniformJumpskirtPunkSkirt = 朋克裙装and袜子
     .desc = 略带金属风，哥特味十足。
 
-ent-ClothingUniformJumpskirtCentcommDomesticFormalWear = 中央指挥部内务部门礼服wear
+ent-ClothingUniformJumpskirtCentcommDomesticFormalWear = 中央指挥部内务部正装
     .desc = 一条用于特殊场合的连衣裙。
 
-ent-ClothingUniformJumpskirtCentcommAdminFormalWear = 中央指挥部行政部门礼服wear
+ent-ClothingUniformJumpskirtCentcommAdminFormalWear = 中央指挥部行政部正装
     .desc = 一条用于特殊场合的连衣裙。
 
-ent-ClothingUniformJumpskirtCentcommCargoFormalWear = 中央指挥部货运部门礼服wear
+ent-ClothingUniformJumpskirtCentcommCargoFormalWear = 中央指挥部货运部正装
     .desc = 一条用于特殊场合的连衣裙。
 
-ent-ClothingUniformJumpskirtEngiCentcommFormalWear = 中央指挥部工程部门礼服wear
+ent-ClothingUniformJumpskirtEngiCentcommFormalWear = 中央指挥部工程部正装
     .desc = 一条用于特殊场合的连衣裙。
 
-ent-ClothingUniformJumpskirtCentcommIntelFormalWear = 中央指挥部情报部门礼服wear
+ent-ClothingUniformJumpskirtCentcommIntelFormalWear = 中央指挥部情报部正装
     .desc = 一条用于特殊场合的连衣裙。
 
-ent-ClothingUniformJumpskirtCentcommMedFormalWear = 中央指挥部医疗部门礼服wear
+ent-ClothingUniformJumpskirtCentcommMedFormalWear = 中央指挥部医疗部正装
     .desc = 一条用于特殊场合的连衣裙。
 
-ent-ClothingUniformJumpskirtCentcommResearchFormalWear = 中央指挥部科研部门礼服wear
+ent-ClothingUniformJumpskirtCentcommResearchFormalWear = 中央指挥部科研部正装
     .desc = 一条用于特殊场合的连衣裙。
 
-ent-ClothingUniformJumpskirtCentcommSecurityFormalWear = 中央指挥部安保部门礼服wear
+ent-ClothingUniformJumpskirtCentcommSecurityFormalWear = 中央指挥部安保部正装
     .desc = 一条用于特殊场合的连衣裙。
 
-ent-ClothingUniformJumpskirtCentcommSpecialOpsFormalWear = 中央指挥部特种行动部门礼服wear
+ent-ClothingUniformJumpskirtCentcommSpecialOpsFormalWear = 中央指挥部特种作战部正装
     .desc = 一条用于特殊场合的连衣裙。
 
-ent-MagistrateUniformSkirt = 裁判官's裙装
+ent-MagistrateUniformSkirt = 治安官连体裙
 
 ent-ClothingUniformJumpskirtSeniorParamedic = 资深急救员裙装
     .desc = 这些肩章标志着一名曾穿越火海与虚空、只为救助需要之人的急救员。
 
-ent-ClothingUniformJumpskirtNCT = NT职业导师's裙装
+ent-ClothingUniformJumpskirtNCT = NT职业培训师短裙
     .desc = 一件熨得笔挺的橄榄绿衬衫搭配一条利落的黑色裙子，献给那些致力于培养下一代的人。
 
 ent-ClothingUniformJumpskirtAssistant = 助理裙装
@@ -905,7 +905,7 @@ ent-ClothingUniformJumpsuitAbductor = 绑架者制服
 ent-ClothingUniformJumpsuitAtmosSyndie = 柔术师连体衣
     .desc = 我在上班。我不能离开工作岗位。工作就是呼吸。我正在检测空气质量。
 
-ent-MagistrateUniformSuit = 裁判官's连体衣
+ent-MagistrateUniformSuit = 治安官连体服
 
 ent-ClothingUniformJumpsuitNtrep = NT代表套装
     .desc = 那套最好别看到的西装。
@@ -913,10 +913,10 @@ ent-ClothingUniformJumpsuitNtrep = NT代表套装
 ent-ClothingUniformJumpsuitNtrepFormal = NT代表礼服套装
     .desc = 那套最好别看到的西装。
 
-ent-ClothingUniformJumpsuitNtrepTurtleNeck = NT代表's高领衫连体衣
+ent-ClothingUniformJumpsuitNtrepTurtleNeck = NT代表高领连体服
     .desc = 适合工作时想穿得更休闲的造型。
 
-ent-ClothingUniformJumpsuitNtrepNoble = NT代表's贵族式连体衣
+ent-ClothingUniformJumpsuitNtrepNoble = NT代表贵族连体服
     .desc = 一件更古典、更优雅的连体衣，设计上模仿旧地球贵族的时尚。
 
 ent-ClothingUniformJumpsuitBlueShield = 蓝盾套装
@@ -925,13 +925,13 @@ ent-ClothingUniformJumpsuitBlueShield = 蓝盾套装
 ent-ClothingUniformJumpsuitEliteBlueShield = 精英蓝盾套装
     .desc = 精英蓝盾干员的制服。要达到这种级别，你必须曾从[已编辑]手中保护过指挥部。
 
-ent-ClothingUniformJumpsuitBlueShieldShirt = 蓝盾干员's衬衫
+ent-ClothingUniformJumpsuitBlueShieldShirt = 蓝盾军官衬衫
     .desc = 为喜欢商务休闲风的蓝盾干员准备的衬衫和长裤。
 
-ent-ClothingUniformJumpsuitSalvageLead = 打捞领队's连体衣
+ent-ClothingUniformJumpsuitSalvageLead = 打捞组长连体服
     .desc = 这是一件利落的连体衣，配有一套结实的工装裤。它非常脏。
 
-ent-ClothingUniformJumpsuitMiningSpecialist = 采矿专员's连体衣
+ent-ClothingUniformJumpsuitMiningSpecialist = 采矿专家连体服
     .desc = 一套历经多代传承的采矿专员连体衣。它的身后拖着一层薄薄的灰尘。
 
 ent-ClothingUniformJumpsuitSeniorChemist = 资深药剂师连体衣
@@ -961,7 +961,7 @@ ent-ClothingUniformJumpsuitFormalSecoff = 礼服安保连体衣
 ent-ClothingUniformJumpsuitFormalSeniorSecoff = 礼服资深安保连体衣
     .desc = 资深安保干员的正式服装。
 
-ent-ClothingUniformJumpsuitDutyOfficer = 值班干员's制服
+ent-ClothingUniformJumpsuitDutyOfficer = 执勤军官制服
     .desc = 一套色彩醒目的安保制服，适合典狱长在镣铐另一头的搭档。
 
 ent-ClothingUniformJumpsuitFormalWarden = 典狱长礼服连体衣
@@ -979,7 +979,7 @@ ent-ClothingUniformJumpsuitServiceWorkerChef = 副厨师连体衣
 ent-ClothingUniformJumpsuitPerformerClown = 助理小丑连体衣
     .desc = 还不够格呵叫。
 
-ent-ClothingUniformJumpsuitPerformerMime = 哑剧演员apprentice连体衣
+ent-ClothingUniformJumpsuitPerformerMime = 哑剧学徒连体服
     .desc = 还得学会怎么保持安静……
 
 ent-ClothingUniformJumpsuitPerformerMusician = 伴奏乐手连体衣
@@ -1000,7 +1000,7 @@ ent-ClothingUniformJumpsuitLawyerPink = 粉色律师套装
 ent-ClothingUniformJumpsuitLawyerBlackTwo = 表演律师套装
     .desc = 一件时尚的黑色单品，律师和演艺人士都爱穿。
 
-ent-ClothingUniformJumpsuitLawyerBad = 无良律师's套装
+ent-ClothingUniformJumpsuitLawyerBad = 糟糕律师西装
     .desc = 一套大胆的西装。非常适合找到属于你的那条路，想去哪就去哪。
 
 ent-ClothingUniformJumpsuitSuitCheckered = 晚礼格纹套装
@@ -1009,13 +1009,13 @@ ent-ClothingUniformJumpsuitSuitCheckered = 晚礼格纹套装
 ent-ClothingUniformJumpsuitSuitTan = 晚礼米色套装
     .desc = 这套巧克力色晚礼服体现了奢华与优雅。合身的西装外套和喇叭裤塑造出精致轮廓，而浓郁的巧克力色调则增添了温暖与成熟感。非常适合特别的晚宴活动。
 
-ent-ClothingUniformJumpsuitSuitWaiter = 侍者's套装
+ent-ClothingUniformJumpsuitSuitWaiter = 服务员西装
     .desc = 这套侍者制服兼具风格与舒适。带衣领的上衣和翻边长裤营造出正式又放松的外观。围裙和领结等额外细节增添了俏皮感，让侍者以优雅和专业完成时尚造型。
 
-ent-ClothingUniformJumpsuitMimeSuaveWhite = 潇洒哑剧演员服装with白色pants
+ent-ClothingUniformJumpsuitMimeSuaveWhite = 潇洒哑剧白裤套装
     .desc = 一套搭配白色长裤的潇洒哑剧演员服装，将俏皮魅力与诱惑融为一体。这套装扮通常包括合身上衣、背带和白裤子，并带有醒目的黑白细节。非常适合打造既有趣又时髦的造型，散发出神秘与自信。
 
-ent-ClothingUniformJumpsuitMimeSuaveBlack = 潇洒哑剧演员服装with黑色pants
+ent-ClothingUniformJumpsuitMimeSuaveBlack = 潇洒哑剧黑裤套装
     .desc = 一套搭配黑色长裤的潇洒哑剧演员服装，将俏皮魅力与诱惑融为一体。这套装扮通常包括合身上衣、背带和白裤子，并带有醒目的黑白细节。非常适合打造既有趣又时髦的造型，散发出神秘与自信。
 
 ent-ClothingUniformJumpsuitCargoAlt = 货运套装

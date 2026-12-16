@@ -34,7 +34,7 @@ ent-ActionPAIPDA = 打开 PDA
 ent-ActionPAIConsole = 访问控制台
     .desc = 若你正插在控制台中，则打开控制台界面。
 
-ent-WizardPersonalAI = 巫师个人 AI 设备
+ent-WizardPersonalAI = 巫师个人AI装置
     .desc = 你魔力十足的伙伴，与你相伴其乐无穷！
 
 ent-BasePinata = 基础皮纳塔彩罐
@@ -531,7 +531,7 @@ ent-USSPUplinkImplanter = 苏维埃升链植入器
 ent-MagillitisSerumImplanter = 巨猿症血清植入器
     .desc = 一款专为注射皮下植入物而设计的紧凑型一次性注射器。使用后务必用肥皂擦洗以去除残留 DNA！
 
-ent-TSFMindShieldImplanter = 心灵护盾植入器
+ent-TSFMindShieldImplanter = TSF 心灵护盾植入器
     .desc = 一支一次性注射器，专用于注射皮下植入体。
 
 ent-DeathRattleImplanterTSF = 濒死警报植入器
@@ -774,7 +774,7 @@ ent-USSPUplinkImplant = 苏维埃升链植入物
 ent-MagillitisSerumImplant = 巨猿症血清植入物
     .desc = 一枚实验性生物芯片，能让人科动物发生不可逆的急速肌肉增生。副作用可能包括多毛症、暴怒发作，以及对香蕉永无止境的痴迷。
 
-ent-TSFMindShieldImplant = 心灵护盾植入物
+ent-TSFMindShieldImplant = TSF 心灵护盾植入物
     .desc = 该植入物会确保你对太阳联邦的忠诚，并防止心灵控制装置生效。
 
 ent-DeathRattleImplantTSF = 濒死警报植入物

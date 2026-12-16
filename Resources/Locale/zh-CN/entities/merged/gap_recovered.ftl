@@ -1,4 +1,4 @@
-ent-BaseItem = 物品
+ent-BaseItem = 剪刀
 
 ent-BaseStorageItem = 储物物品
 

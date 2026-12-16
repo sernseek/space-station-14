@@ -137,7 +137,7 @@ ent-MobK9 = 安保警犬
 ent-MobMeowl = 喵鸮
     .desc = 进化的巅峰，银河两侧效率最高的害虫猎手。在每颗星球上都被视为高度入侵物种。
 
-ent-MobMobroach = 蛾蟑螂
+ent-MobMobroach = 蛾蠊
     .desc = 这只小蛾蟑螂身上有……那是一副手铐吗？
 
 ent-MobNeoArachnid = 乌里斯特·麦克网斯特
