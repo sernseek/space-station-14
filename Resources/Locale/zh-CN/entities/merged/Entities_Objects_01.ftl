@@ -2,16 +2,16 @@ ent-DrinkJuiceLimeCarton = 青柠汁
     .desc = 酸甜可口。
 
 ent-DrinkJuiceOrangeCarton = 橙汁
-    .desc = 既富含维生素，又美味可口！
+    .desc = 富含维生素与美味！
 
 ent-DrinkJuiceTomatoCarton = 番茄汁
-    .desc = 嗯，至少它看起来像番茄汁。红成这样，谁分得清呢。
+    .desc = 好吧，至少它看起来像番茄汁。红成那样，你也分不出来。
 
 ent-DrinkCoconutWaterCarton = 椰子水
-    .desc = 椰子最重要的是内在。
+    .desc = 椰子内部才是精华所在。
 
 ent-DrinkCreamCarton = 奶油
-    .desc = 这是奶油，用牛奶做的。你还以为里面能有什么？
+    .desc = 这是奶油。牛奶做的。不然你以为里面还能有什么？
 
 ent-DrinkJuiceLemonCarton = 柠檬汁
     .desc = 第一口酸，接下来还是酸。
@@ -20,13 +20,13 @@ ent-DrinkJuicePineappleCarton = 菠萝汁
     .desc = 喝起来像一场远离太空的热带假期。
 
 ent-DrinkMilkCarton = 牛奶
-    .desc = 由哺乳动物乳腺分泌的不透明白色液体。
+    .desc = 哺乳动物乳腺分泌的不透明白色液体。
 
 ent-DrinkSoyMilkCarton = 豆奶
-    .desc = 洁白、营养又充满豆香！
+    .desc = 洁白又营养的大豆美味！
 
 ent-DrinkOatMilkCarton = 燕麦奶
-    .desc = 这是燕麦奶，浅褐色，营养又美味！
+    .desc = 燕麦奶。棕褐色又营养的美味！
 
 ent-DrinkJuiceLimeCartonXL = XL 青柠汁
     .desc = 酸甜可口。
@@ -39,10 +39,10 @@ ent-DrinkCreamCartonXL = XL 奶油
 
 
 ent-DrinkAbsintheBottleFull = 绿越狱者苦艾酒
-    .desc = 只消一口，你就知道今晚肯定会很尽兴。
+    .desc = 只喝一口，你就知道自己会玩得很开心。
 
 ent-DrinkBlueCuracaoBottleFull = 蓝柑小姐
-    .desc = 果香浓郁、蓝得出奇的酒。喝了也不能让你施展第五种魔法。
+    .desc = 一种果香浓郁、蓝得不同寻常的饮品。不会让饮用者掌握第五魔法。
 
 ent-DrinkBottleOfNothingFull = 虚无之瓶
     .desc = 一只装满了虚无的瓶子。
@@ -51,16 +51,16 @@ ent-DrinkChampagneBottleFull = 香槟酒瓶
     .desc = 只有缺乏想象力的人才找不到开香槟的理由。
 
 ent-DrinkCognacBottleFull = 干邑酒瓶
-    .desc = 经过多次蒸馏和多年陈酿制成，甜美而烈性十足。这次你最好别再大喊“废物安保”了。
+    .desc = 一种甜美而烈度很高的酒，经过多次蒸馏和多年陈酿而成。这次你最好别大喊“SHITCURITY”。
 
 ent-DrinkGrenadineBottleFull = 荆棘玫瑰石榴糖浆瓶
     .desc = 酸甜可口的酒吧糖浆，用来为饮品增色添味。
 
 ent-DrinkGinBottleFull = 噬恶者金酒
-    .desc = 一瓶产自新伦敦空间站的优质金酒。
+    .desc = 一瓶高品质金酒，产自新伦敦空间站。
 
 ent-DrinkGildlagerBottleFull = 金箔猎手酒瓶
-    .desc = 酒精度数 100 度的肉桂烈酒，专为春假里嗜酒的少女酿制。
+    .desc = 100 proof 肉桂烈酒，专为春假期间喝到烂醉的少女们打造。
 
 ent-DrinkCoffeeLiqueurBottleFull = 咖啡利口酒瓶
     .desc = 有咖啡的绝佳风味，却没有咖啡的任何好处。
@@ -69,37 +69,37 @@ ent-DrinkMelonLiquorBottleFull = 翡翠蜜瓜酒
     .desc = 一瓶 46 度的翡翠蜜瓜酒，清甜爽口。
 
 ent-DrinkPatronBottleFull = 包装大师培恩龙舌兰酒瓶
-    .desc = 掺有银丝的龙舌兰酒，供应于银河各处的太空夜店。
+    .desc = 银纹龙舌兰酒，在全银河的太空夜店里供应。
 
 ent-DrinkPoisonWinebottleFull = 术士天鹅绒酒瓶
-    .desc = 多么精美的包装，这酒肯定品质上乘！年份一定也很惊人！
+    .desc = 这包装真讨喜，里面肯定是高品质葡萄酒！年份一定惊人！
 
 ent-DrinkRumBottleFull = 皮特舰长古巴香料朗姆酒
-    .desc = 这可不只是朗姆酒。哦不，它简直是装在瓶里的恶作剧。
+    .desc = 这可不只是朗姆酒，哦不。这简直是一瓶“GRIFF”。
 
 ent-DrinkTequilaBottleFull = 卡卡沃保质龙舌兰酒瓶
-    .desc = 采用优质石油馏分、纯正沙利度胺及其他上等原料酿制！
+    .desc = 用高级石油馏分、纯沙利度胺以及其他优质原料制成！
 
 ent-DrinkVermouthBottleFull = 金眼苦艾酒瓶
-    .desc = 甜美，甜美的干爽！
+    .desc = 甜美的干爽！
 
 ent-DrinkVodkaBottleFull = 伏特加酒瓶
-    .desc = 啊，伏特加。全世界俄罗斯人的首选饮料，也是首选燃料。
+    .desc = 啊，伏特加。全世界俄罗斯人首选的饮品兼燃料。
 
 ent-DrinkWhiskeyBottleFull = 吉特叔叔特藏威士忌
-    .desc = 在核掩体隧道里温柔熟成的优质单一麦芽威士忌。隧道威士忌万岁！
+    .desc = 高级单一麦芽威士忌，在核避难所隧道中温柔陈酿。隧道威士忌最棒。
 
 ent-DrinkWineBottleFull = 双胡子特制葡萄酒瓶
-    .desc = 酒瓶周围萦绕着一丝令人不安又坐立难安的气息。
+    .desc = 瓶身散发着一缕不安与蛋疼的气息。
 
 ent-DrinkAleBottleFullGrowler = 熔岩艾尔大啤酒壶
     .desc = 真正矮人的首选饮料。XL 大啤酒壶装。
 
-ent-DrinkBeerBottleFull = 啤酒瓶 # beer it is. coffee. beer? coff-ee? be-er? c-o... b-e
-    .desc = 由麦芽谷物、啤酒花、酵母和水酿制的酒精饮料。
+ent-DrinkBeerBottleFull = 啤酒瓶
+    .desc = 一种由发芽谷物、啤酒花、酵母和水酿成的酒精饮料。
 
 ent-DrinkAleBottleFull = 熔岩艾尔酒瓶
-    .desc = 真正矮人的首选饮料。
+    .desc = 真正矮人的首选饮品。
 
 ent-DrinkSakeBottleFull = 小清酒瓶
     .desc = 次日清晨的悔意似乎也在啃咬着瓶身。
@@ -142,7 +142,7 @@ ent-DrinkIceJug = 冰壶
     .desc = 顽固不化的水。真够酷的。
 
 ent-DrinkCoconutWaterJug = 椰子水壶
-    .desc = 椰子最重要的是内在。
+    .desc = 精华就在椰子里面。
 
 ent-DrinkCoffeeJug = 咖啡壶
     .desc = 热乎乎的提神汁。
@@ -364,7 +364,7 @@ ent-DrinkShotGlass = 烈酒杯
 ent-DrinkIceBucket = 冰桶
     .desc = 一桶清爽的冰。禁止拿来玩同名挑战！
 
-ent-DrinkTeapot = 茶壶  # short and stout
+ent-DrinkTeapot = 茶壶
     .desc = 一只优雅的茶壶，浑身散发着格调。
 
 ent-DrinkCanPack = 六罐装饮料
@@ -638,7 +638,7 @@ ent-FoodCakeCottonSlice = 棉花蛋糕片
     .desc = 一片棉花蛋糕。只舔糖霜也没关系。
 
 ent-FoodCakeBerryDelight = 莓果喜悦蛋糕
-    .desc = 这是一块正在逼近的蛋糕。
+    .desc = 这是一块正在靠近的蛋糕。
 
 ent-FoodCakeBerryDelightSlice = 莓果喜悦蛋糕片
     .desc = 叉上一口，让饥饿彻底孤立无援。
@@ -742,10 +742,10 @@ ent-FoodDonutBluePumpkin = 蓝南瓜甜甜圈
     .desc = 配一杯舒缓醉人的蓝南瓜饮料很棒。
 
 ent-FoodDonutBungo = 邦果甜甜圈
-    .desc = 配一罐嬉皮之悦很棒。
+    .desc = 配上一罐嬉皮士快乐水简直绝了。
 
 ent-FoodDonut = 抹茶甜甜圈
-    .desc = 其中的茶氨酸能让人放松，却不会欣快。配一杯茶很棒。
+    .desc = 这款甜甜圈中的 L-茶氨酸能让人放松，但不会带来欣快感。配上一杯茶再合适不过。
 
 ent-FoodDonutSweetpea = 香豌豆甜甜圈
     .desc = 配一瓶堡垒波本威士忌很棒！
@@ -772,10 +772,10 @@ ent-FoodDonutJellyBluePumpkin = 蓝南瓜果酱甜甜圈
     .desc = 配一杯舒缓醉人的蓝南瓜饮料很棒。
 
 ent-FoodDonutJellyBungo = 邦果果酱甜甜圈
-    .desc = 配一罐嬉皮之悦很棒。
+    .desc = 配上一罐嬉皮士快乐水简直绝了。
 
 ent-FoodDonutJelly = 抹茶果酱甜甜圈
-    .desc = 其中的茶氨酸能让人放松，却不会欣快。配一杯茶很棒。
+    .desc = 这款果酱甜甜圈中的 L-茶氨酸能让你放松，但不会让你嗨起来。配上一杯茶简直绝了。
 
 ent-FoodDonutJellySweetpea = 香豌豆果酱甜甜圈
     .desc = 配一瓶堡垒波本威士忌很棒！
@@ -802,7 +802,7 @@ ent-FoodBakedMuffinChocolate = 巧克力松饼
 ent-FoodBakedMuffinBanana = 香蕉松饼
     .desc = 美味又松软的香蕉松饼。
 
-ent-FoodBakedBunHoney = 蜂蜜面包卷 #TODO honey
+ent-FoodBakedBunHoney = 蜂蜜面包卷
     .desc = 涂有蜂蜜、黏甜可口的糕点面包卷。
 
 ent-FoodBakedBunHotX = 热十字面包
@@ -824,7 +824,7 @@ ent-FoodBakedCookieSugar = 糖霜曲奇
     .desc = 就像妈妈以前做的一样。
 
 ent-FoodBakedNugget = 鸡块
-    .desc = 一块勉强捏出某种物体形状的“鸡”块。 # Should change depending on name.
+    .desc = 一块勉强捏出某种物体形状的“鸡”块。
 
 ent-FoodBakedPancake = 松饼
     .desc = 松软的煎饼，比华夫饼更柔软、更优秀的亲戚。
@@ -842,7 +842,7 @@ ent-FoodBakedWaffleSoy = 大豆华夫饼
     .desc = 你感觉更健康了，而且……更有女人味？
 
 ent-FoodBakedWaffleSoylent = 索伦特华夫饼
-    .desc = 不是人做的，真的。 # Definitely people
+    .desc = 不是人做的，真的。
 
 ent-FoodBakedWaffleRoffle = 罗弗尔华夫饼
     .desc = 罗弗尔公司出品的华夫饼。

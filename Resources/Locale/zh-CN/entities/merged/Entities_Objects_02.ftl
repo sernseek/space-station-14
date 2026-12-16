@@ -211,22 +211,22 @@ ent-FoodBurgerCat = 猫肉汉堡
 ent-FoodBurgerCheese = 芝士汉堡
     .desc = 这位高贵的汉堡身披金色芝士，骄傲地挺立着。
 
-ent-FoodBurgerChicken = 鸡肉三明治 # 给欧洲人的汉堡
+ent-FoodBurgerChicken = 鸡肉三明治
     .desc = 美味的鸡肉三明治，据说它的收益会用于推动把太空边疆的缴械行为定为犯罪。
 
 ent-FoodBurgerClown = 小丑汉堡
     .desc = 味道真滑稽……
 
-ent-FoodBurgerCorgi = 柯基汉堡 # 不是咖喱汉堡
+ent-FoodBurgerCorgi = 柯基汉堡
     .desc = 人事主管的最爱！
 
 ent-FoodBurgerCrab = 蟹肉汉堡
     .desc = 一块美味的蟹肉饼被拍在两片面包之间。
 
-ent-FoodBurgerCrazy = 疯狂汉堡 # 给欧洲人的汉堡
+ent-FoodBurgerCrazy = 疯狂汉堡
     .desc = 这看起来像是某个穿风衣的疯癫小丑会做出的食物。
 
-ent-FoodBurgerDuck = 鸭肉三明治 # 给那些病态混蛋的汉堡
+ent-FoodBurgerDuck = 鸭肉三明治
     .desc = 鸭肉三明治；只有丧心病狂的人才敢吃如此可爱生物的肉。
 
 ent-FoodBurgerEmpowered = 充能汉堡
@@ -611,7 +611,7 @@ ent-FoodMeatSnake = 生蛇肉
     .desc = 一长条蛇肉，希望它没毒。
 
 ent-FoodMeatXeno = 生异形肉
-    .desc = 一大块滴着酸液的异形生肉。
+    .desc = 一大块异形肉，还在滴酸液。
 
 ent-FoodMeatRouny = 生罗尼肉
     .desc = 一块取自无辜红色朋友的肉。
@@ -686,7 +686,7 @@ ent-FoodMeatMeatballCooked = 肉丸
     .desc = 一颗熟肉丸，适合加入其他菜肴……水果类除外。
 
 ent-FoodMeatPattyCooked = 熟肉饼
-    .desc = 一片熟肉饼。
+    .desc = 一块熟肉饼。
 
 ent-FoodMeatSnailCooked = 水煮蜗牛
     .desc = 加盐更佳。
@@ -698,7 +698,7 @@ ent-FoodMeatDragonCooked = 龙排
     .desc = 在大多数空间站，往这上面淋番茄酱都算死罪。
 
 ent-FoodMeatCutlet = 生肉排
-    .desc = 一片生肉排。
+    .desc = 一块生肉排。
 
 ent-FoodMeatBearCutlet = 生熊肉排
     .desc = 一片非常有男子气概的生熊肉排。
@@ -719,7 +719,7 @@ ent-FoodMeatSpiderCutlet = 生蜘蛛肉排
     .desc = 一片生蜘蛛肉排。真是卡夫卡式。
 
 ent-FoodMeatXenoCutlet = 生异形肉排
-    .desc = 一大块滴着酸液的异形生肉。
+    .desc = 一块生异形肉排，还在滴酸液。
 
 ent-FoodMeatTomatoCutlet = 生杀手番茄排
     .desc = 从番茄肉块上切下的一片。
@@ -728,7 +728,7 @@ ent-FoodMeatSalamiSlice = 萨拉米香肠片
     .desc = 一片腌制萨拉米香肠。
 
 ent-FoodMeatDragonCutlet = 生龙肉排
-    .desc = 一片生龙肉排。
+    .desc = 一块生龙肉排。
 
 ent-FoodMeatCutletCooked = 肉排
     .desc = 一片熟肉排，需要加点调味料。
@@ -868,7 +868,7 @@ ent-FoodApple = 苹果
     .desc = 一小块伊甸园。
 
 ent-FoodGoldenApple = 金苹果
-    .desc = 它不该是立方体的吗？
+    .desc = 它应该是立方体形状的，不是吗？
 
 ent-FoodCocoaPod = 可可果荚
     .desc = 巧克力永远不嫌多！

@@ -92,7 +92,7 @@ ent-ActionAnatomicPanacea = 解剖学万灵药
     .desc = 治愈自身的疾病、残疾、辐射、毒素、醉酒和脑损伤。消耗 30 点化学物质。
 
 ent-ActionAugmentedEyesight = 增强视觉
-    .desc = 切换闪光防护。必须将其关闭才能使用其他视觉强化。 # Starlight
+    .desc = 切换闪光防护。必须将其关闭才能使用其他视觉强化。
 
 ent-ActionNightEyesight = 夜视视觉
     .desc = 切换夜视。
@@ -134,7 +134,7 @@ ent-ActionRetractableItemAdvancedClaws = 高级利爪
     .desc = 伸出或收回你的利爪！
 
 ent-ActionToggleCyberLimb = 切换义肢
-    .desc = 切换义肢。
+    .desc = 切换肢体。
 
 ent-ActionToggleCyberHandLeft = 切换手部
     .desc = 切换左手
@@ -176,10 +176,10 @@ ent-ActionActivateMagillitisSerumImplant = 巨猿症血清
     .desc = 一种实验性生物芯片，会使人科生物的肌肉不可逆地快速生长。副作用可能包括多毛症、暴力冲动，以及对香蕉永无止境的热爱。
 
 ent-ActionActivateBluespaceImplant = 高级蓝空间皮下植入物，激活后会将使用者传送至远处。
-    .desc = 高级蓝空间皮下植入物，激活后会将使用者传送至远处。
+    .desc = 一种高级皮下植入物，激活后会将使用者传送至远处。
 
 ent-ActionActivateRedspaceImplant = 高级红空间皮下植入物，激活后会将使用者传送至远处。
-    .desc = 高级红空间皮下植入物，激活后会将使用者传送至远处。
+    .desc = 一种高级皮下植入物，激活后会将使用者传送至远处。
 
 ent-ActionActivateGearAcidifier = 启动装备溶酸器
     .desc = 启动装备溶酸器，溶毁你的装备，但让身体保持完整
@@ -248,7 +248,7 @@ ent-ActionOpenSKBUplinkImplant = 打开 Svyaz-UZL
     .desc = 打开植入你皮下的 SKB 升链
 
 ent-ProjectileWebball = 蛛网球
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-ActionAcidVent = 酸蚀通风口
     .desc = 溶开焊死的通风口。

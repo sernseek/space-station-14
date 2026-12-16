@@ -111,23 +111,23 @@ ent-ChemDispenserEmpty = 化学品分配器
 
 
 ent-AirlockMaint = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatch = 气密舱口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockXenoborg = 异形赛博格气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchMaintenance = 维护舱口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchSyndicate = 气密舱口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 
 ent-PinionAirlockAssembly = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 
 ent-AirlockAssembly = 气闸门组件
@@ -135,7 +135,7 @@ ent-AirlockAssembly = 气闸门组件
 
 
 ent-AirlockGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 
 ent-AirlockShuttleAssembly = 外部气闸门组件
@@ -153,31 +153,31 @@ ent-FirelockEdge = 防火闸
 
 
 ent-MetalDoor = 金属门
-    .desc = 一种用于建造或分隔区域的结构。
+    .desc = 一扇门，它会通向何方？
 
 ent-PlasmaDoor = 等离子门
-    .desc = 一种用于建造或分隔区域的结构。
+    .desc = 一扇门，它会通向何方？
 
 ent-GoldDoor = 金门
-    .desc = 一种用于建造或分隔区域的结构。
+    .desc = 一扇门，它会通向何方？
 
 ent-SilverDoor = 银门
-    .desc = 一种用于建造或分隔区域的结构。
+    .desc = 一扇门，它会通向何方？
 
 ent-BananiumDoor = 香蕉矿门
-    .desc = 一种用于建造或分隔区域的结构。
+    .desc = 一扇门，它会通向何方？
 
 ent-WoodDoor = 木门
-    .desc = 一种用于建造或分隔区域的结构。
+    .desc = 一扇门，它会通向何方？
 
 ent-PaperDoor = 纸门
-    .desc = 一种用于建造或分隔区域的结构。
+    .desc = 一扇门，它会通向何方？
 
 ent-WebDoor = 蛛网门
     .desc = 一扇通往蜘蛛之地的门……也可能只是通往一间失压房间。
 
 ent-CardDoor = 纸板门
-    .desc = 一种用于建造或分隔区域的结构。
+    .desc = 一扇门，它会通向何方？
 
 ent-IronstoneDoor = 铁石门
     .desc = 一扇由刻满符文的石头制成的神秘大门。
@@ -193,7 +193,7 @@ ent-BaseSecretDoorAssembly = 暗门组件
     .desc = 它会打开，也会关闭，或许还会把你夹扁。
 
 ent-SolidSecretDoor = 实心墙
-    .desc = 把空气留在里面，把助理挡在外面。
+    .desc = 把空气关在里面，把助理挡在外面。
 
 
 ent-BlastDoorFrame = 防爆门框架
@@ -436,43 +436,43 @@ ent-SeatBase = 椅子
     .desc = 你会坐在上面。自愿也好，被迫也罢。
 
 ent-UnanchoredChairBase = 椅子
-    .desc = 你会坐在这上面。自愿也好，被迫也罢。
+    .desc = 你坐在这把椅子上。要么自愿，要么被逼。
 
 ent-ChairBase = 椅子
-    .desc = 你可以坐在上面。自愿也好，被迫也罢。
+    .desc = 你坐在这把椅子上。要么自愿，要么被逼。
 
 ent-OfficeChairBase = 椅子
-    .desc = 你坐在这上面。自愿也好，被迫也罢。
+    .desc = 你坐在这把椅子上。要么自愿，要么被逼。
 
 ent-StoolBase = 凳子
-    .desc = 你会坐在这上面。自愿也好，被迫也罢。
+    .desc = 你坐在这把椅子上。要么自愿，要么被逼。
 
 ent-Chair = 椅子
-    .desc = 你可以坐在上面。自愿也好，被迫也罢。
+    .desc = 你坐在这把椅子上。要么自愿，要么被逼。
 
 ent-ChairGreyscale = 椅子
-    .desc = 你可以坐在上面。自愿也好，被迫也罢。
+    .desc = 你坐在这把椅子上。要么自愿，要么被逼。
 
 ent-Stool = 凳子
     .desc = 请把屁股放上去。
 
 ent-StoolBar = 酒吧凳
-    .desc = 你会坐在这上面。自愿也好，被迫也罢。
+    .desc = 你坐在这把椅子上。要么自愿，要么被逼。
 
 ent-ChairBrass = 黄铜椅
-    .desc = 你可以坐在上面。自愿也好，被迫也罢。
+    .desc = 你坐在这把椅子上。要么自愿，要么被逼。
 
 ent-ChairOfficeLight = 白色办公椅
-    .desc = 你可以坐在上面。自愿也好，被迫也罢。
+    .desc = 你坐在这把椅子上。要么自愿，要么被逼。
 
 ent-ChairOfficeDark = 黑色办公椅
-    .desc = 你可以坐在上面。自愿也好，被迫也罢。
+    .desc = 你坐在这把椅子上。要么自愿，要么被逼。
 
 ent-ChairPilotSeat = 驾驶座
     .desc = 一艘名舰的驾驶座。
 
 ent-ChairWood = 木椅
-    .desc = 你可以坐在上面。自愿也好，被迫也罢。
+    .desc = 你坐在这把椅子上。要么自愿，要么被逼。
 
 ent-ChairRitual = 仪式椅
     .desc = 看起来不太舒服。
@@ -499,7 +499,7 @@ ent-WoodenBench = 木制长椅
     .desc = 被木刺扎到了？好吧，至少它很环保。
 
 ent-ChairXeno = 异形椅
-    .desc = 你可以坐在上面。自愿也好，被迫也罢。
+    .desc = 你坐在这把椅子上。要么自愿，要么被逼。
 
 
 ent-Memorial = 纪念碑
@@ -594,7 +594,7 @@ ent-LightPostSmall = 小型立柱灯
     .desc = 一盏始终通电的灯。
 
 ent-PoweredLightPostSmallEmpty = 小型立柱灯
-    .desc = 一盏小型立柱灯。
+    .desc = 一盏小型灯柱。
 
 ent-PoweredLightPostSmall = 小型立柱灯
     .desc = 一具灯座。装上灯管后会消耗电力并发出光亮。
@@ -664,7 +664,7 @@ ent-ComputerCriminalRecords = 安保记录计算机
     .desc = 可用于访问安保记录。
 
 ent-ComputerStationRecords = 雇员记录计算机
-    .desc = 可用于查阅雇员记录。
+    .desc = 可用于查看雇员记录。
 
 ent-ComputerCrewMonitoring = 船员监控台
     .desc = 用于监控大多数船员制服内置的已启用生命体征传感器。
@@ -703,19 +703,19 @@ ent-ComputerCargoOrders = 货运申请计算机
     .desc = 用于订购物资和批准申请。
 
 ent-ComputerCargoOrdersEngineering = 工程部申请计算机
-    .desc = 供工程部订购物资。
+    .desc = 供工程部订购物资使用。
 
 ent-ComputerCargoOrdersMedical = 医疗部申请计算机
-    .desc = 供医疗部订购物资。
+    .desc = 供医疗部订购物资使用。
 
 ent-ComputerCargoOrdersScience = 科研部申请计算机
-    .desc = 供科研部订购物资。
+    .desc = 供科研部订购物资使用。
 
 ent-ComputerCargoOrdersSecurity = 安保部申请计算机
-    .desc = 供安保部订购物资。
+    .desc = 供安保部订购物资使用。
 
 ent-ComputerCargoOrdersService = 服务部申请计算机
-    .desc = 供服务部订购物资。
+    .desc = 供服务部订购物资使用。
 
 ent-ComputerCargoBounty = 货运悬赏计算机
     .desc = 用于管理当前生效的悬赏。
@@ -763,7 +763,8 @@ ent-StationAiFixerComputer = AI 修复控制台
     .desc = 用于修复受损的人工智能。
 
 ent-ComputerNukieDelivery = 辛迪加投送计算机
-    .desc = 一台能通过蓝空间为核弹行动传送特定装备的计算机。\n其电路板与框架融为一体，拆解后无法回收。
+    .desc = 一台能为核弹行动用蓝空间传送特定装备的计算机。
+        电路板已集成在机架内，拆解后无法回收。
 
 
 ent-ComputerFrame = 计算机框架
@@ -1086,7 +1087,7 @@ ent-VendingMachineMedicalBase = 纳米医疗民用型
     .desc = 一台医用药物分配器。只供应天然化学品！
 
 ent-VendingMachineMedical = 纳米医疗加强版
-    .desc = 一台医疗药品分配器。只用天然化学品！
+    .desc = 这是一台医疗药品售货机。仅限天然化学物质！
 
 ent-VendingMachineNutri = 营养至上
     .desc = 一台装有植物营养剂和植物学工具的自动售货机。

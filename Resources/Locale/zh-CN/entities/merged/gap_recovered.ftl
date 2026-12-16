@@ -299,17 +299,17 @@ ent-ThrowingStarNinja = 忍者手里剑
 ent-BaseWeaponRevolver = 基础左轮手枪
     .desc = 掏枪、瞄准、砰砰响。
 
-ent-WeaponRevolverDeckard = 戴卡德 # Starlight, capitalization
-    .desc = 一把工艺精美的定制左轮手枪，没时间做沃伊特-坎普夫测试时就用它。弹巢可装6发.45马格南弹。 # Starlight, 5 -> 6
+ent-WeaponRevolverDeckard = 戴卡德
+    .desc = 一把工艺精美的定制左轮手枪，没时间做沃伊特-坎普夫测试时就用它。弹巢可装6发.45马格南弹。
 
-ent-WeaponRevolverInspector = 督察 # Starlight, capitalization
-    .desc = 一款由多家公司生产的双动式左轮手枪。在民用市场上随处可见，因此深受私家侦探欢迎。光是握着它，你就觉得自己走运了。弹巢可装8发.45马格南弹。 # Starlight 6 -> 8
+ent-WeaponRevolverInspector = 督察
+    .desc = 一款由多家公司生产的双动式左轮手枪。在民用市场上随处可见，因此深受私家侦探欢迎。光是握着它，你就觉得自己走运了。弹巢可装8发.45马格南弹。
 
-ent-WeaponRevolverMateba = 马特巴 # Starlight, capitalization
-    .desc = 纳米传讯近乎传说的精锐“死亡小队”特遣队所使用的现代左轮手枪。独特的扳机机构与枪管位置带来极高射速，同时大幅减少枪口上跳。许多人曾直视这根枪管，却鲜有人能活着讲述经历。弹巢可装6发.45马格南弹。 # SL
+ent-WeaponRevolverMateba = 马特巴
+    .desc = 纳米传讯近乎传说的精锐“死亡小队”特遣队所使用的现代左轮手枪。独特的扳机机构与枪管位置带来极高射速，同时大幅减少枪口上跳。许多人曾直视这根枪管，却鲜有人能活着讲述经历。弹巢可装6发.45马格南弹。
 
-ent-WeaponRevolverPython = 蟒蛇 # Starlight, capitalization
-    .desc = 辛迪加制造的强力双动式左轮手枪。声势浩大又十分惹眼，最适合想要表明态度的特工。弹巢可装6发.45马格南弹，还能进行双发点射，给人真正的痛击。 # Starlight
+ent-WeaponRevolverPython = 蟒蛇
+    .desc = 辛迪加制造的强力双动式左轮手枪。声势浩大又十分惹眼，最适合想要表明态度的特工。弹巢可装6发.45马格南弹，还能进行双发点射，给人真正的痛击。
 
 ent-WeaponRevolverPirate = 海盗左轮手枪
     .desc = 太空海盗手工制作的粗糙单动式左轮手枪。老旧且锈迹斑斑，却不知为何仍能开火。弹巢可装5发.45马格南弹。
@@ -321,19 +321,17 @@ ent-WeaponRifleAk = AKMS
     .desc = 一款源自古地球设计、略显破旧的战斗步枪。凭借久负盛名的可靠性和易于制造的设计，深受罪犯、民兵和恐怖分子青睐。使用.30步枪弹匣供弹。
 
 ent-WeaponRifleLecter = 莱克特
-    .desc = "纳米传讯与太阳系政府广泛使用的热门导气式战斗步枪。支持半自动或全自动射击，凭借出色的精度、制止力和可靠性，可胜任各种环境。\n使用.20步枪弹匣供弹。" # SL
+    .desc = 广受欢迎的气动式战斗步枪，被纳米传讯和 SolGov 大量使用。可半自动或全自动射击，其精度、停止作用和可靠性使其在各种环境下都表现出色。
+        使用 .20 步枪弹匣供弹。
 
 ent-WeaponRifleLecterXL8 = XL8
     .desc = 实验型莱克特 8
         一把贵得离谱的军用级突击步枪，集成瞄具。
         使用 .20 步枪弹。
-    .desc =
-        实验型莱克特 8
-        一款贵得离谱、配有集成式瞄具的军用级突击步枪。
-        使用 .20 步枪弹。
 
 ent-WeaponRifleEstoc = 刺剑精确射手步枪
-    .desc = 一款采用三发点射的精确射手步枪。刺剑是作为莱克特的远程对应型号设计的，配有加长的20英寸枪管和望远瞄具。\n使用.20步枪弹匣供弹。
+    .desc = 一款以三发点射开火的精确射手步枪。Estoc 被设计为 Lecter 的远程对应型号，配备加长至 20 英寸的枪管和望远镜式瞄具。
+        使用 .20 步枪弹匣供弹。
 
 ent-BaseWeaponSubMachineGun = 基础冲锋枪
     .desc = 掏枪、瞄准、砰砰响。
@@ -344,14 +342,14 @@ ent-WeaponSubMachineGunAtreides = 厄崔迪
 ent-WeaponSubMachineGunC20r = C-20r冲锋枪
     .desc = 一款经典且普及的冲锋枪，因被戈尔莱克斯掠夺者广泛使用而臭名昭著。作为华夫公司首批自主设计的武器之一，至今仍在服役。使用.35冲锋枪弹匣供弹。
 
-ent-WeaponSubMachineGunC20rROW = C-20r ROW #I think ROW stands for Recharging Onboard Weapon so i'm following the L6C's example
+ent-WeaponSubMachineGunC20rROW = C-20r ROW
     .desc = 供赛博格使用的点射型C-20r冲锋枪。通过内部弹药制造器即时生产.35口径弹药，制造器会缓慢自行充能。
 
 ent-WeaponSubMachineGunDrozd = 德罗兹德
-    .desc = 纳米传讯轻武器部门制造的现代冲锋枪。点射模式射速极高，适合封锁防守角度或远距离接敌。使用.35冲锋枪弹匣供弹。 # SL
+    .desc = 纳米传讯轻武器部门制造的现代冲锋枪。点射模式射速极高，适合封锁防守角度或远距离接敌。使用.35冲锋枪弹匣供弹。
 
 ent-WeaponSubMachineGunWt550 = WT550
-    .desc = WT550是一款真正独特的枪械，由纳米传讯轻武器部门设计，是一把单手即可完全操控的紧凑型冲锋枪。枪内装有罕见的后坐缓冲装置，使用特制的顶部供弹式.35弹匣。 # SL
+    .desc = WT550是一款真正独特的枪械，由纳米传讯轻武器部门设计，是一把单手即可完全操控的紧凑型冲锋枪。枪内装有罕见的后坐缓冲装置，使用特制的顶部供弹式.35弹匣。
 
 ent-WeaponSubMachineGunBriefcase = 棕色公文包
     .desc = 适合用手携带物品。
@@ -360,40 +358,40 @@ ent-BaseWeaponShotgunAny = 基础霰弹枪
     .desc = 掏枪、瞄准、砰砰响。
 
 ent-WeaponShotgunBulldog = 斗牛犬
-    .desc = 一款用于近距离作战的弹匣供弹式自动霰弹枪，后坐力像打了类固醇的骡子一样凶猛。使用12号霰弹。 # Starlight: .50 -> 12 gauge
+    .desc = 一款用于近距离作战的弹匣供弹式自动霰弹枪，后坐力像打了类固醇的骡子一样凶猛。使用12号霰弹。
 
 ent-WeaponShotgunDoubleBarreled = 双管霰弹枪
-    .desc = 永不过时的经典之作。使用12号霰弹。 # Starlight: .50 -> 12 gauge
+    .desc = 永不过时的经典之作。使用12号霰弹。
 
 ent-WeaponShotgunDoubleBarreledRubber = 双管霰弹枪
-    .desc = 永不过时的经典之作。使用12号霰弹。 # Starlight: .50 -> 12 gauge
+    .desc = 永不过时的经典之作。使用12号霰弹。
 
 ent-WeaponShotgunEnforcer = 哨兵
-    .desc = 一款高档半自动霰弹枪，所有安保力量的骄傲。使用12号霰弹。 # Starlight: .50 -> 12 gauge
+    .desc = 一款高档半自动霰弹枪，所有安保力量的骄傲。使用12号霰弹。
 
 ent-WeaponShotgunKammerer = 卡默勒
-    .desc = 一款老而可靠的设计，深受多个世界的非正规武装喜爱。使用12号霰弹。 # Starlight: .50 -> 12 gauge
+    .desc = 一款老而可靠的设计，深受多个世界的非正规武装喜爱。使用12号霰弹。
 
 ent-WeaponShotgunSawn = 短管霰弹枪
-    .desc = 酷毙了！使用12号霰弹。 # Starlight: .50 -> 12 gauge
+    .desc = 酷毙了！使用12号霰弹。
 
 ent-WeaponShotgunSawnEmpty = 短管霰弹枪
-    .desc = 酷毙了！使用12号霰弹。 # Starlight: .50 -> 12 gauge
+    .desc = 酷毙了！使用12号霰弹。
 
 ent-WeaponShotgunHandmade = 手工土枪
-    .desc = 看起来不太可靠。使用12号霰弹。 # Starlight: .50 -> 12 gauge
+    .desc = 看起来不太可靠。使用12号霰弹。
 
 ent-WeaponShotgunBlunderbuss = 雷筒
     .desc = 近距离杀伤力十足。
 
 ent-WeaponShotgunImprovised = 简易霰弹枪
-    .desc = 一把粗制滥造的手工霰弹枪，使用12号霰弹。弹膛内只能装一发。 # Starlight: .50 -> 12 gauge
+    .desc = 一把粗制滥造的手工霰弹枪，使用12号霰弹。弹膛内只能装一发。
 
 ent-WeaponShotgunImprovisedLoaded = 简易霰弹枪
-    .desc = 一把粗制滥造的手工霰弹枪，使用12号霰弹。弹膛内只能装一发。 # Starlight: .50 -> 12 gauge
+    .desc = 一把粗制滥造的手工霰弹枪，使用12号霰弹。弹膛内只能装一发。
 
 ent-WeaponShotgunHushpup = 静默犬
-    .desc = 执法者霰弹枪的一种冷门改装型，装有实验性消音器。非常适合恪守严格道德准则的人。使用12号霰弹。 # Starlight
+    .desc = 执法者霰弹枪的一种冷门改装型，装有实验性消音器。非常适合恪守严格道德准则的人。使用12号霰弹。
 
 ent-BaseWeaponSniper = 基础狙击步枪
     .desc = 掏枪、瞄准、砰砰响。
@@ -411,7 +409,7 @@ ent-WeaponPistolFlintlock = 燧发手枪
     .desc = 海盗的好伙伴。呀哈！使用.45马格南弹。
 
 ent-WeaponTurretSyndicateDisposable = 一次性弹道炮塔
-    .desc = 一座使用实弹机枪的自动炮塔。
+    .desc = 一具实弹机枪自动炮塔。
 
 ent-WeaponTurretXeno = 异形炮塔
     .desc = 发射9毫米酸液弹。
@@ -487,7 +485,8 @@ ent-PottedPlantBioluminscent = 生物发光盆栽
     .desc = 它会发光！
 
 ent-PottedPlantRD = 研究主管的盆栽
-    .desc = 植物学员工在研究主管调任后赠送的礼物。上面的标签写着：“以后常回来看看，听见没？”\n它看起来不太健康……
+    .desc = 来自植物学工作人员的礼物，在RD调任后赠送。上面有个标签写着“你们现在都回来吧，听到了吗？”
+        它看起来不太健康……
 
 ent-VendingMachineBoozeSyndicate = 淤青贩卖机
     .desc = 一台翻新的酒水贩卖机，用于提振特工士气。一侧印着血红色外骨骼装甲的图案，另一侧的油漆似乎被烧成了灰。
@@ -502,7 +501,7 @@ ent-BaseWeaponCrusher = 破碎锤
     .desc = 原型动能加速器的早期设计。
 
 ent-PelletGrapeshot = 葡萄弹弹丸
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-DefibrillatorCompact = 紧凑型除颤器
     .desc = 现在还有迷你款！
@@ -563,6 +562,7 @@ ent-crownWhite = 白色跳棋王
 ent-pieceBlack = 黑色跳棋子
 ent-crownBlack = 黑色跳棋王
 ent-ChessBoard = 国际象棋棋盘
+    .desc = 一块国际象棋棋盘。棋子齐全！
 ent-GrassBoard = 草地战棋图
 ent-MoonBoard = 月面战棋图
 ent-SandBoard = 沙地战棋图

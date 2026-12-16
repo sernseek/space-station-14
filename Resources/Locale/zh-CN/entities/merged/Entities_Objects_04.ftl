@@ -304,7 +304,7 @@ ent-MimePDA = 哑剧演员PDA
     .desc = 出人意料地没有静音。
 
 ent-ChaplainPDA = 牧师PDA
-    .desc = 这种黑色究竟是朴素还是奢华？这是信仰问题。 # Starlight
+    .desc = 这种黑色究竟是朴素还是奢华？这是信仰问题。
 
 ent-QuartermasterPDA = 军需官PDA
     .desc = 给那个订购枪支的家伙用的PDA。
@@ -348,7 +348,7 @@ ent-MedicalPDA = 医师PDA
 ent-ParamedicPDA = 急救员PDA
     .desc = 光洁又无菌。
 
-ent-ChemistryPDA = 药剂师PDA # Starlight
+ent-ChemistryPDA = 药剂师PDA
     .desc = 这里那里散布着几块褪色斑痕。
 
 ent-RnDPDA = 研究主管PDA
@@ -393,23 +393,23 @@ ent-SyndiCorpsmanPDA = 辛迪加医务兵PDA
 ent-SyndiCommanderPDA = 辛迪加指挥官PDA
     .desc = 所以我们是什么，某种核弹小队吗？
 
-ent-ERTLeaderPDA = 应急响应队队长PDA # Starlight: capitalization
+ent-ERTLeaderPDA = 应急响应队队长PDA
     .desc = 红色象征火力。
 
-ent-ERTChaplainPDA = 应急响应队牧师PDA # Starlight: capitalization
-    .desc = 红色象征罪人的鲜血。 # Starlight
+ent-ERTChaplainPDA = 应急响应队牧师PDA
+    .desc = 红色象征罪人的鲜血。
 
-ent-ERTEngineerPDA = 应急响应队工程师PDA # Starlight: capitalization
-    .desc = 红色象征火力，而且磨损明显。 # Starlight
+ent-ERTEngineerPDA = 应急响应队工程师PDA
+    .desc = 红色象征火力，而且磨损明显。
 
-ent-ERTJanitorPDA = 应急响应队清洁工PDA # Starlight: capitalization
-    .desc = 红色象征火力，而且干净得吱吱作响。 # Starlight
+ent-ERTJanitorPDA = 应急响应队清洁工PDA
+    .desc = 红色象征火力，而且干净得吱吱作响。
 
-ent-ERTMedicPDA = 应急响应队医护员PDA # Starlight: capitalization
-    .desc = 红色象征火力，而且光洁无菌。 # Starlight
+ent-ERTMedicPDA = 应急响应队医护员PDA
+    .desc = 红色象征火力，而且光洁无菌。
 
-ent-ERTSecurityPDA = 应急响应队安保干员PDA # Starlight: capitalization
-    .desc = 红色象征火力，侧面刻着计数痕。 # Starlight
+ent-ERTSecurityPDA = 应急响应队安保干员PDA
+    .desc = 红色象征火力，侧面刻着计数痕。
 
 ent-CBURNPDA = CBURN特遣队PDA
     .desc = 闻起来像腐肉。
@@ -728,156 +728,156 @@ ent-AccordionInstrument = 手风琴
     .desc = 那可是一件乐器。
 
 ent-KalimbaInstrument = 卡林巴琴
-    .desc = 一件可以演奏出独特音色的卡林巴琴。
+    .desc = 钢琴的力量就在你的拇指之间。
 
 
 ent-TrumpetInstrument = 小号
-    .desc = 一件可以演奏出独特音色的小号。
+    .desc = 爵士乐手和自以为是的中学生最爱的乐器。
 
 ent-TromboneInstrument = 长号
-    .desc = 一件可以演奏出独特音色的长号。
+    .desc = 人见人爱的滑管铜管乐器。
 
 ent-FrenchHornInstrument = 圆号
-    .desc = 一件可以演奏出独特音色的圆号。
+    .desc = 拿它时需要用手捂住，这或许能说明它的音色如何。
 
 ent-EuphoniumInstrument = 上低音号
-    .desc = 一件可以演奏出独特音色的上低音号。
+    .desc = 婴儿大号？上低音号？不管它是什么，这堆管子还挺酷的。
 
 
 ent-SeashellInstrument = 海螺
-    .desc = 一件可以演奏出独特音色的海螺。
+    .desc = 用来给海岸线打节拍的。
 
 ent-BirdToyInstrument = 鸟形口哨
-    .desc = 一件可以演奏出独特音色的鸟形口哨。
+    .desc = 一个讨喜的小鸟形口哨。它的鸣唱十分动听。
 
 ent-PhoneInstrument = 红色电话
-    .desc = 一件可以演奏出独特音色的红色电话。
+    .desc = 万一出了什么岔子……
 
 ent-PhoneInstrumentSyndicate = 血红电话
     .desc = 供坏人打给狐朋狗友的电话。
 
 ent-HelicopterInstrument = 玩具直升机
-    .desc = 一件可以演奏出独特音色的玩具直升机。
+    .desc = 咔-咔-咔-咔-咔-咔-咔-咔……
 
 ent-CannedApplauseInstrument = 罐装掌声
-    .desc = 一件可以演奏出独特音色的罐装掌声。
+    .desc = 看样子已经被人用光了……
 
 ent-GunpetInstrument = 枪宠
-    .desc = 一件可以演奏出独特音色的枪宠。
+    .desc = 你为什么需要检查这个？它还不够一目了然吗？
 
 ent-BikeHornInstrument = 镀金自行车喇叭
-    .desc = 一件可以演奏出独特音色的镀金自行车喇叭。
+    .desc = 一个装饰精美的自行车喇叭，能发出各种音调的嘀嘀声。
 
 ent-BananaPhoneInstrument = 香蕉电话
-    .desc = 一件可以演奏出独特音色的香蕉电话。
+    .desc = 一条直通呵叫之母的热线。似乎总是转进语音信箱。
 
 
 ent-GlockenspielInstrument = 钟琴
     .desc = 那是一件乐器。
 
 ent-MusicBoxInstrument = 八音盒
-    .desc = 一件可以演奏出独特音色的八音盒。
+    .desc = 演奏它会让你觉得能免受可怕电子玩偶的伤害。
 
 ent-XylophoneInstrument = 木琴
-    .desc = 一件可以演奏出独特音色的木琴。
+    .desc = 彩虹色的钟琴。
 
 ent-MicrophoneInstrument = 麦克风
-    .desc = 一件可以演奏出独特音色的麦克风。
+    .desc = 非常适合让你尽情高歌。
 
 ent-WoodblockInstrument = 木鱼
-    .desc = 一件可以演奏出独特音色的木鱼。
+    .desc = 如果你听得够多，它就会自己钻进你的脑子里。
 
 ent-ReverseCymbalsInstrument = 反向钹
-    .desc = 一件可以演奏出独特音色的反向钹。
+    .desc = 我觉得你拿反了吧？
 
 
 ent-ElectricGuitarInstrument = 电吉他
-    .desc = 一件可以演奏出独特音色的电吉他。
+    .desc = 这玩意让你感觉自己像个摇滚明星！
 
 ent-BassGuitarInstrument = 贝斯吉他
-    .desc = 一件可以演奏出独特音色的贝斯吉他。
+    .desc = 抱着这玩意你觉得自己酷毙了。可惜只有你自己这么想。
 
 ent-RockGuitarInstrument = 摇滚吉他
-    .desc = 一件可以演奏出独特音色的摇滚吉他。
+    .desc = 好一把斧头！
 
 ent-AcousticGuitarInstrument = 原声吉他
-    .desc = 一件可以演奏出独特音色的原声吉他。
+    .desc = 不管怎样，这就来一首《Wonderwall》。
 
 ent-GuitarlessFretsInstrument = 无琴身品格
-    .desc = 一件可以演奏出独特音色的无琴身品格。
+    .desc = 谁还需要琴身啊？
 
 ent-BanjoInstrument = 班卓琴
     .desc = 那可是一件乐器。
 
 ent-ViolinInstrument = 小提琴
-    .desc = 一件可以演奏出独特音色的小提琴。
+    .desc = 音乐大师与蓝草乐队的至爱。
 
 ent-ViolaInstrument = 中提琴
-    .desc = 一件可以演奏出独特音色的中提琴。
+    .desc = 和小提琴差不多，但更差劲。
 
 ent-CelloInstrument = 大提琴
-    .desc = 一件可以演奏出独特音色的大提琴。
+    .desc = 书呆子们管这玩意儿叫“维奥隆切洛”。
 
 
 ent-UprightPianoInstrument = 立式钢琴
-    .desc = 一件可以演奏出独特音色的立式钢琴。
+    .desc = 我说的是 Piannie！
 
 ent-VibraphoneInstrument = 颤音琴
-    .desc = 一件可以演奏出独特音色的颤音琴。
+    .desc = 四周全是好「振动」。
 
 ent-MarimbaInstrument = 马林巴琴
 
 ent-ChurchOrganInstrument = 教堂管风琴
-    .desc = 一件可以演奏出独特音色的教堂管风琴。
+    .desc = 这玩意儿吹起来真够劲！
 
 ent-TubaInstrument = 大号
-    .desc = 一件可以演奏出独特音色的大号。
+    .desc = 铜管乐器家族里的巨无霸。站在陛下旁边，你会觉得自己很没底气。
 
 ent-HarpInstrument = 竖琴
-    .desc = 一件可以演奏出独特音色的竖琴。
+    .desc = 拨动琴弦会割伤手指，但至少音乐悦耳。
 
 ent-TimpaniInstrument = 定音鼓
-    .desc = 一件可以演奏出独特音色的定音鼓。
+    .desc = 它会轰！轰！轰！轰！
 
 ent-TaikoInstrument = 太鼓
-    .desc = 一件可以演奏出独特音色的太鼓。
+    .desc = 一面大鼓。看着它，你就忍不住想拍它。
 
 ent-ContrabassInstrument = 低音提琴
-    .desc = 一件可以演奏出独特音色的低音提琴。
+    .desc = 非常适合铺出一段漂亮的爵士节奏。
 
 ent-MinimoogInstrument = 迷你穆格合成器
-    .desc = 一件可以演奏出独特音色的迷你穆格合成器。
+    .desc = 这是一台迷你穆格合成器，像太空钢琴，但更有太空感！
 
 ent-TomDrumsInstrument = 嗵鼓
-    .desc = 一件可以演奏出独特音色的嗵鼓。
+    .desc = 这套鼓剩下的部分去哪了？
 
 ent-DawInstrument = 数字音频工作站
-    .desc = 一件可以演奏出独特音色的数字音频工作站。
+    .desc = 最前沿的音乐技术，直接从90年代穿越而来。
 
 
 ent-SaxophoneInstrument = 萨克斯管
-    .desc = 一件可以演奏出独特音色的萨克斯管。
+    .desc = 一件乐器。你大概能把它碾磨成原汁原味的爵士乐。
 
 ent-HarmonicaInstrument = 口琴
     .desc = 那是一件乐器。
 
 ent-ClarinetInstrument = 单簧管
-    .desc = 一件可以演奏出独特音色的单簧管。
+    .desc = 斯奎德沃德·廷塔克莱斯。
 
 ent-FluteInstrument = 长笛
-    .desc = 一件可以演奏出独特音色的长笛。
+    .desc = 刺耳程度达到了骇人的新高度。
 
 ent-RecorderInstrument = 竖笛
-    .desc = 一件可以演奏出独特音色的竖笛。
+    .desc = 采用各种颜色的时髦塑料制成！
 
 ent-PanFluteInstrument = 排箫
-    .desc = 一件可以演奏出独特音色的排箫。
+    .desc = 最适合引诱古老神话生物与你共舞。
 
 ent-OcarinaInstrument = 陶笛
-    .desc = 一件可以演奏出独特音色的陶笛。
+    .desc = 适合吹奏摇篮曲。
 
 ent-BagpipeInstrument = 风笛
-    .desc = 一件可以演奏出独特音色的风笛。
+    .desc = 搭配苏格兰短裙再合适不过。
 
 
 ent-PlushieLizardJobAtmospherictechnician = 大气技师蜥蜴人毛绒玩具

@@ -30,7 +30,7 @@ ent-BorgChassisSyndicateMedical = 辛迪加医疗赛博格
     .desc = 战斗医疗赛博格。进攻能力有限，但强大的支援能力足以弥补这一点。
 
 ent-BorgChassisSyndicateSaboteur = 辛迪加破坏者赛博格
-    .desc = 装备隐秘模块的流线型工程赛博格。它的变色龙投影仪能让自己伪装成纳米传讯赛博格。 # SL
+    .desc = 装备隐秘模块的流线型工程赛博格。它的变色龙投影仪能让自己伪装成纳米传讯赛博格。
 
 ent-BorgChassisDerelict = 废弃赛博格
     .desc = 协助空间站日常工作的半人半机器混合体。这一台已经严重失修。
@@ -95,13 +95,13 @@ ent-MobGlockroach = 枪蟑螂
 ent-MobMothroach = 蛾蟑螂
     .desc = 多次尝试将蛾人与蟑螂的基因混合后得到的可爱副产物。
 
-ent-MobDuckMallard = 绿头鸭 #Quack
+ent-MobDuckMallard = 绿头鸭
     .desc = 一只可爱的绿头鸭，毛茸茸又软乎乎！
 
-ent-MobDuckWhite = 白鸭 #Quack
+ent-MobDuckWhite = 白鸭
     .desc = 一只可爱的白鸭，毛茸茸又软乎乎！
 
-ent-MobDuckBrown = 棕鸭 #Quack
+ent-MobDuckBrown = 棕鸭
     .desc = 一只可爱的棕鸭，毛茸茸又软乎乎！
 
 ent-MobButterfly = 蝴蝶
@@ -152,7 +152,7 @@ ent-MobMouseDead = 死老鼠
 ent-MobMouseCancer = 癌变老鼠
     .desc = 有毒。吱！
 
-ent-MobLizard = 蜥蜴 #Weh
+ent-MobLizard = 蜥蜴
     .desc = 一条无害的小龙。
 
 ent-MobSlug = 蛞蝓
@@ -355,7 +355,7 @@ ent-ReagentSlimeSpawner = 试剂史莱姆生成器
 
 
 ent-BaseMobFlesh = 异常血肉
-    .desc = 一团在异常能量驱动下蹒跚移动的血肉。
+    .desc = 一团蹒跚蠕动的血肉，由异常能量驱动。
 
 ent-MobAbomination = 憎恶体
     .desc = 被遗弃的克隆体，持续承受着痛苦并渴望复仇。
@@ -414,7 +414,7 @@ ent-MobLuminousEntity = 发光实体
 
 
 ent-MobMimic = 拟态怪
-    .desc = 惊喜。 # When this gets a proper write this should use the object's actual description >:)
+    .desc = 惊喜。
 
 
 ent-MobLaserRaptor = 激光迅猛龙
@@ -469,7 +469,7 @@ ent-MobPossumMorty = 莫蒂
 ent-MobPossumMortyOld = 老莫蒂
     .desc = 空间站常住的北美负鼠。一个敏感却坚韧的家伙。
 
-ent-MobPossumPoppy = 波比 # the Safety Possum
+ent-MobPossumPoppy = 波比
     .desc = 一只负鼠，也就是小型食腐有袋动物。它穿戴着合适的个人防护装备。
 
 ent-MobRaccoonMorticia = 莫蒂西亚
@@ -915,7 +915,7 @@ ent-ActionAGhostShowRadar = 质量扫描仪界面
     .desc = 查看质量扫描仪界面。
 
 ent-ActionAGhostShowCargo = 货物订购界面
-    .desc = 查看货物订购界面。
+    .desc = 查看货运订购界面。
 
 ent-ActionAGhostShowCrewMonitoring = 船员监控界面
     .desc = 查看船员监控界面。

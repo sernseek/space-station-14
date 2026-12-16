@@ -8,7 +8,7 @@ ent-ActionPolymorphWizardRod = 不可阻挡之杆形态
     .desc = 哐！
 
 ent-ActionPolymorphJaunt = 灵界漫游
-    .desc = 融入灵界，迅速脱身！
+    .desc = 融入灵界位面，快速逃离！
 
 ent-ActionPolymorphJauntII = 灵界漫游 II
     .desc = 融入灵界，以更快的速度脱身！

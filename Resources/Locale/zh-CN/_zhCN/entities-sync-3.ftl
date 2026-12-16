@@ -122,7 +122,7 @@ ent-DeathRattleImplantSalvage = 打捞死亡警报植入物
     .desc = 使用者陷入危急状态或死亡时，这枚植入物会通知探险无线电频道。
 
 ent-DeathRattleImplanterSalvage = 打捞死亡警报植入器
-    .desc = 一支专为注射皮下植入物设计的一次性注射器。
+    .desc = 一支一次性注射器，专用于注射皮下植入体。
 
 ent-DerelictEngiXenoborg = 废弃工程异种赛博格
     .desc = 一种试图自我复制的人机混合体。这一台显然已不复当年。
@@ -166,22 +166,22 @@ ent-ETOCorpsmanPDA = ETO医疗兵 PDA
     .desc = 在你值守期间没人会死，至少你的队友不会。
 
 ent-ETOIDCardCombatTech = ETO战斗技师ID卡
-    .desc = 一张进入空间站各个区域所必需的卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-ETOIDCardCorpsman = ETO医疗兵ID卡
-    .desc = 一张进入空间站各个区域所必需的卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-ETOIDCardDemo = ETO爆破手ID卡
-    .desc = 一张进入空间站各个区域所必需的卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-ETOIDCardFootman = ETO步兵ID卡
-    .desc = 一张进入空间站各个区域所必需的卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-ETOIDCardMartyr = ETO殉道者ID卡
-    .desc = 一张进入空间站各个区域所必需的卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-ETOIDCardTeamLead = ETO队长ID卡
-    .desc = 一张进入空间站各个区域所必需的卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-ETOMartyrInjector = 战斗兴奋剂注射器
     .desc = 一支可以自行合成战斗混合剂的改装喷射注射器。完全补满需要 40 秒。
@@ -256,34 +256,34 @@ ent-FloorLight = 地灯
     .desc = 一盏永远通电的地灯。
 
 ent-FloorTileItemCarpetArt = 艺术地毯地块
-    .desc = 拿来当投掷武器似乎相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorTileItemDarkHorizontalSlatsBordered = 深色包边横条钢板地块
-    .desc = 拿来当投掷武器似乎相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorTileItemDarkSlatsContinuous = 深色连续板条钢地块
-    .desc = 拿来当投掷武器似乎相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorTileItemDarkVerticalSlatsBordered = 深色包边竖条钢板地块
-    .desc = 拿来当投掷武器似乎相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorTileItemSteelHorizontalSlatsBordered = 包边横条钢板地块
-    .desc = 拿来当投掷武器似乎相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorTileItemSteelSlatsContinuous = 连续板条钢地块
-    .desc = 拿来当投掷武器似乎相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorTileItemSteelVerticalSlatsBordered = 包边竖条钢板地块
-    .desc = 拿来当投掷武器似乎相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorTileItemWhiteHorizontalSlatsBordered = 白色包边横条钢板地块
-    .desc = 拿来当投掷武器似乎相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorTileItemWhiteSlatsContinuous = 白色连续板条钢地块
-    .desc = 拿来当投掷武器似乎相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorTileItemWhiteVerticalSlatsBordered = 白色包边竖条钢板地块
-    .desc = 拿来当投掷武器似乎相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorWaterCatwalkBorderlessEntity = 水上栈桥
     .desc = 一座方便在水面上行动的栈桥。

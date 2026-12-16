@@ -415,7 +415,7 @@ ent-OrganVulpkaninKidneys = 伏尔卡宁肾脏
 ent-OrganVulpkaninLiver = 伏尔卡宁肝脏
 
 ent-OrganVulpkaninLungs = 伏尔卡宁肺
-    .desc = 从大气中过滤氧气，再送入血液用作电子载体。
+    .desc = 从大气中过滤氧气，再将其送入血液，用作电子载体。
 
 ent-OrganVulpkaninTongue = 伏尔卡宁舌头
     .desc = 一块主要用于撒谎的肉状肌肉。

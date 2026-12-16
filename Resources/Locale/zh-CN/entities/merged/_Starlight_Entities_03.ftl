@@ -259,10 +259,10 @@ ent-BaseXenoborgChassisDerelict = 异种赛博格
     .desc = 一种试图自我复制的人机混合体。这一台已经破败不堪。
 
 ent-BaseNTNCChassis = NT-NC 底盘
-    .desc = 纳米传讯生产的特制底盘，用于协助中央指挥部部队执行任务。 # SL
+    .desc = 纳米传讯生产的特制底盘，用于协助中央指挥部部队执行任务。
 
 ent-NTNCBorgChassisHAW = NT-NC H.A.W 型
-    .desc = 纳米传讯生产的特制底盘，用于协助中央指挥部部队执行任务。H.A.W（危险突击步行机）配有重型武器和专用权限配置器，可立即取得通行权限。 # SL
+    .desc = 纳米传讯生产的特制底盘，用于协助中央指挥部部队执行任务。H.A.W（危险突击步行机）配有重型武器和专用权限配置器，可立即取得通行权限。
 
 ent-BorgSecuritySubtypeBase = 安保赛博格子类型
     .desc = 供其他子类型使用的默认状态。
@@ -300,7 +300,7 @@ ent-BorgChassisCargo = 货运赛博格
 ent-BorgChassisTSF = TSMC 突击赛博格
     .desc = TSMC 使用的专用突击硅基。
 
-ent-BorgEngineerSubtypeStandard = 标准型 # ITS ISNT A TYPO ITS STANDARD INSTEAD OF STANDART
+ent-BorgEngineerSubtypeStandard = 标准型
     .desc = 供其他子类型使用的默认状态。
 
 ent-BorgEngineerSubtypeGeneric = 通用型
@@ -333,7 +333,7 @@ ent-BorgGenericSubtypeNoble = 贵族-标准
 ent-BorgGenericSubtypeMezo = 梅佐
     .desc = 供其他子类型使用的默认状态。
 
-ent-BorgJanitorSubtypeStandard = 标准型 # ITS ISNT A TYPO ITS STANDARD INSTEAD OF STANDART
+ent-BorgJanitorSubtypeStandard = 标准型
     .desc = 供其他子类型使用的默认状态。
 
 ent-BorgJanitorSubtypeGeneric = 通用型
@@ -790,7 +790,7 @@ ent-RandomHumanoidSpawnerNTSFOctavius = NTSF 第八特工
     .desc = 镇压工会并消灭共产主义渣滓。
 
 ent-RandomHumanoidSpawnerNTSFNonus = NTSF 第九特工
-    .desc = 执行暗杀与隐秘行动。
+    .desc = 用于执行暗杀与潜行行动。
 
 ent-RandomHumanoidSpawnerDecimus = 第十特工
     .desc = 用于执行厄普西隆警戒等级任务并消灭一切生命。
@@ -850,7 +850,7 @@ ent-BaseMobProtoReptilian = 乌里斯特·姆兹托斯特
 
 ent-BaseMobProtoResomi = 乌里斯特·麦克猛禽
 
-ent-BaseMobProtoKin = 乌里斯特·麦克暮裔 #pronounced Dusk-Kin
+ent-BaseMobProtoKin = 乌里斯特·麦克暮裔
 
 ent-BaseMobProtoThaven = 乌里斯特·麦克耳朵
 
@@ -891,7 +891,7 @@ ent-DrinkVodkizineBottleFull = 大瓶伏特加嗪
 ent-DrinkAleBottlePlasticFull = 麦芽酒瓶
     .desc = 源自矮人的普通纯净麦芽酒。塑料瓶多少破坏了它的风味。
 
-ent-DrinkGravyBoat = 肉汁壶  # short and stout
+ent-DrinkGravyBoat = 肉汁壶
     .desc = 一只肉汁壶。它只是在不断渗出……肉汁。
 
 ent-FoodCottonCake = 棉花蛋糕

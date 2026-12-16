@@ -203,7 +203,7 @@ ent-RuneSummonIce = 召唤五芒星阵
 ent-SalvageLivingLightSpawner = 打捞活体光生成器
 
 ent-SalvageMedicIDCard = 打捞医师 ID卡
-    .desc = 一张进入空间站各个区域所必需的卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-SalvageMedicPDA = 打捞医师 PDA
     .desc = 闻起来像鲜血和灰烬。

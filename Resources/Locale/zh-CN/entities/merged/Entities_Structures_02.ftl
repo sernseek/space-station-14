@@ -115,7 +115,7 @@ ent-GasPressureRegulator = 入口压力调节阀
     .desc = 当入口压力超过特定阈值时释放气体的阀门。
 
 ent-GasPassiveGate = 被动单向阀
-    .desc = 无需供电的单向气阀。
+    .desc = 无需供电的单向空气阀。
 
 ent-GasValve = 手动阀
     .desc = 带阀门的管道，可用来切断其中的气流。
@@ -269,16 +269,16 @@ ent-DisposalTrunk = 废弃物主管
     .desc = 作为废弃物处理系统入口的主管。
 
 ent-DisposalRouter = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
-ent-DisposalJunction = 废弃物二合一汇流管 # Starlight-edit
-    .desc = 将两根管道汇为一根。从出口进入的物品会直行。 # Starlight-edit
+ent-DisposalJunction = 废弃物二合一汇流管
+    .desc = 将两根管道汇为一根。从出口进入的物品会直行。
 
-ent-DisposalYJunction = 废弃物侧向二合一汇流管 # Starlight-edit
-    .desc = 将侧面的两根管道汇为一根。从出口进入的物品会从右侧入口离开。 # Starlight-edit
+ent-DisposalYJunction = 废弃物侧向二合一汇流管
+    .desc = 将侧面的两根管道汇为一根。从出口进入的物品会从右侧入口离开。
 
-ent-DisposalXJunction = 废弃物三合一汇流管 # Starlight-edit
-    .desc = 将三根管道汇为一根。从出口进入的物品会直行。 # Starlight-edit
+ent-DisposalXJunction = 废弃物三合一汇流管
+    .desc = 将三根管道汇为一根。从出口进入的物品会直行。
 
 ent-DisposalBend = 废弃物弯管
     .desc = 弯成 90 度的管道。
@@ -288,10 +288,10 @@ ent-DisposalSignalRouter = 废弃物信号路由器
 
 
 ent-DisposalUnit = 废弃物处理单元
-    .desc = 气动废弃物处理单元。
+    .desc = 气动式废弃物处理单元。
 
 ent-MailingUnit = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 
 ent-ParticleAcceleratorControlBox = PA 控制计算机
@@ -518,7 +518,7 @@ ent-SMESAdvanced = 高级 SMES
 
 
 ent-BaseSubstation = 变电站
-    .desc = 降低输入电力的电压。
+    .desc = 降低输入其中的电压。
 
 ent-BaseSubstationWall = 壁挂式变电站
     .desc = 专为紧凑型穿梭机及狭小空间设计的变电站。
@@ -557,7 +557,7 @@ ent-BaseThruster = 推进器
 ent-Thruster = 推进器
     .desc = 让穿梭机得以移动的推进器。
 
-ent-ThrusterXenoborg = 异形赛博格推进器 # Starlight
+ent-ThrusterXenoborg = 异形赛博格推进器
     .desc = 让穿梭机得以移动的推进器。
 
 ent-ThrusterLarge = 大型 推进器
@@ -566,7 +566,7 @@ ent-ThrusterLarge = 大型 推进器
 ent-Gyroscope = 陀螺仪
     .desc = 提升穿梭机的角旋转能力。
 
-ent-DebugGyroscope = 陀螺仪 # Starlight
+ent-DebugGyroscope = 陀螺仪
     .desc = 让穿梭机得以移动的推进器。
 
 ent-RustedThruster = 锈蚀的 推进器
@@ -622,7 +622,7 @@ ent-GasCanister = 气罐
     .desc = 可容纳任意气体的气罐。可用扳手将其连接到连接端口。
 
 ent-StorageCanister = 储存罐
-    .desc = 一个可以容纳任何气体的储气罐。可用扳手将其连接到接口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-AirCanister = 空气罐
     .desc = 可容纳任意气体的气罐。这个应该装有空气混合物。可用扳手将其连接到连接端口。
@@ -670,90 +670,90 @@ ent-WaterVaporCanisterBroken = 损坏的 水蒸气气罐
     .desc = 一个损坏的储气罐。还不算毫无用处，可以从中回收高品质材料。
 
 
-ent-LockerBaseSecure = 安全壁橱 # Starlight-edit
-    .desc = 纳米传讯制式储物单元。 # SL
+ent-LockerBaseSecure = 安全壁橱
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 
 ent-LockerBooze = 酒水储藏柜
     .desc = 酒保把酒存放在这里。
 
 ent-LockerSteel = 安全壁橱
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerQuarterMaster = 军需官储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerSalvageSpecialist = 打捞专员装备柜
     .desc = 别在意那把镐子。
 
 ent-LockerCaptain = 舰长储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerHeadOfPersonnel = 人事主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerChiefEngineer = 工程主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerElectricalSupplies = 电气用品储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerWeldingSupplies = 焊接用品储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerAtmospherics = 大气技师储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerEngineer = 工程师储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerEvacRepair = 紧急撤离穿梭机应急储物柜
     .desc = 从里到外全是应急用品。
 
 ent-LockerFreezerBase = 冷冻柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerFreezer = 冷冻柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerBotanist = 植物学家储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerMedicine = 药品储物柜
     .desc = 塞满了各种医疗杂物。
 
 ent-LockerMedical = 医师储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerParamedic = 急救员储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerChemistry = 化学品储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerChiefMedicalOfficer = 医疗主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerResearchDirector = 研究主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerScientist = 科学家储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerHeadOfSecurity = 安保主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerWarden = 典狱长储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerBrigmedic = 狱医储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerSecurity = 安保干员储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-GunSafe = 枪械保险柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerPrisoner = 囚犯壁橱
     .desc = 安全储物柜，用于在囚犯服刑期间存放其个人物品。
@@ -771,20 +771,20 @@ ent-LockerBluespaceStation = 蓝空间储物柜
     .desc = 先进的储物柜技术。
 
 ent-LockerClown = 小丑储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerMime = 哑剧演员储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
-ent-LockerRepresentative = 纳米传讯代表储物柜 # Starlight, added apostrophe s
-    .desc = 纳米传讯制式储物单元。 # SL
+ent-LockerRepresentative = 纳米传讯代表储物柜
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 
 ent-ClosetBase = 壁橱
-    .desc = 纳米传讯标准配发的储物单元。 # SL
+    .desc = 纳米传讯标准配发的储物单元。
 
 ent-BaseWallCloset = 壁挂壁橱
-    .desc = 纳米传讯标准配发的储物单元，现在挂到了墙上。 # SL
+    .desc = 纳米传讯标准配发的储物单元，现在挂到了墙上。
 
 ent-SuitStorageBase = 太空服储存单元
     .desc = 用于存放太空服的精致高科技储存单元。
@@ -856,7 +856,7 @@ ent-ClosetWallGreen = 绿色 壁挂壁橱
     .desc = 塞满时尚绿色服装的衣柜。
 
 ent-ClosetWallOrange = 监狱 壁挂壁橱
-    .desc = 纳米传讯标准配发的储物柜，如今挂到墙上了。 # SL
+    .desc = 纳米传讯标准配发的储物柜，如今挂到墙上了。
 
 ent-ClosetWallYellow = 黄色 壁挂壁橱
     .desc = 塞满时尚黄色服装的衣柜。
@@ -868,13 +868,13 @@ ent-ClosetWallGrey = 灰色 壁挂壁橱
     .desc = 塞满如潮水般灰色服装的衣柜。
 
 ent-ClosetWallMixed = 混色 壁挂壁橱
-    .desc = 塞满各色服装的衣柜。
+    .desc = 一个塞满各色混搭衣物的衣柜。
 
 ent-ClosetWallAtmospherics = 大气 壁挂壁橱
-    .desc = 纳米传讯标准配发的储物柜，如今挂到墙上了。 # SL
+    .desc = 纳米传讯标准配发的储物柜，如今挂到墙上了。
 
 ent-LockerWallMedical = 医疗 壁挂储物柜
-    .desc = 纳米传讯制式储物单元，现在上墙了。 # SL
+    .desc = 纳米传讯制式储物单元，现在上墙了。
 
 ent-LockerWallEvacRepair = 紧急撤离穿梭机应急壁挂储物柜
     .desc = 从里到外全是应急用品。
@@ -899,7 +899,7 @@ ent-WardrobeGreen = 绿色 衣柜
     .desc = 塞满时尚绿色服装的衣柜。
 
 ent-WardrobePrison = 监狱 衣柜
-    .desc = 用于存放纳米传讯制式服装的储存单元。 # SL
+    .desc = 用于存放纳米传讯制式服装的储存单元。
 
 ent-WardrobeYellow = 黄色 衣柜
     .desc = 塞满时尚黄色服装的衣柜。
@@ -911,13 +911,13 @@ ent-WardrobeGrey = 灰色 衣柜
     .desc = 塞满如潮水般灰色服装的衣柜。
 
 ent-WardrobeMixed = 混色 衣柜
-    .desc = 塞满各色服装的衣柜。
+    .desc = 一个塞满各色混搭衣物的衣柜。
 
 ent-WardrobeSecurity = 安保 衣柜
-    .desc = 用于存放纳米传讯制式服装的储存单元。 # SL
+    .desc = 用于存放纳米传讯制式服装的储存单元。
 
 ent-WardrobeAtmospherics = 大气 衣柜
-    .desc = 用于存放纳米传讯制式服装的储存单元。 # SL
+    .desc = 用于存放纳米传讯制式服装的储存单元。
 
 ent-ClosetJanitor = 清洁用品柜
     .desc = 用于存放清洁服装和装备的储物单元。
@@ -929,13 +929,13 @@ ent-ClosetChef = 厨师壁橱
     .desc = 用于存放餐饮服装和捕鼠夹的储物单元。
 
 ent-WardrobeChapel = 牧师衣柜
-    .desc = 用于存放纳米传讯批准的宗教服饰。 # Starlight
+    .desc = 用于存放纳米传讯批准的宗教服饰。
 
 ent-ClosetLegal = 法律用品柜
     .desc = 用于存放法庭服装及用品的储物单元。
 
 ent-WardrobeCargo = 货运 衣柜
-    .desc = 用于存放纳米传讯制式服装的储存单元。 # SL
+    .desc = 用于存放纳米传讯制式服装的储存单元。
 
 ent-WardrobeSalvage = 打捞 衣柜
     .desc = 值得一提的是，它不是捡来的。
@@ -970,85 +970,85 @@ ent-CrateGeneric = 板条箱
 
 
 ent-CrateGenericSteel = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CratePlastic = 塑料箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateFreezer = 冷冻柜
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateHydroponics = 水培箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateMedical = 医疗箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateRadiation = 防辐射装备箱
     .desc = 实际上并未衬铅。请勿用它存放钚。
 
 ent-CrateInternals = 氧气箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateElectrical = 电气箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateEngineering = 工程箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateScience = 科研箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateSurgery = 手术箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateWeb = 蛛网箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateSecgear = 安保装备箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateEngineeringSecure = 安全工程箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateMedicalSecure = 安全医疗箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateChemistrySecure = 安全化学品箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CratePrivateSecure = 私人箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateScienceSecure = 安全科研箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CratePlasma = 等离子体箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateSecure = 安全箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateHydroSecure = 安全水培箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateWeaponSecure = 安全武器箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateContrabandStorageSecure = 违禁品储存箱
     .desc = 需要军械库权限才能开启的板条箱，用于存放从嫌疑人或囚犯处没收的违禁品。
 
 ent-CrateCommandSecure = 指挥部箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateSyndicateSecure = 安全辛迪加箱
     .desc = 深色钢制板条箱，带有红色条带，正面压印着字母 S。
 
 ent-CrateLivestock = 牲畜箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateRodentCage = 仓鼠笼
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateBaseLockBox = 资金箱
     .desc = 安全资金箱，出售所得会返还给相应部门。记住：货运部总要抽成。
@@ -1087,10 +1087,10 @@ ent-CrateSyndicate = 辛迪加箱
     .desc = 深色钢制板条箱，带有红色条带，正面压印着字母 S。
 
 ent-CrateTrashCart = 垃圾推车
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateTrashCartJani = 清洁垃圾推车
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 
 ent-StorageTank = 储存罐

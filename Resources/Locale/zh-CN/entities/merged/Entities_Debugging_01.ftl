@@ -22,7 +22,7 @@ ent-WeaponPistolDebug = 砰，寄
 ent-MagazinePistolDebug = 砰，寄弹匣
 
 ent-BulletDebug = 砰，寄子弹
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-CartridgeDebug = 砰，寄弹药筒
 

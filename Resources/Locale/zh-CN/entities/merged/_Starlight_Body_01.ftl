@@ -187,7 +187,7 @@ ent-OrganAbductorEars = 奇异耳朵
     .desc = 耳朵分为内耳、中耳和外耳三部分。正常情况下只有一部分看得见。
 
 ent-OrganAbductorLungs = 奇异肺
-    .desc = 从大气中过滤氧气，再将其送入血液作为电子载体。
+    .desc = 从大气中过滤氧气，再将其送入血液，用作电子载体。
 
 ent-OrganAbductorHeart = 奇异心脏
     .desc = 看起来这个并没有遭受过实验。
@@ -208,7 +208,7 @@ ent-OrganArachnidStomach = 蛛人胃
     .desc = 恶心。这玩意儿实在难以下咽。
 
 ent-OrganArachnidLungs = 蛛人肺
-    .desc = 从大气中过滤氧气，再将其送入血液作为电子载体。
+    .desc = 从大气中过滤氧气……只是更贪婪些。
 
 ent-OrganArachnidHeart = 蛛人心脏
     .desc = 为蛛人打造的顽强小型生物泵。
@@ -232,19 +232,19 @@ ent-OrganAvaliHeart = 阿瓦利心脏
     .desc = 这是该物种的心脏。
 
 ent-OrganAvaliLiver = 阿瓦利肝脏
-    .desc = 这是该物种的肝脏。
+    .desc = 阿瓦利的肝脏。
 
 ent-OrganAvaliKidneys = 阿瓦利肾脏
-    .desc = 这是该物种的肾脏。
+    .desc = 阿瓦利的肾脏。
 
 ent-OrganAvaliLungs = 阿瓦利肺
-    .desc = 这是该物种的肺。
+    .desc = 阿瓦利的肺。
 
 ent-OrganAvaliEyes = 阿瓦利眼睛
-    .desc = 这是该物种的眼睛。
+    .desc = 阿瓦利的眼睛。
 
 ent-OrganAvaliBrain = 阿瓦利大脑
-    .desc = 酝酿邪恶念头的地方。
+    .desc = 阿瓦利思考邪恶念头的地方。
 
 ent-OrganCyber = 赛博器官
 
@@ -318,16 +318,16 @@ ent-OrganDionaStomachNymph = 狄奥娜幼体胃
     .desc = 恶心。这玩意儿实在难以下咽。
 
 ent-OrganDionaLungsNymph = 狄奥娜幼体肺
-    .desc = 从大气中过滤氧气，再将其送入血液作为电子载体。
+    .desc = 从大气中过滤氧气，再将其送入血液，用作电子载体。
 
 ent-OrganDionaNymphBrain = 狄奥娜幼体
-    .desc = 装着一名曾经发育完全的狄奥娜的器官。
+    .desc = 内含曾是完全体狄奥娜的大脑。杀死它会让该狄奥娜永久死亡。你这怪物。
 
 ent-OrganDionaNymphStomach = 狄奥娜幼体胃
-    .desc = 装着一名曾经发育完全的狄奥娜的器官。
+    .desc = 内含曾是完全体狄奥娜的胃。尝起来也没好到哪去。
 
 ent-OrganDionaNymphLungs = 狄奥娜幼体肺
-    .desc = 装着一名曾经发育完全的狄奥娜的器官。
+    .desc = 内含曾是完全体狄奥娜的肺。令人窒息。
 
 ent-OrganDubiousHealth = 腺体
     .desc = 可疑的外星腺体，会取代心脏。
@@ -351,7 +351,7 @@ ent-RandomOrganDubious = 随机腺体
     .desc = 一个随机的绑架者腺体。
 
 ent-OrganFelionoidEyes = 猫科人眼睛
-    .desc = 这是该物种的眼睛。
+    .desc = 猫科人的眼睛。
 
 ent-OrganHumanBrain = 大脑
     .desc = 不可思议且无穷无尽的智慧之源。呵叫。
@@ -368,7 +368,7 @@ ent-OrganHumanEars = 耳朵
     .desc = 耳朵分为内耳、中耳和外耳三部分。正常情况下只有一部分看得见。
 
 ent-OrganHumanLungs = 肺
-    .desc = 从大气中过滤氧气，再将其送入血液作为电子载体。
+    .desc = 从大气中过滤氧气，再将其送入血液，用作电子载体。
 
 ent-OrganHumanHeart = 心脏
     .desc = 真替那个丢了它的没心肝混蛋难过。
@@ -404,16 +404,16 @@ ent-OrganResomiEyes = 瑞索米眼睛
     .desc = 这双眼睛拥有出色的夜视能力，但对强光极其敏感。
 
 ent-OrganResomiLiver = 瑞索米肝脏
-    .desc = 这是该物种的肝脏。
+    .desc = 瑞索米的肝脏。
 
 ent-OrganResomiKidneys = 瑞索米肾脏
-    .desc = 这是该物种的肾脏。
+    .desc = 瑞索米的肾脏。
 
 ent-OrganResomiLungs = 瑞索米肺
-    .desc = 这是该物种的肺。
+    .desc = 瑞索米的肺。
 
 ent-OrganResomiBrain = 瑞索米大脑
-    .desc = 酝酿邪恶念头的地方。
+    .desc = 瑞索米思考邪恶念头的地方。
 
 ent-OrganResomiStomach = 瑞索米胃
     .desc = 瑞索米的双腔胃。
@@ -475,7 +475,7 @@ ent-OrganThavenBrain = 塔文大脑
     .desc = 一颗有机正电子脑，确实相当非凡。
 
 ent-OrganThavenEyes = 塔文眼睛
-    .desc = 这是该物种的眼睛。
+    .desc = 塔文的眼睛。
 
 ent-OrganVoxLungs = 沃克斯肺
     .desc = 沃克斯蓝色的厌氧肺，以氮气呼吸，氧气则具有致命毒性。

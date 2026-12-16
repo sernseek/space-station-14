@@ -12,7 +12,7 @@ ent-ActionCombatModeToggleOff = [color=red]战斗模式[/color]
     .desc = 进入战斗模式
 
 ent-ActionChangeVoiceMaskImplant = 设置姓名
-    .desc = 改变他人听到的姓名。
+    .desc = 将别人听到的名字改成其他内容。
 
 ent-ActionSmiteNoReq = 天谴
     .desc = 立即电击一个目标。
@@ -86,28 +86,28 @@ ent-WeaponTurretDungeonSyndicate = 炮塔
 ent-SpawnPointGhostERTChaplain = 幽灵角色生成点
 
 ent-FrameObjective = 活着且未受拘束地搭乘撤离穿梭机逃往中央指挥部。
-    .desc = 班次结束后逃往中央指挥部，我们的一名特工会听取你的汇报。别戴着手铐出现。
+    .desc = 班次结束后逃往中央指挥部，我们的一名特工会为你做简报。别戴着手铐出现。
 
 ent-FalseUprisingObjective = 活着且未受拘束地搭乘撤离穿梭机逃往中央指挥部。
-    .desc = 班次结束后逃往中央指挥部，我们的一名特工会听取你的汇报。别戴着手铐出现。
+    .desc = 班次结束后逃往中央指挥部，我们的一名特工会为你做简报。别戴着手铐出现。
 
 ent-StalkingObjective = 活着且未受拘束地搭乘撤离穿梭机逃往中央指挥部。
-    .desc = 班次结束后逃往中央指挥部，我们的一名特工会听取你的汇报。别戴着手铐出现。
+    .desc = 班次结束后逃往中央指挥部，我们的一名特工会为你做简报。别戴着手铐出现。
 
 ent-DisgraceObjective = 活着且未受拘束地搭乘撤离穿梭机逃往中央指挥部。
-    .desc = 班次结束后逃往中央指挥部，我们的一名特工会听取你的汇报。别戴着手铐出现。
+    .desc = 班次结束后逃往中央指挥部，我们的一名特工会为你做简报。别戴着手铐出现。
 
 ent-HarassObjective = 活着且未受拘束地搭乘撤离穿梭机逃往中央指挥部。
-    .desc = 班次结束后逃往中央指挥部，我们的一名特工会听取你的汇报。别戴着手铐出现。
+    .desc = 班次结束后逃往中央指挥部，我们的一名特工会为你做简报。别戴着手铐出现。
 
 ent-ImpersonateObjective = 活着且未受拘束地搭乘撤离穿梭机逃往中央指挥部。
-    .desc = 班次结束后逃往中央指挥部，我们的一名特工会听取你的汇报。别戴着手铐出现。
+    .desc = 班次结束后逃往中央指挥部，我们的一名特工会为你做简报。别戴着手铐出现。
 
 ent-FeudObjective = 活着且未受拘束地搭乘撤离穿梭机逃往中央指挥部。
-    .desc = 班次结束后逃往中央指挥部，我们的一名特工会听取你的汇报。别戴着手铐出现。
+    .desc = 班次结束后逃往中央指挥部，我们的一名特工会为你做简报。别戴着手铐出现。
 
 ent-WasteObjective = 活着且未受拘束地搭乘撤离穿梭机逃往中央指挥部。
-    .desc = 班次结束后逃往中央指挥部，我们的一名特工会听取你的汇报。别戴着手铐出现。
+    .desc = 班次结束后逃往中央指挥部，我们的一名特工会为你做简报。别戴着手铐出现。
 
 ent-SurgeryAmputationSlime = 截肢
     .desc = 通过手术移除一条肢体。
@@ -127,10 +127,10 @@ ent-SurgeryExtractHeartSlime = 心脏取出术
 ent-SurgeryImplantHeartSlime = 心脏植入术
 
 ent-ClothingBackpackSyndicateGMNDamageControl = 辛迪加背包
-    .desc = 你可以把它背在背上，并往里面装东西。
+    .desc = 你把它背在背上，往里面装东西。
 
 ent-ClothingBackpackSyndicateGMNGunner = 辛迪加背包
-    .desc = 你可以把它背在背上，并往里面装东西。
+    .desc = 你把它背在背上，往里面装东西。
 
 ent-AbductorGravityGlandGravityWell = 绑架者腺体效果
 
@@ -251,22 +251,22 @@ ent-StairsSmallWood = 楼梯
     .desc = 自火箭推进榴弹以来最伟大的发明。
 
 ent-RMCPlatformStairRight = 平台
-    .desc = 一个凸起的平台。等等，这是违规的！
+    .desc = 一个抬高的台面。等等，这是违法的！
 
 ent-RMCPlatformStairLeft = 平台
-    .desc = 一个凸起的平台。等等，这是违规的！
+    .desc = 一个抬高的台面。等等，这是违法的！
 
 ent-RMCPlatformStairRightDark = 平台
-    .desc = 一个凸起的平台。等等，这是违规的！
+    .desc = 一个抬高的台面。等等，这是违法的！
 
 ent-RMCPlatformStairLeftDark = 平台
-    .desc = 一个凸起的平台。等等，这是违规的！
+    .desc = 一个抬高的台面。等等，这是违法的！
 
 ent-RMCPlatformStairRightWood = 平台
-    .desc = 一个凸起的平台。等等，这是违规的！
+    .desc = 一个抬高的台面。等等，这是违法的！
 
 ent-RMCPlatformStairLeftWood = 平台
-    .desc = 一个凸起的平台。等等，这是违规的！
+    .desc = 一个抬高的台面。等等，这是违法的！
 
 ent-StairBlack = 楼梯
     .desc = 自火箭推进榴弹以来最伟大的发明。
@@ -290,52 +290,52 @@ ent-AbyssRandom = 物品
     .desc = 岩石。
 
 ent-DarkTile2 = 黑暗
-    .desc = 这是一片诡异而无法穿透的黑暗。
+    .desc = 一种奇异、无法穿透的黑暗。
 
 ent-DarkTile3 = 黑暗
-    .desc = 这是一片诡异而无法穿透的黑暗。
+    .desc = 一种奇异、无法穿透的黑暗。
 
 ent-DarkTile4 = 黑暗
-    .desc = 这是一片诡异而无法穿透的黑暗。
+    .desc = 一种奇异、无法穿透的黑暗。
 
 ent-DarkTile5 = 黑暗
-    .desc = 这是一片诡异而无法穿透的黑暗。
+    .desc = 一种奇异、无法穿透的黑暗。
 
 ent-DarkTile6 = 黑暗
-    .desc = 这是一片诡异而无法穿透的黑暗。
+    .desc = 一种奇异、无法穿透的黑暗。
 
 ent-DarkTile7 = 黑暗
-    .desc = 这是一片诡异而无法穿透的黑暗。
+    .desc = 一种奇异、无法穿透的黑暗。
 
 ent-DarkTile8 = 黑暗
-    .desc = 这是一片诡异而无法穿透的黑暗。
+    .desc = 一种奇异、无法穿透的黑暗。
 
 ent-DarkTile9 = 黑暗
-    .desc = 这是一片诡异而无法穿透的黑暗。
+    .desc = 一种奇异、无法穿透的黑暗。
 
 ent-DarkTile10 = 黑暗
-    .desc = 这是一片诡异而无法穿透的黑暗。
+    .desc = 一种奇异、无法穿透的黑暗。
 
 ent-DarkTile11 = 黑暗
-    .desc = 这是一片诡异而无法穿透的黑暗。
+    .desc = 一种奇异、无法穿透的黑暗。
 
 ent-DarkTile12 = 黑暗
-    .desc = 这是一片诡异而无法穿透的黑暗。
+    .desc = 一种奇异、无法穿透的黑暗。
 
 ent-DarkRandom = 黑暗
-    .desc = 这是一片诡异而无法穿透的黑暗。
+    .desc = 一种奇异、无法穿透的黑暗。
 
 ent-TurnstileCommand = 单向闸机
-    .desc = 一扇只允许单向通行并防止尾随的机械门。
+    .desc = 一扇机械门，允许单向通行并防止尾随。
 
 ent-TurnstileSecurity = 单向闸机
-    .desc = 一扇只允许单向通行并防止尾随的机械门。
+    .desc = 一扇机械门，允许单向通行并防止尾随。
 
 ent-TurnstileArmory = 单向闸机
-    .desc = 一扇只允许单向通行并防止尾随的机械门。
+    .desc = 一扇机械门，允许单向通行并防止尾随。
 
 ent-TurnstileSyndicate = 单向闸机
-    .desc = 一扇只允许单向通行并防止尾随的机械门。
+    .desc = 一扇机械门，允许单向通行并防止尾随。
 
 ent-BenchRedComfy = 舒适 长椅
     .desc = 一张靠背极其舒适的长椅。
@@ -398,28 +398,28 @@ ent-BenchGreenComfyMiddle = 舒适 长椅
     .desc = 一张靠背极其舒适的长椅。
 
 ent-DresserBox = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-DresserRound = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-DresserBoxFilled = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-DresserRoundFilled = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-FancyWardrobeFilled = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 一个又大又精致的衣柜。品相相当不错。
 
 ent-GrateGray = 格栅
-    .desc = 一种用于建造或分隔区域的结构。
+    .desc = 非常工业风。
 
 ent-GrateEngie = 格栅
-    .desc = 一种用于建造或分隔区域的结构。
+    .desc = 非常工业风。
 
 ent-GrateSec = 格栅
-    .desc = 一种用于建造或分隔区域的结构。
+    .desc = 非常工业风。
 
 ent-PottedPlantAlt0 = 盆栽
     .desc = 装在花盆里的一小片自然。
@@ -452,7 +452,7 @@ ent-BaseToiletRegen = 马桶
     .desc = HT-451，一款基于扭矩旋转原理的小型物质废物处理装置。这一台干净得出奇。
 
 ent-PoweredlightBlackLight = 灯
-    .desc = 灯具。装上灯管后会消耗电力并发光。
+    .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-AlwaysPoweredLightBlackLight = 灯
     .desc = 一盏始终通电的灯。
@@ -461,7 +461,7 @@ ent-CoffeeDispenser = 咖啡分配器
     .desc = 一台提供多种咖啡和茶的饮料分配器，带有一个容器填充槽。
 
 ent-MachineDarkBreacherPowered = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 通往黑暗的传送门……
 
 ent-HolopadServiceLawyer = 全息通讯板
     .desc = 一种安装在地板上、用于投射全息影像的设备。
@@ -473,10 +473,10 @@ ent-TelecomServerFilledLaw = 电信服务器
     .desc = 通电并装入加密密钥后，便可实现无线电耳机通讯。
 
 ent-TicketMachineFilled = 取号机
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 它会打印带编号的票据，用于排队管理。
 
 ent-TicketMachineHOP = 取号机
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 它会打印带编号的票据，用于排队管理。
 
 ent-VendingMachineCondimentsEmpty = 调味料台
     .desc = 把这些浓稠黏糊的东西抹到食物上，让味道彻底释放。
@@ -551,28 +551,28 @@ ent-VendingMachineEngivendEmpty = 工程购
     .desc = 出售备用工具。怎么？你还期待什么俏皮描述吗？
 
 ent-VendingMachineMedicalBaseEmpty = 纳米医疗民用型
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 这是一台医疗药品售货机。仅限天然化学物质！
 
 ent-VendingMachineMedicalEmpty = 纳米医疗加强版
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 这是一台医疗药品售货机。仅限天然化学物质！
 
 ent-VendingMachineMedicalBaseSyndicateEmpty = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 这是一台由 Interdyne 制药公司出品的医疗药品售货机。为了人类的健康。
 
 ent-VendingMachineMedicalSyndicateEmpty = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 这是一台由 Interdyne 制药公司出品的医疗药品售货机。为了人类的健康。
 
 ent-VendingMachineMedicalBaseDeforestEmpty = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 这是 DeForest Medical 出品的医疗药品售货机。触及天空的健康。
 
 ent-VendingMachineMedicalDeforestEmpty = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 这是 DeForest Medical 出品的医疗药品售货机。触及天空的健康。
 
 ent-VendingMachineMedicalBaseGoldEmpty = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 你能在此刻来到这儿——更准确地说，来到这台 NanoMed GOLD 前——这本身就堪称奇迹。这让我欣喜若狂。
 
 ent-VendingMachineMedicalGoldEmpty = GOLD 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 你能在此刻来到这儿——更准确地说，来到这台 NanoMed GOLD 前——这本身就堪称奇迹。这让我欣喜若狂。
 
 ent-VendingMachineNutriEmpty = 营养至上
     .desc = 一台装有植物营养剂和植物学工具的自动售货机。
@@ -644,7 +644,7 @@ ent-VendingBarDrobeEmpty = 酒吧衣橱
     .desc = 时髦的售货机，出售最时髦的酒吧服装！
 
 ent-VendingMachineChapelEmpty = 虔诚贩卖机
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 只需加入资本主义！
 
 ent-VendingMachineCargoDrobeEmpty = 货运衣橱
     .desc = 高度先进的自动售货机，可以免费购买货运相关服装。
@@ -716,58 +716,58 @@ ent-VendingMachineWallMedicalEmpty = 纳米医疗壁挂机
     .desc = 壁挂式医疗设备供应机。只用天然化学品！
 
 ent-VendingMachineWallMedicalCivilianSyndicateEmpty = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 这是一台由 Interdyne 制药公司出品的壁挂式医疗设备售货机。为了人类的健康。
 
 ent-VendingMachineWallMedicalSyndicateEmpty = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 这是一台由 Interdyne 制药公司出品的壁挂式医疗设备售货机。为了人类的健康。
 
 ent-VendingMachineWallMedicalCivilianDeforestEmpty = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 这是一台由 DeForest 医疗公司出品的壁挂式医疗设备售货机。健康，直抵苍穹。
 
 ent-VendingMachineWallMedicalDeforestEmpty = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 这是一台由 DeForest 医疗公司出品的壁挂式医疗设备售货机。健康，直抵苍穹。
 
 ent-VendingMachineWallMedicalCivilianGoldEmpty = GOLD 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 这是一台豪华的壁挂式医疗设备售货机。它让你欣喜若狂。
 
 ent-VendingMachineWallMedicalGoldEmpty = GOLD 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 这是一台豪华的壁挂式医疗设备售货机。它让你欣喜若狂。
 
 ent-VendingMachineDonkEmpty = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 奔波途中也能吃上热乎的！Donk 夹心饼——合法意义上的食物。
 
 ent-VendingMachineIceCreamEmpty = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 一台装满美味冰淇淋的自动售货机。ScaryCorp 保证你其实不必尖叫什么。
 
 ent-VendingMachineLegalDrobeEmpty = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 反对！这个衣柜分发法治……等等，你以前没见过这个吗？
 
 ent-VendingMachineMedicalSecurityEmpty = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 这是一台医疗药品售货机。仅限天然化学物质！
 
 ent-APCShadekin = APC 配电箱
     .desc = 控制区域电气系统的终端。
 
 ent-SMESBlueEmpty = 物品
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 一种容量更高的超导磁储能（SMES）单元。
 
 ent-Cascad2 = 物品
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 超物质晶体级联失控的产物。
 
 ent-Cascad3 = 物品
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 超物质晶体级联失控的产物。
 
 ent-Cascad4 = 物品
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 超物质晶体级联失控的产物。
 
 ent-Cascad5 = 物品
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 超物质晶体级联失控的产物。
 
 ent-Cascad6 = 物品
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 超物质晶体级联失控的产物。
 
 ent-WallSafe = 墙式保险箱
-    .desc = 一种用于建造或分隔区域的结构。
+    .desc = 一个带有数字锁的高度安全保险箱。
 
 ent-WeaponEnergyTurretSiliconControlPanel = 哨戒炮塔控制面板
     .desc = 用于远程配置已连接哨戒炮塔运行参数的壁挂式界面。
@@ -776,10 +776,10 @@ ent-WeaponEnergyTurretSolgovControlPanel = 哨戒炮塔控制面板
     .desc = 用于远程配置已连接哨戒炮塔运行参数的壁挂式界面。
 
 ent-RetroShuttleWindowDiagonal = 结构
-    .desc = 别把那里的玻璃抹花了。
+    .desc = 别把下面的玻璃弄脏了。
 
 ent-TintedWindowTransparent = 调光窗
-    .desc = 可切换状态的智能调光窗。 # Starlight
+    .desc = 可切换状态的智能调光窗。
 
 ent-ShelfWoodFilled = 木架
     .desc = 一个方便的置物之处——什么都能放。
@@ -824,43 +824,43 @@ ent-FrezonCanisterEmpty = 弗里昂气罐
     .desc = 可容纳任意气体的气罐。这个应该装有弗里昂。可用扳手将其连接到连接端口。
 
 ent-BZCanisterEmpty = BZ 储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-HealiumCanisterEmpty = 治愈气储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-NitriumCanisterEmpty = 氮素气储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-PluoxiumCanisterEmpty = 增氧气储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-HydrogenCanisterEmpty = 氢气储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-HyperNobliumCanisterEmpty = 超惰气储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-ProtoNitrateCanisterEmpty = 原硝气储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-ZaukerCanisterEmpty = 佐克气储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-HalonCanisterEmpty = 哈龙储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-HeliumCanisterEmpty = 氦气储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-AntiNobliumCanisterEmpty = 反惰气储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-UlnitraniumCanisterEmpty = 储物容器
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-ZXACanisterEmpty = 储物容器
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-LiquidOxygenCanisterBroken = 损坏的 气罐
     .desc = 损坏的气罐。还不算毫无用处，可以拆出高品质材料。
@@ -881,13 +881,13 @@ ent-ZXACanisterBroken = 损坏的 气罐
     .desc = 损坏的气罐。还不算毫无用处，可以拆出高品质材料。
 
 ent-LockerJanitorCC = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-AnomalyBanana = 异常
     .desc = 不可能存在的物体。你真的该站得这么近吗？
 
 ent-PortalShadekin = 异常
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 通往黑暗的传送门……
 
 ent-AnomalyCoreBanana = 异常核心
     .desc = 一个已被摧毁、不可理解之物的核心。
@@ -926,7 +926,7 @@ ent-AirSensorNoLowerBound = 空气传感器
     .desc = 空气传感器。它能感知空气。
 
 ent-AirAlarmNoLowerBound = 空气警报器
-    .desc = 一个空气警报器。它会……警告空气？
+    .desc = 一个空气警报器。警报……空气？
 
 ent-GasVentPumpNoLowerBoundAlt1 = 通风口
     .desc = 附带一个阀门和一台泵。
@@ -1145,640 +1145,640 @@ ent-GasThermoMachineFreezerEnabledCold = 冷冻柜
     .desc = 冷却所连接管道中的气体。
 
 ent-MailingUnitCommand = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitBridge = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitVault = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitGateway = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitCaptain = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitHoP = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitSecurity = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitBrig = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitBrigMed = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitWarden = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitHoS = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitArmory = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitPerma = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitDetective = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitCourtroom = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitLaw = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitSecurityCheckpoint = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitMedical = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitMedbay = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitChemistry = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitCryogenics = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitCMO = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitMorgue = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitSurgery = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitPsychology = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitClinic = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitScience = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitRnD = 邮件投递单元
     .desc = 气动邮件投递单元。
 
 ent-MailingUnitRD = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitRobotics = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitArtifact = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitAnomaly = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitSupply = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitCargo = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitCargoBay = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitQM = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitSalvage = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitEngineering = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitCE = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitAME = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitGravityGenerator = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitAnchor = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitParticleAccelerator = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitTelecomms = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitAtmos = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitTEG = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitTechVault = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitService = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitKitchen = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitBar = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitBotany = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitJanitor = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitAI = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitAISatellite = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitAICore = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitAIUpload = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitAIPower = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitArrivals = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitEvac = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitDockingArm = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitEVAStorage = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitChapel = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitLibrary = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitReporter = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitTheater = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitDorms = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitTools = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitDisposals = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitCryosleep = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-MailingUnitVox = 邮件投递单元
-    .desc = 气动邮件投递单元。
+    .desc = 一台气动邮件投递装置。
 
 ent-DisposalRouterFlippedCommand = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedBridge = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedVault = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedGateway = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedCaptain = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedHoP = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedSecurity = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedBrig = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedBrigMed = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedWarden = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedHoS = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedArmory = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedPerma = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedDetective = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedCourtroom = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedLaw = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedSecurityCheckpoint = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedMedical = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedMedbay = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedChemistry = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedCryogenics = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedCMO = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedMorgue = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedSurgery = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedPsychology = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedClinic = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedScience = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedRnD = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedRD = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedRobotics = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedArtifact = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedAnomaly = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedSupply = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedCargo = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedCargoBay = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedQM = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedSalvage = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedEngineering = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedCE = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedAME = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedGravityGenerator = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedAnchor = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedParticleAccelerator = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedTelecomms = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedAtmos = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedTEG = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedTechVault = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedService = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedKitchen = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedBar = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedBotany = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedJanitor = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedAI = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedAISatellite = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedAICore = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedAIUpload = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedAIPower = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedArrivals = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedEvac = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedDockingArm = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedEVAStorage = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedChapel = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedLibrary = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedReporter = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedTheater = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedDorms = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedTools = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedDisposals = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedCryosleep = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedVox = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterFlippedWildcard = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterCommand = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterBridge = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterVault = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterGateway = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterCaptain = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterHoP = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterSecurity = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterBrig = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterBrigMed = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterWarden = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterHoS = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterArmory = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterPerma = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterDetective = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterCourtroom = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterLaw = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterSecurityCheckpoint = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterMedical = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterMedbay = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterChemistry = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterCryogenics = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterCMO = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterMorgue = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterSurgery = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterPsychology = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterClinic = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterScience = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterRnD = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterRD = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterRobotics = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterArtifact = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterAnomaly = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterSupply = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterCargo = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterCargoBay = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterQM = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterSalvage = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterEngineering = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterCE = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterAME = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterGravityGenerator = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterAnchor = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterParticleAccelerator = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterTelecomms = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterAtmos = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterTEG = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterTechVault = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterService = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterKitchen = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterBar = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterBotany = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterJanitor = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterAI = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterAISatellite = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterAICore = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterAIUpload = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterAIPower = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterArrivals = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterEvac = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterDockingArm = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterEVAStorage = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterChapel = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterLibrary = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterReporter = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterTheater = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterDorms = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterTools = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterDisposals = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterCryosleep = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterVox = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalRouterWildcard = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalTaggerCommand = 废弃物管道标记器
     .desc = 为实体添加标签以便路由的管道。
@@ -1991,40 +1991,40 @@ ent-DisposalTaggerVox = 废弃物管道标记器
     .desc = 为实体添加标签以便路由的管道。
 
 ent-PlumbingDuctStraightAlt1 = 流体管道
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 用于在管路网络中输送试剂的管道。
 
 ent-PlumbingDuctStraightAlt2 = 流体管道
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 用于在管路网络中输送试剂的管道。
 
 ent-PlumbingDuctBendAlt1 = 流体管道
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 用于在管路网络中输送试剂的管道。
 
 ent-PlumbingDuctBendAlt2 = 流体管道
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 用于在管路网络中输送试剂的管道。
 
 ent-PlumbingDuctTJunctionAlt1 = 流体管道
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 用于在管路网络中输送试剂的管道。
 
 ent-PlumbingDuctTJunctionAlt2 = 流体管道
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 用于在管路网络中输送试剂的管道。
 
 ent-PlumbingDuctFourwayAlt1 = 流体管道
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 用于在管路网络中输送试剂的管道。
 
 ent-PlumbingDuctFourwayAlt2 = 流体管道
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 用于在管路网络中输送试剂的管道。
 
 ent-PlumbingDuctManifoldAlt1 = 流体歧管
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 一种歧管，用于连接所有层级的管道。
 
 ent-PlumbingDuctManifoldAlt2 = 流体歧管
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 一种歧管，用于连接所有层级的管道。
 
 ent-PlumbingFilterFlipped = 管路 过滤器
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 从管道网络中过滤最多 10 种特定试剂。被过滤的试剂送往侧边出口，其余试剂则直接通过。
 
 ent-ComputerSurveillanceCameraMonitorDesktopIsolatedNetwork = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 一台监控摄像头监视器。你正看着他们。大概吧。
 
 ent-FaxMachineCargo = 长程传真机
     .desc = 蓝空间技术在官僚主义上的应用。
@@ -2192,217 +2192,217 @@ ent-AirlockMaintNtrepLocked = 维护通道入口
     .desc = 它会打开，会关闭，没准还会把你压扁。
 
 ent-AirlockCommandGlassLockedSyndicate = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSecurityGlassLockedSyndicate = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMedicalGlassLockedSyndicate = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockEngineeringGlassLockedSyndicate = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRoboticsGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSurgeryGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockParamedicGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSalvageMiningGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMiningCargoGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRetroSalvageGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRetroMiningGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRetroSalvageMiningGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMailGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockLegalGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCourtroomGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAttorneyGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockXenoborgGlassLocked = 结构
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchPirateLocked = 结构
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchSyndicatePirateLocked = 结构
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSyndicateGlassPirateLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBrigmedGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBrigmedParaGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchSolgovLocked = 结构
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchMaintenanceSolgovLocked = 维护舱口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCommunistGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchCommunistLocked = 结构
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchMaintenanceCommunistLocked = 维护舱口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-HighSecCommunistLocked = 高安防门
     .desc = 把坏人挡在外面，把好人留在里面。
 
 ent-AirlockWizardGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchWizardLocked = 结构
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchMaintenanceWizardLocked = 维护舱口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-HighSecWizardLocked = 高安防门
     .desc = 把坏人挡在外面，把好人留在里面。
 
 ent-AirlockBlackstarGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchBlackstarLocked = 结构
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchMaintenanceBlackstarLocked = 维护舱口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-HighSecBlackstarLocked = 高安防门
     .desc = 把坏人挡在外面，把好人留在里面。
 
 ent-AirlockVisitorGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRoboticsGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSurgeryGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockParamedicGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSalvageMiningGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMiningCargoGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRetroSalvageGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRetroMiningGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRetroSalvageMiningGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMailGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockEVAGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBrigmedGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBrigmedParaGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyRobotics = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyRoboticsGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblySurgery = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblySurgeryGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyParamedic = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyParamedicGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblySalvageMining = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblySalvageMiningGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyMiningCargo = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyMiningCargoGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyRetroSalvage = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyRetroSalvageGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyRetroMining = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyRetroMiningGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyRetroSalvageMining = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyRetroSalvageMiningGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyMail = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyMailGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyEVA = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyEVAGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyBrigmed = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyBrigmedGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-WindoorSecureMiningLocked = 加固窗门
     .desc = 它既是坚固的窗户，也是滑动门。哇！
@@ -2544,37 +2544,37 @@ ent-DefaultStationBeaconWashrooms = 空间站信标
     .desc = 向空间站地图传输信息的小型设备，可以进行配置。
 
 ent-CassetteTapeInterview = 盒式磁带
-    .desc = 一盘磁带，正反两面各能保存最多两分钟的内容。
+    .desc = 一盒磁带，每面最多可存储两分钟的内容。
 
 ent-EncryptionKeySyndiePAI = 血红加密密钥
     .desc = 一枚加密密钥，供……等等……这块芯片是谁的？
 
 ent-FakeAnomalyPyroclastic = 异常
-    .desc = 一件做得煞有介事的恶作剧商品，实际效果只有声光和笑料。
+    .desc = 太空中一个无法理解的笑话。你真该站得离它这么近吗？
 
 ent-FakeAnomalyGravity = 异常
-    .desc = 一件做得煞有介事的恶作剧商品，实际效果只有声光和笑料。
+    .desc = 太空中一个无法理解的笑话。你真该站得离它这么近吗？
 
 ent-FakeAnomalyElectricity = 异常
-    .desc = 一件做得煞有介事的恶作剧商品，实际效果只有声光和笑料。
+    .desc = 太空中一个无法理解的笑话。你真该站得离它这么近吗？
 
 ent-FakeAnomalyFlesh = 异常
-    .desc = 一件做得煞有介事的恶作剧商品，实际效果只有声光和笑料。
+    .desc = 太空中一个无法理解的笑话。你真该站得离它这么近吗？
 
 ent-FakeAnomalyBluespace = 异常
-    .desc = 一件做得煞有介事的恶作剧商品，实际效果只有声光和笑料。
+    .desc = 太空中一个无法理解的笑话。你真该站得离它这么近吗？
 
 ent-WizCoin1 = 巫师币
-    .desc = 一件具有特殊用途的物品。
+    .desc = 它似乎在脉动着魔法能量。
 
 ent-WizCoin5 = 巫师币
-    .desc = 一件具有特殊用途的物品。
+    .desc = 它似乎在脉动着魔法能量。
 
 ent-WizCoin10 = 巫师币
-    .desc = 一件具有特殊用途的物品。
+    .desc = 它似乎在脉动着魔法能量。
 
 ent-IngotAbyssium1 = 深渊矿锭
-    .desc = 一块印有纳米传讯标志的沉重金属锭。 # SL
+    .desc = 一块沉重的金属锭，上面印有纳米传讯的标志。
 
 ent-CrushedPhosphorus10 = 磷粉
     .desc = 一种原材料。
@@ -2589,55 +2589,55 @@ ent-LabellerRefillPaper1 = 标签机补充纸
     .desc = 一种原材料。
 
 ent-BluespaceCrystal1 = 蓝空间水晶
-    .desc = 一块散发能量的晶体，看起来十分脆弱。
+    .desc = 一块发光的蓝空间水晶，人们对它的工作原理知之甚少。它看起来非常脆弱。
 
 ent-BluespaceCrystal3 = 蓝空间水晶
-    .desc = 一块散发能量的晶体，看起来十分脆弱。
+    .desc = 一块发光的蓝空间水晶，人们对它的工作原理知之甚少。它看起来非常脆弱。
 
 ent-BluespaceCrystal5 = 蓝空间水晶
-    .desc = 一块散发能量的晶体，看起来十分脆弱。
+    .desc = 一块发光的蓝空间水晶，人们对它的工作原理知之甚少。它看起来非常脆弱。
 
 ent-ArtificialBluespaceCrystal1 = 人造蓝空间水晶
-    .desc = 一块散发能量的晶体，看起来十分脆弱。
+    .desc = 一块人造的蓝空间水晶，看上去十分脆弱。
 
 ent-ArtificialBluespaceCrystal5 = 人造蓝空间水晶
-    .desc = 一块散发能量的晶体，看起来十分脆弱。
+    .desc = 一块人造的蓝空间水晶，看上去十分脆弱。
 
 ent-AbyssiumOre1 = 深渊矿石
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-RawBluespaceCrystal1 = 原始蓝空间水晶
-    .desc = 一块散发能量的晶体，看起来十分脆弱。
+    .desc = 一块发光的蓝空间水晶，人们对它的工作原理知之甚少。它看起来非常脆弱。
 
 ent-RawBluespaceCrystal10 = 原始蓝空间水晶
-    .desc = 一块散发能量的晶体，看起来十分脆弱。
+    .desc = 一块发光的蓝空间水晶，人们对它的工作原理知之甚少。它看起来非常脆弱。
 
 ent-NTCredit10 = 信用点
-    .desc = 一件具有特殊用途的物品。
+    .desc = 你得有真钱。可按 1:1 的兑换率代替 spesos 使用。
 
 ent-NTCredit50 = 信用点
-    .desc = 一件具有特殊用途的物品。
+    .desc = 你得有真钱。可按 1:1 的兑换率代替 spesos 使用。
 
 ent-NTCredit100 = 信用点
-    .desc = 一件具有特殊用途的物品。
+    .desc = 你得有真钱。可按 1:1 的兑换率代替 spesos 使用。
 
 ent-NTCredit200 = 信用点
-    .desc = 一件具有特殊用途的物品。
+    .desc = 你得有真钱。可按 1:1 的兑换率代替 spesos 使用。
 
 ent-NTCredit500 = 信用点
-    .desc = 一件具有特殊用途的物品。
+    .desc = 你得有真钱。可按 1:1 的兑换率代替 spesos 使用。
 
 ent-NTCredit1000 = 信用点
-    .desc = 一件具有特殊用途的物品。
+    .desc = 你得有真钱。可按 1:1 的兑换率代替 spesos 使用。
 
 ent-NTCredit10000 = 信用点
-    .desc = 一件具有特殊用途的物品。
+    .desc = 你得有真钱。可按 1:1 的兑换率代替 spesos 使用。
 
 ent-NTCredit30000 = 信用点
-    .desc = 一件具有特殊用途的物品。
+    .desc = 你得有真钱。可按 1:1 的兑换率代替 spesos 使用。
 
 ent-NTCredit60000 = 信用点
-    .desc = 一件具有特殊用途的物品。
+    .desc = 你得有真钱。可按 1:1 的兑换率代替 spesos 使用。
 
 ent-TerrorGrayEggSpiderFertilized = 蜘蛛蛋
     .desc = 这是宝石？还是蛋？看起来很值钱。
@@ -2652,10 +2652,10 @@ ent-EggSpiderFertilized = 蜘蛛蛋
     .desc = 这是宝石？还是蛋？看起来很值钱。
 
 ent-EmptyOilPack5 = 空油包
-    .desc = 一件具有特殊用途的物品。
+    .desc = 里面什么都没有。
 
 ent-EmptyOilPack1 = 空油包
-    .desc = 一件具有特殊用途的物品。
+    .desc = 里面什么都没有。
 
 ent-BoxFolderRedCargo = 文件夹
     .desc = 一个装满绝密文件的文件夹。
@@ -2682,49 +2682,49 @@ ent-BoxFolderBlackMorgue = 文件夹
     .desc = 一个装满绝密文件的文件夹。
 
 ent-TSFIdCardOfficer = 太阳联邦 ID卡
-    .desc = 一件具有特殊用途的物品。
+    .desc = 一张由太阳联邦签发的身份识别卡。
 
 ent-TSFIdCardOfficerSheriff = 太阳联邦 ID卡
-    .desc = 一件具有特殊用途的物品。
+    .desc = 一张由太阳联邦签发的身份识别卡。
 
 ent-TSFIdCardCrew = 太阳联邦 ID卡
-    .desc = 一件具有特殊用途的物品。
+    .desc = 一张由太阳联邦签发的身份识别卡。
 
 ent-TSFIdCardMarine = 太阳联邦 ID卡
-    .desc = 一件具有特殊用途的物品。
+    .desc = 一张由太阳联邦签发的身份识别卡。
 
 ent-TSFIdCardSpecOps = 太阳联邦 ID卡
-    .desc = 一件具有特殊用途的物品。
+    .desc = 一张由太阳联邦签发的身份识别卡。
 
 ent-NukeCodePaperAllNukes = 核弹授权密码
     .desc = 一张白纸。
 
 ent-SalvageTicket5 = 罚单
-    .desc = 用你的票据兑换装备！
+    .desc = 用你的兑换券来换装备吧！
 
 ent-SalvageTicket10 = 罚单
-    .desc = 用你的票据兑换装备！
+    .desc = 用你的兑换券来换装备吧！
 
 ent-SalvageTicket15 = 罚单
-    .desc = 用你的票据兑换装备！
+    .desc = 用你的兑换券来换装备吧！
 
 ent-SalvageTicket20 = 罚单
-    .desc = 用你的票据兑换装备！
+    .desc = 用你的兑换券来换装备吧！
 
 ent-SalvageTicket25 = 罚单
-    .desc = 用你的票据兑换装备！
+    .desc = 用你的兑换券来换装备吧！
 
 ent-SalvageTicket30 = 罚单
-    .desc = 用你的票据兑换装备！
+    .desc = 用你的兑换券来换装备吧！
 
 ent-SalvageTicket50 = 罚单
-    .desc = 用你的票据兑换装备！
+    .desc = 用你的兑换券来换装备吧！
 
 ent-SalvageTicket100 = 罚单
-    .desc = 用你的票据兑换装备！
+    .desc = 用你的兑换券来换装备吧！
 
 ent-PowerCageOmegaEmpty = 欧米伽容量电力笼
-    .desc = 一件具有特殊用途的物品。
+    .desc = 一种极高容量的电力笼，专为最耗电的穿梭机武器系统设计。容量是高容量笼的三倍，价格也是三倍。比标准笼明显更重。
 
 ent-JugUranium = 水壶
     .desc = 用于盛装大量化学品或溶液。突突是非常不明智的。
@@ -2844,13 +2844,13 @@ ent-SingularityGrenadeWorn = 奇点手榴弹
     .desc = 模拟奇点力量的手榴弹，能把周围物体吸成一团。
 
 ent-20mmBullet = 弹药
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-Bullet50mmRocketStarlight = 弱效火箭弹
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-Bullet60mmRocketStarlight = 60 毫米火箭弹
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-WeaponEnergyCrossbowWorn = 微型能量弩
     .desc = 发射可再生的毒箭，能让目标瞬间倒地。
@@ -3003,16 +3003,17 @@ ent-Bullet48RifleFMJ = 基础激光射线
 ent-LaserBeamEmitter = 基础激光射线
 
 ent-BaseBulletRubber = 弹药
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletEnergySMGLaser = 弹药
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletEnergySMGDisabler = 弹药
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-WeaponRifleEstocWorn = 刺剑精确射手步枪
-    .desc = 一款采用三发点射的精确射手步枪。刺剑是作为莱克特的远程对应型号设计的，配有加长的20英寸枪管和望远瞄具。\n使用.20步枪弹匣供弹。
+    .desc = 一款以三发点射开火的精确射手步枪。Estoc 被设计为 Lecter 的远程对应型号，配备加长至 20 英寸的枪管和望远镜式瞄具。
+        使用 .20 步枪弹匣供弹。
 
 ent-WeaponSubMachineGunC20rWorn = C-20r冲锋枪
     .desc = 一款经典且普及的冲锋枪，因被戈尔莱克斯掠夺者广泛使用而臭名昭著。作为华夫公司首批自主设计的武器之一，至今仍在服役。使用.35冲锋枪弹匣供弹。
@@ -3021,10 +3022,10 @@ ent-WeaponShotgunRiotSawnEmpty = 武器
     .desc = 一件用途鲜明的武器；使用时请留意其弹药、射程与安全风险。
 
 ent-WeaponShotgunBulldogWorn = 斗牛犬
-    .desc = 一款用于近距离作战的弹匣供弹式自动霰弹枪，后坐力像打了类固醇的骡子一样凶猛。使用12号霰弹。 # Starlight: .50 -> 12 gauge
+    .desc = 一款用于近距离作战的弹匣供弹式自动霰弹枪，后坐力像打了类固醇的骡子一样凶猛。使用12号霰弹。
 
 ent-WeaponShotgunHushpupWorn = 静默犬
-    .desc = 执法者霰弹枪的一种冷门改装型，装有实验性消音器。非常适合恪守严格道德准则的人。使用12号霰弹。 # Starlight
+    .desc = 执法者霰弹枪的一种冷门改装型，装有实验性消音器。非常适合恪守严格道德准则的人。使用12号霰弹。
 
 ent-WeaponSniperHristovWorn = 赫里斯托夫
     .desc = 当你非得从安全距离让某人彻底后悔自己的人生选择时，就用它。使用.60反器材弹。
@@ -3033,7 +3034,7 @@ ent-WeaponSniperMosinWorn = 卡尔达肖夫-莫辛
     .desc = 大众的武器，真正的古董。卡尔达肖夫-莫辛自670年前问世以来，几乎参与了每一场武装冲突。无论用于狩猎、狙击还是无休无止的堑壕战，其栓动式设计都与原版几乎别无二致。使用.45马格南弹。
 
 ent-WeaponTurretPirate = 弹道炮塔
-    .desc = 一座使用实弹机枪的自动炮塔。
+    .desc = 一具实弹机枪自动炮塔。
 
 ent-WeaponEnergyTurretSilicon = 哨戒炮塔
     .desc = 用于阻止未授权人员进入敏感区域的高科技自主武器系统。
@@ -3117,7 +3118,7 @@ ent-MechHonkerFilled = H.O.N.K. 机甲
     .desc = 由“Tyranny of Honk, INC”生产，这款外骨骼套装设计为重型小丑支撑。用来传播生活的乐趣和欢乐。鸣喇叭！
 
 ent-MechRipley2Battery = 里普利 APLU MK-II
-    .desc = “MK-II”配有用于太空作业的加压舱，更强的夹钳能够强行撬开门，但额外重量降低了它的速度。 # 🌟Starlight-Change
+    .desc = “MK-II”配有用于太空作业的加压舱，更强的夹钳能够强行撬开门，但额外重量降低了它的速度。
 
 ent-MechPaddyBattery = 帕迪
     .desc = 自主动力装载单元帕迪亚型。由 MK-II 里普利改装而来，设计用于轻型安保任务。
@@ -3135,16 +3136,16 @@ ent-MechDurandBattery = 杜兰德
     .desc = 缓慢但厚重的战斗外骨骼，其拳击在狭窄空间中格外可怕。异种恨透了它！
 
 ent-MechMarauderBattery = 掠夺者
-    .desc = 看来我们都有救了。 # ERT mech
+    .desc = 看来我们都有救了。
 
 ent-MechMarauderFilled = 掠夺者
-    .desc = 看来我们都有救了。 # ERT mech
+    .desc = 看来我们都有救了。
 
 ent-MechSeraphBattery = 炽天使
-    .desc = 这是你最后能看到的东西。 # Death Squad mech
+    .desc = 这是你最后能看到的东西。
 
 ent-MechSeraphFilled = 炽天使
-    .desc = 这是你最后能看到的东西。 # Death Squad mech
+    .desc = 这是你最后能看到的东西。
 
 ent-MechGygaxSyndieBattery = 暗黑盖吉斯
     .desc = 一台用于邪恶目的的改装盖吉斯。装甲板背面刻着“赛博桑公司”。
@@ -3203,22 +3204,22 @@ ent-BorgModuleBountyPaperPlaceholder = 物品
 ent-BorgModuleMailPlaceholder = 物品
 
 ent-SheetGlass15 = 玻璃
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一片玻璃，空间站上常用于各种用途。
 
 ent-SheetPlasma3 = 等离子体
-    .desc = 一张材料薄板，在空间站内用途广泛。
+    .desc = 一块材料板，在空间站上用途广泛。
 
 ent-FloorTileItemBluespace1 = 蓝空间地砖
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorTileItemBluespace25 = 蓝空间地砖
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorTileItemSepiaXenobiology1 = 棕褐色地砖
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorTileItemSepiaXenobiology25 = 棕褐色地砖
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-ShellShotgunMechIncendiary = 12 号燃烧鹿弹
     .desc = 大多数现代霰弹枪使用的标准弹药。 燃烧弹含有自燃化合物，可将目标点燃。
@@ -3239,55 +3240,55 @@ ent-DoorElectronicsNtrep = 门控电子元件
     .desc = 用于门控电子元件的电子元件。
 
 ent-DoorElectronicsRobotics = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsFreelance = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsSurgery = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsParamedic = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsMining = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsMail = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsLegal = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsCourtroom = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsAttorney = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsBrigmed = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsBrigmedPara = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsSolgov = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsCommunist = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsWizard = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsBlackstar = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsVisitor = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-WeaponEnergyTurretSiliconControlPanelElectronics = 哨戒炮塔控制面板电子元件
-    .desc = 用于哨戒炮塔控制面板电子元件的电子元件。
+    .desc = 用于哨戒炮塔控制面板的电子板。
 
 ent-WeaponEnergyTurretSiliconMachineCircuitboard = 哨戒炮机控板
     .desc = 用于哨戒炮的机器印刷电路板。
@@ -3368,25 +3369,25 @@ ent-MobCCMoproachHat = 中央指挥部拖布蟑螂
     .desc = 由纳米传讯最优秀的人才专门训练、精通清洁工作的拖布蟑螂。
 
 ent-MobClownJared = 异常血肉
-    .desc = 一团在异常能量驱动下蹒跚移动的血肉。
+    .desc = 一团湿滑的搞笑物质，靠呵叫能量驱动。
 
 ent-MobClownGolem = 异常血肉
-    .desc = 一团在异常能量驱动下蹒跚移动的血肉。
+    .desc = 一团湿滑的搞笑物质，靠呵叫能量驱动。
 
 ent-MobClownClamp = 异常血肉
-    .desc = 一团在异常能量驱动下蹒跚移动的血肉。
+    .desc = 一团湿滑的搞笑物质，靠呵叫能量驱动。
 
 ent-MobClownLover = 异常血肉
-    .desc = 一团在异常能量驱动下蹒跚移动的血肉。
+    .desc = 一团湿滑的搞笑物质，靠呵叫能量驱动。
 
 ent-FoodEggCompyFertilized = 鸡蛋
     .desc = 一枚鸡蛋！
 
 ent-MobGorilla = 大猩猩
-    .desc = 一种生活在地球中非森林、主要食草的地栖类人猿。
+    .desc = 会砸、会吼，还很酷。别站在它旁边。
 
 ent-MobMimicHostile = 拟态怪
-    .desc = 惊喜。 # When this gets a proper write this should use the object's actual description >:)
+    .desc = 惊喜。
 
 ent-MobMoproachHat = 拖把蟑螂
     .desc = 这只小蛾蟑脚上穿着拖把鞋！太可爱了！
@@ -3472,7 +3473,7 @@ ent-PlayerBorgChassisTSFGhostRole = TSMC 突击赛博格
     .desc = TSMC 使用的专用突击硅基。
 
 ent-PlayerBorgHAWBattery = NT-NC H.A.W 型
-    .desc = 纳米传讯生产的特制底盘，用于协助中央指挥部部队执行任务。H.A.W（危险突击步行机）配有重型武器和专用权限配置器，可立即取得通行权限。 # SL
+    .desc = 纳米传讯生产的特制底盘，用于协助中央指挥部部队执行任务。H.A.W（危险突击步行机）配有重型武器和专用权限配置器，可立即取得通行权限。
 
 ent-MobSkeletonPerson = 尤里斯特·麦骨头
 
@@ -3495,25 +3496,25 @@ ent-SpawnPointGhostXenoBorgiDerelict = 幽灵角色生成点
 ent-SpawnPointGhostTerrorPrincess = 幽灵角色生成点
 
 ent-ClothingBackpackDuffelStechkinAPS = SSF旅行包
-    .desc = 用于分类收纳并携带各种物品的随身容器。
+    .desc = 印有褪色 SSF 徽记的笨重橄榄褐色旅行包。
 
 ent-ClothingBackpackDuffelDP28Bundle = SSF旅行包
-    .desc = 用于分类收纳并携带各种物品的随身容器。
+    .desc = 印有褪色 SSF 徽记的笨重橄榄褐色旅行包。
 
 ent-ClothingBackpackDuffelPPShBundle = SSF旅行包
-    .desc = 用于分类收纳并携带各种物品的随身容器。
+    .desc = 印有褪色 SSF 徽记的笨重橄榄褐色旅行包。
 
 ent-ThievingGlovesReinforcement = 黑色手套
-    .desc = 这是一件黑色手套，具有与其用途相符的设计。
+    .desc = 普通的黑色手套，可防不了你被电焦。
 
 ent-ClothingHeadHatWhiteCatEarsValid = 白色猫耳
-    .desc = 一件猫耳朵，兼具实用性与独特风格。
+    .desc = 喵呜！
 
 ent-ClothingOuterReactiveArmourShellRandom = 反应式护甲外壳
-    .desc = 一件具有可靠防护性能的反应式护甲外壳。
+    .desc = 一套实验性护甲，正等待安装异常核心。
 
 ent-ClothingOuterHardsuitJuggernautLocked = cybersunjuggernaut服
-    .desc = 一件cybersunjuggernaut服，兼具实用性与独特风格。
+    .desc = 一套由赛博太阳尖端研发部门制造的服装，具有超强的韧性。
 
 ent-ClothingOuterArmorProtogenLightBasicUnremovable = 基础型-Class轻型原型人框架
     .desc = 一件具有可靠防护性能的基础型-Class轻型原型人框架。
@@ -3534,7 +3535,7 @@ ent-ClothingOuterArmorProtogenHeavySpaceUnremovable = 倪克斯级重型原型�
     .desc = 一件倪克斯级重型原型人框架，有着与众不同的来历与风格。
 
 ent-BriefcaseBrownDevilGunKit = 棕色公文包
-    .desc = 方便用手提着携带物品。
+    .desc = 方便用来装下你手里那些零碎东西。
 
 ent-MobCosmicColossus = 熵能巨像
     .desc = 一头由邪异甲片和树突状侵染构成的庞大怪物。
@@ -3575,16 +3576,16 @@ ent-MonumentCosmicCult1 = 纪念碑
     .desc = 一块无知之巨碑，只有知晓其存在者才能看见。它由千万个小小的虚无筑成，表面映照着没有星辰的空寂……
 
 ent-ClothingBackpackGreenshieldFilled = 绿盾斗篷
-    .desc = 用于分类收纳并携带各种物品的随身容器。
+    .desc = 一件宽敞、口袋很多的斗篷，由绿盾干员佩戴。
 
 ent-ClothingBackpackDuffelAbductorFilled = 绑架者手术旅行包
-    .desc = 用于分类收纳并携带各种物品的随身容器。
+    .desc = 用于装各种手术用品的大号旅行包。
 
 ent-ClothingBackpackChameleonFillAgent = 背包
-    .desc = 你可以把它背在背上，并往里面装东西。
+    .desc = 你把它背在背上，往里面装东西。
 
 ent-ClothingBackpackChameleonFillAgentWorn = 背包
-    .desc = 你可以把它背在背上，并往里面装东西。
+    .desc = 你把它背在背上，往里面装东西。
 
 ent-BoxSurvivalSecurityDwarf = 扩容生存箱
     .desc = 一个装有基础内供气设备的箱子。标签注明其中有扩容气罐和矮人口粮。
@@ -3599,25 +3600,25 @@ ent-BoxSurvivalSyndicateCheese = 芝士生存箱
     .desc = 一个装有基础内供气设备的箱子……还有芝士！
 
 ent-ClothingAbductorBeltFilled = 绑架者腰带
-    .desc = 便于随身收纳和快速取用装备。
+    .desc = 可以存放各种属于‘我们’的物品。
 
 ent-ClothingBeltBrigmedicFilled = 战术创伤腰带
-    .desc = 便于随身收纳和快速取用装备。
+    .desc = 既然你能同时当医疗兵和安保，为什么还要二选一？
 
 ent-ClothingBeltBrigmedicWebFilled = 战术创伤胸挂
-    .desc = 便于随身收纳和快速取用装备。
+    .desc = 腰带的时尚替代品。
 
 ent-ClothingBeltCorpsmanFilled = 卫生员值勤腰带
-    .desc = 便于随身收纳和快速取用装备。
+    .desc = 一条战术腰带，配有尽可能多的口袋和包，能装下你需要的所有医疗物品！
 
 ent-ClothingBeltBlueShieldWebbingFilled = 蓝盾携行具
-    .desc = 便于随身收纳和快速取用装备。
+    .desc = 一套可容纳许多物品的战术携行具，用于拯救指挥部成员的生命。
 
 ent-ClothingBeltBlueShieldMedicalBeltFilled = 蓝盾医疗腰带
-    .desc = 便于随身收纳和快速取用装备。
+    .desc = 一条可容纳许多物品的战术腰带，用于拯救指挥部成员的生命。
 
 ent-ClothingBeltDutyOfficerFilled = 安保腰带
-    .desc = 这是一件安保腰带，具有与其用途相符的设计。
+    .desc = 可容纳手铐和闪光弹等安保装备。
 
 ent-ClothingBeltDutyOfficerWebbingFilled = 安保携行具
     .desc = 独特而多用途的胸挂，可容纳安保装备。
@@ -3629,7 +3630,7 @@ ent-ClothingBeltNTNCRigFilledMed = NTNC 战术挂具
     .desc = 纳米传讯海军陆战队员佩戴的军用战术挂具。
 
 ent-ClothingOuterVestWebEliteFilledMAA = 精英战术背心
-    .desc = 一件精英战术背心，兼具实用性与独特风格。
+    .desc = 一件合成装甲背心。这件增加了织带和耐热纤维。
 
 ent-ClothingBeltMilitaryWebbingFilledDamageControle = 战术胸挂
     .desc = 辛迪加登舰队所穿的一套战术携行具。
@@ -3641,13 +3642,13 @@ ent-ClothingBeltMilitaryWebbingFilledGunner = 战术胸挂
     .desc = 辛迪加登舰队所穿的一套战术携行具。
 
 ent-ClothingBeltGreenshieldFilled = 绿盾医疗腰带
-    .desc = 便于随身收纳和快速取用装备。
+    .desc = 一条可容纳许多物品的战术腰带，用于拯救中央指挥部成员的生命。
 
 ent-BriefcaseIAAFilled = 棕色公文包
-    .desc = 方便用手提着携带物品。
+    .desc = 方便用来装下你手里那些零碎东西。
 
 ent-BriefcaseLawyerFilled = 棕色公文包
-    .desc = 方便用手提着携带物品。
+    .desc = 方便用来装下你手里那些零碎东西。
 
 ent-MedkitFilledParamed = 急救箱
     .desc = 这是针对那些严重的嘘声的紧急医疗包。
@@ -3662,91 +3663,91 @@ ent-MechAirTankFilled = 外骨骼装甲气罐
     .desc = 能够容纳大量空气的特制气罐。
 
 ent-LockerSalvageLeadFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerSalvageLeadFilledHardsuit = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerSalvageSpecialistLargeFilledHardsuit = 大型打捞专员's 储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerSalvageSpecialistLargeFilled = 大型打捞专员's 储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerMiningSpecialistFilledHardsuit = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerMiningSpecialistFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerMiningSpecialistLargeFilledHardsuit = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerMiningSpecialistLargeFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerCargoFilled = 货运技师's 储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerCargoLargeFilled = 大型货运技师's 储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerMailFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerMailLargeFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerSurgeonFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerCoronerFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerVirologistFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerGeneticistFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerRepresentativeFilled = 纳米传讯代表储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerRepresentativeFilledBluespaced = 纳米传讯代表储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerMagistrateFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerMagistrateFilledBluespaced = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerIAAFilled = 内部事务特工's 储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerNCTFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerBlueshieldFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerBlueshieldFilledBluespaced = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerRoboticistFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerSecurityLargeFilled = 大型安保干员's 储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerBrigmedicLargeFilled = 储物容器
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerClownFilled = 小丑储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerMimeFilled = 哑剧演员储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-SuitStorageBlueShield = 太空服储存单元
     .desc = 一台用来存放太空服的精美高科技储存单元。
@@ -3811,13 +3812,13 @@ ent-SkubSuit = 斯库布服
     .desc = 这件圆筒状服装外歪歪扭扭地写着“斯库布”。
 
 ent-SkubHat = Skub帽
-    .desc = 一件Skub帽，兼具实用性与独特风格。
+    .desc = 最好搭配 Skub 套装。
 
 ent-SpeedySkub = 斯卡布
-    .desc = 一件用途与其名称相符的物品。
+    .desc = Skub 是第五位混沌邪神。
 
 ent-SkubGun = 泡沫军团太空王牌
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一把最高品质的高级泡沫步枪。它的塑料摸起来很粗犷，机械结构也很结实。
 
 ent-PocketTether = 牵引枪
     .desc = 操纵物体周围的重力，以极高速度将其抛出。
@@ -3895,7 +3896,7 @@ ent-BodyBagMedTakFolded = 安全运尸袋
     .desc = 更为坚固、装有 ID 锁以防篡动的袋子，用于储存和运输尸体，减缓遗体腐烂。
 
 ent-DoorElectronicsMedTak = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-MedTakHoverBedSpawnFolded = 梅德塔克悬浮担架
     .desc = 梅德塔克干员用于运送病患的斥力悬浮担架系统。
@@ -3907,10 +3908,10 @@ ent-DrinkMedTakCoffee = MedTak 马克杯
     .desc = 一只印有 MedTak 徽记的喜庆红色马克杯。
 
 ent-AirlockMedTakBasicGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMedTakGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-ShelfMedTakSecure = MedTak补给架
     .desc = 用于存放医疗用品的坚固紧凑型货架。
@@ -4116,10 +4117,10 @@ ent-GasVolumePumpAlt4 = 容积式气泵
     .desc = 按体积输送气体的泵。
 
 ent-GasPassiveGateAlt3 = 被动单向阀
-    .desc = 无需供电的单向气阀。
+    .desc = 无需供电的单向空气阀。
 
 ent-GasPassiveGateAlt4 = 被动单向阀
-    .desc = 无需供电的单向气阀。
+    .desc = 无需供电的单向空气阀。
 
 ent-GasValveAlt3 = 手动阀
     .desc = 带阀门的管道，可用来切断其中的气流。
@@ -4397,13 +4398,13 @@ ent-SodaDispenser = 汽水分配器
     .desc = 一台提供多种汽水及其他常见饮料的饮料分配器，带有一个容器填充槽。
 
 ent-Turnstile = 单向闸机
-    .desc = 一扇只允许单向通行并防止尾随的机械门。
+    .desc = 一扇机械门，允许单向通行并防止尾随。
 
 ent-TurnstileGenpopEnter = 单向闸机
-    .desc = 一扇只允许单向通行并防止尾随的机械门。
+    .desc = 一扇机械门，允许单向通行并防止尾随。
 
 ent-TurnstileGenpopLeave = 单向闸机
-    .desc = 一扇只允许单向通行并防止尾随的机械门。
+    .desc = 一扇机械门，允许单向通行并防止尾随。
 
 ent-BenchColorfulComfy = 舒适 长椅
     .desc = 一张靠背极其舒适的长椅。
@@ -4442,7 +4443,7 @@ ent-ChairFoldingSpawnFolded = 折叠椅
     .desc = 要是能一次扛起六把，你就是教堂里最酷的崽。
 
 ent-DresserFilled = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-PottedPlant0 = 盆栽
     .desc = 装在花盆里的一小片自然。
@@ -4544,22 +4545,22 @@ ent-ToiletGoldenDirtyWater = 金马桶
     .desc = HT-451G 是该装置的黄金版。侧面写着它由最纯的水星黄金打造，并配有真皮座圈。
 
 ent-Poweredlight = 灯
-    .desc = 灯具。装上灯管后会消耗电力并发光。
+    .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-PoweredlightLED = 灯
-    .desc = 灯具。装上灯管后会消耗电力并发光。
+    .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-AlwaysPoweredLightLED = 灯
     .desc = 一盏始终通电的灯。
 
 ent-PoweredlightExterior = 灯
-    .desc = 灯具。装上灯管后会消耗电力并发光。
+    .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-AlwaysPoweredLightExterior = 灯
     .desc = 一盏始终通电的灯。
 
 ent-PoweredlightSodium = 灯
-    .desc = 灯具。装上灯管后会消耗电力并发光。
+    .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-AlwaysPoweredLightSodium = 灯
     .desc = 一盏始终通电的灯。
@@ -4577,49 +4578,49 @@ ent-PoweredSmallLight = 小灯
     .desc = 一具灯座。装上灯泡后会消耗电力并发出光亮。
 
 ent-PoweredlightCyan = 灯
-    .desc = 灯具。装上灯管后会消耗电力并发光。
+    .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-AlwaysPoweredlightCyan = 灯
     .desc = 一盏始终通电的灯。
 
 ent-PoweredlightBlue = 灯
-    .desc = 灯具。装上灯管后会消耗电力并发光。
+    .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-AlwaysPoweredlightBlue = 灯
     .desc = 一盏始终通电的灯。
 
 ent-PoweredlightYellow = 灯
-    .desc = 灯具。装上灯管后会消耗电力并发光。
+    .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-AlwaysPoweredlightYellow = 灯
     .desc = 一盏始终通电的灯。
 
 ent-PoweredlightPink = 灯
-    .desc = 灯具。装上灯管后会消耗电力并发光。
+    .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-AlwaysPoweredlightPink = 灯
     .desc = 一盏始终通电的灯。
 
 ent-PoweredlightOrange = 灯
-    .desc = 灯具。装上灯管后会消耗电力并发光。
+    .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-AlwaysPoweredlightOrange = 灯
     .desc = 一盏始终通电的灯。
 
 ent-PoweredlightBlack = 灯
-    .desc = 灯具。装上灯管后会消耗电力并发光。
+    .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-AlwaysPoweredlightBlack = 灯
     .desc = 一盏始终通电的灯。
 
 ent-PoweredlightRed = 灯
-    .desc = 灯具。装上灯管后会消耗电力并发光。
+    .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-AlwaysPoweredlightRed = 灯
     .desc = 一盏始终通电的灯。
 
 ent-PoweredlightGreen = 灯
-    .desc = 灯具。装上灯管后会消耗电力并发光。
+    .desc = 一个灯具。装上空灯管后会耗电并发光。
 
 ent-AlwaysPoweredlightGreen = 灯
     .desc = 一盏始终通电的灯。
@@ -5033,7 +5034,7 @@ ent-DebugSMESRecharging = SMES 储能柜
     .desc = 高容量超导磁能储存（SMES）单元。
 
 ent-DebugSubstationRecharging = 变电站
-    .desc = 降低输入电力的电压。
+    .desc = 降低输入其中的电压。
 
 ent-DebugSubstationWallRecharging = 壁挂式变电站
     .desc = 专为紧凑型穿梭机及狭小空间设计的变电站。
@@ -5048,13 +5049,13 @@ ent-SMESBasicEmpty = SMES 储能柜
     .desc = 高容量超导磁能储存（SMES）单元。
 
 ent-SMESAdvancedEmpty = 高级 SMES
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 一种容量更高的超导磁储能（SMES）单元。
 
 ent-SubstationBasic = 变电站
-    .desc = 降低输入电力的电压。
+    .desc = 降低输入其中的电压。
 
 ent-SubstationBasicEmpty = 变电站
-    .desc = 降低输入电力的电压。
+    .desc = 降低输入其中的电压。
 
 ent-SubstationWallBasic = 壁挂式变电站
     .desc = 专为紧凑型穿梭机及狭小空间设计的变电站。
@@ -5171,37 +5172,37 @@ ent-FenceWoodSmallTJunction = 小型木围栏
     .desc = 一段小型木围栏。圈起私人领地的最佳防护！
 
 ent-WallReinforcedRust = 强化墙
-    .desc = 把空气留在里面，把助理挡在外面。
+    .desc = 把空气关在里面，把助理挡在外面。
 
 ent-WallSolidRust = 实心墙
-    .desc = 把空气留在里面，把助理挡在外面。
+    .desc = 把空气关在里面，把助理挡在外面。
 
 ent-ClockworkWindowDiagonal = 发条窗
     .desc = 别把下面的黄铜弄花了。
 
 ent-MiningWindowDiagonal = 采矿窗
-    .desc = 别把那里的玻璃抹花了。
+    .desc = 别把下面的玻璃弄脏了。
 
 ent-PlasmaWindowDiagonal = 等离子体窗
-    .desc = 别把那里的玻璃抹花了。
+    .desc = 别把下面的玻璃弄脏了。
 
 ent-ReinforcedWindowDiagonal = 强化窗
-    .desc = 别把那里的玻璃抹花了。
+    .desc = 别把下面的玻璃弄脏了。
 
 ent-ReinforcedPlasmaWindowDiagonal = 强化等离子体窗
-    .desc = 别把那里的玻璃抹花了。
+    .desc = 别把下面的玻璃弄脏了。
 
 ent-ReinforcedUraniumWindowDiagonal = 强化铀窗
-    .desc = 别把那里的玻璃抹花了。
+    .desc = 别把下面的玻璃弄脏了。
 
 ent-ShuttleWindowDiagonal = 穿梭机窗
-    .desc = 别把那里的玻璃抹花了。
+    .desc = 别把下面的玻璃弄脏了。
 
 ent-UraniumWindowDiagonal = 铀窗
-    .desc = 别把那里的玻璃抹花了。
+    .desc = 别把下面的玻璃弄脏了。
 
 ent-WindowDiagonal = 窗户
-    .desc = 别把那里的玻璃抹花了。
+    .desc = 别把下面的玻璃弄脏了。
 
 ent-SignCansScience = 气罐标牌
     .desc = 表示此处吉祥地摆放着气罐的标牌。
@@ -5405,7 +5406,7 @@ ent-FrezonCanisterBroken = 损坏的 气罐
     .desc = 损坏的气罐。还不算毫无用处，可以拆出高品质材料。
 
 ent-ClosetSteelBase = 壁橱
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-ClosetL3Science = 三级生化防护装备柜
     .desc = 用于存放三级生化防护装备的储物单元。
@@ -5441,13 +5442,13 @@ ent-LockerWallPrisoner8 = 囚犯 壁挂壁橱
     .desc = 安全储物柜，用于在囚犯服刑期间存放其个人物品。
 
 ent-CrateBaseWeldable = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateBaseSecure = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-InvisibleCrate = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-WeldingFuelTankFull = 燃料罐
     .desc = 用于储存大量燃料的罐体。
@@ -5459,10 +5460,10 @@ ent-GenericTank = 储存罐
     .desc = 用于储存液体的储罐。
 
 ent-LockerBase = 壁橱
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-GunSafeBaseSecure = 枪械保险柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerPrisoner2 = 囚犯壁橱
     .desc = 安全储物柜，用于在囚犯服刑期间存放其个人物品。
@@ -5637,7 +5638,7 @@ ent-GasVentScrubberFreezer = 空气洗涤器
     .desc = 附带一个阀门和一台泵。
 
 ent-AirAlarmFreezer = 空气警报器
-    .desc = 一个空气警报器。它会……警告空气？
+    .desc = 一个为冷冻库使用而设置的空气警报器。它不会因寒冷而报警。
 
 ent-AirSensorVox = 空气传感器
     .desc = 空气传感器。它能感知空气。
@@ -5649,7 +5650,7 @@ ent-GasVentScrubberVox = 空气洗涤器
     .desc = 附带一个阀门和一台泵。
 
 ent-AirAlarmVox = 空气警报器
-    .desc = 一个空气警报器。它会……警告空气？
+    .desc = 一个为沃克斯居住区使用而设置的空气警报器。它期望氮气，并将氧气视为危险。
 
 ent-AmeControllerUnanchored = AME 控制器
     .desc = 反物质引擎的控制器。
@@ -5664,7 +5665,7 @@ ent-GeneratorWallmountBasic = 壁挂式发电机
     .desc = 塞进壁柜里的高效率热电发电机。
 
 ent-TegCirculator = 循环器
-    .desc = 让气体流经热电发电机以交换热量。带有一个入口和一个出口。
+    .desc = 让气体通过热电发电机以交换热量。带有一个入口和一个出口。
 
 ent-RadiationCollectorNoTank = 辐射收集器
     .desc = 收集辐射并将其转化为电力的机器。需要等离子体才能运作。
@@ -5715,10 +5716,10 @@ ent-GasVolumePumpAlt2 = 容积式气泵
     .desc = 按体积输送气体的泵。
 
 ent-GasPassiveGateAlt1 = 被动单向阀
-    .desc = 无需供电的单向气阀。
+    .desc = 无需供电的单向空气阀。
 
 ent-GasPassiveGateAlt2 = 被动单向阀
-    .desc = 无需供电的单向气阀。
+    .desc = 无需供电的单向空气阀。
 
 ent-GasValveAlt1 = 手动阀
     .desc = 带阀门的管道，可用来切断其中的气流。
@@ -5820,10 +5821,10 @@ ent-GasThermoMachineHeaterEnabled = 加热器
     .desc = 加热所连接管道中的气体。
 
 ent-DisposalRouterFlipped = 废弃物路由器
-    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。 # Starlight-edit
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
 
 ent-DisposalJunctionFlipped = 废弃物二合一汇流管
-    .desc = 将两根管道汇为一根。从出口进入的物品会直行。 # Starlight-edit
+    .desc = 将两根管道合并为一根。从出口出来的物品会直接继续前进。
 
 ent-DisposalSignalRouterFlipped = 废弃物信号路由器
     .desc = 由信号控制的三向路由器。
@@ -5864,127 +5865,127 @@ ent-TableFancyWhite = 华丽桌
     .desc = 昂贵又阔气。
 
 ent-AirlockServiceGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockInternalAffairsGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockTheatreGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockServiceTheatreGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBarGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBarKitchenGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockKitchenGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockJanitorGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHydroGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockChapelGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockChapelStandardGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockEngineeringGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAtmosphericsGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCargoGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSalvageGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMiningGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockChemistryGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMedicalMorgueGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMedicalGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockVirologyGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockScienceGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMedicalScienceGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCentralCommandGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCommandGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCaptainGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockChiefMedicalOfficerGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockChiefEngineerGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHeadOfSecurityGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockResearchDirectorGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHeadOfPersonnelGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockQuartermasterGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSecurityGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockDetectiveGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBrigGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSecurityInternalAffairsGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockArmoryGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSyndicateGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSyndicateNukeopGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockXenoborgLocked = 异形赛博格气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-HighSecCentralCommandLocked = 高安防门
     .desc = 把坏人挡在外面，把好人留在里面。
@@ -5999,178 +6000,178 @@ ent-HighSecArmoryLocked = 高安防门
     .desc = 把坏人挡在外面，把好人留在里面。
 
 ent-AirlockHatchSyndicateLocked = 结构
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHatchMaintenanceLocked = 维护舱口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockEngineeringGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAtmosphericsGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCargoGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSalvageGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHydroponicsGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMedicalGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockChemistryGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockVirologyGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockScienceGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCommandGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSecurityGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSyndicateGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMiningGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCentralCommandGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockStandardGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockGlassXeno = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyAtmospherics = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyAtmosphericsGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyCargo = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyCargoGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-PinionAirlockAssemblyGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyCommand = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyCommandGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyEngineering = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyEngineeringGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyExternal = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyExternalGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyFreezer = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyHydroponics = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyHydroponicsGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyMaintenance = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyMaintenanceGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyMedical = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyMedicalGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblySalvage = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblySalvageGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyScience = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyScienceGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblySecurity = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblySecurityGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyShuttle = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyShuttleGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyVirology = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyVirologyGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyCentralCommand = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyCentralCommandGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyMining = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyMiningGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblySyndicate = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblySyndicateGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyShuttleSyndicate = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyShuttleSyndicateGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyHighSec = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-PinionAirlockGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-Firelock = 防火闸
     .desc = 请使用撬棍。
@@ -6422,7 +6423,7 @@ ent-VisitorClownPDA = 小丑PDA
     .desc = 眼见不一定为实。
 
 ent-VisitorChaplainPDA = 牧师PDA
-    .desc = 这种黑色究竟是朴素还是奢华？这是信仰问题。 # Starlight
+    .desc = 这种黑色究竟是朴素还是奢华？这是信仰问题。
 
 ent-VisitorLibrarianPDA = 图书管理员PDA
     .desc = 闻起来像书本。
@@ -6734,52 +6735,52 @@ ent-DefaultStationBeaconCentCommERT = 空间站信标
     .desc = 向空间站地图传输信息的小型设备，可以进行配置。
 
 ent-HandheldStationMapUnpowered = 空间站地图
-    .desc = 显示当前空间站的地图读数。
+    .desc = 显示当前空间站的布局图。
 
 ent-DartBlue = 飞镖
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 玩飞镖用的轻型投掷飞镖。别扎到眼睛！
 
 ent-DartPurple = 飞镖
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 玩飞镖用的轻型投掷飞镖。别扎到眼睛！
 
 ent-DartYellow = 飞镖
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 玩飞镖用的轻型投掷飞镖。别扎到眼睛！
 
 ent-HypoDart = 飞镖
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 玩飞镖用的轻型投掷飞镖。别扎到眼睛！
 
 ent-Whistle = 哨子
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 有人忘了关水壶？
 
 ent-SpectralLocator = 幽灵定位器
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 看起来是改装过的异常定位器。显得非常老旧。
 
 ent-SpectralLocatorEmpty = 幽灵定位器
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 看起来是改装过的异常定位器。显得非常老旧。
 
 ent-RevolverCapGunFake = 火帽枪
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 看起来几乎跟真家伙一模一样！适合8岁及以上儿童。
 
 ent-WizardsGrimoireNoRefund = 巫师魔典
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一本厚重的书卷，记载着准备魔法咒语、召唤超自然装备的复杂奥术公式。数十年的研究才编成这册神秘秘典；现在就去用它们毁掉别人的一天吧。
 
 ent-WizardsGrimoireNTSF = 巫师魔典
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一本厚重的书卷，记载着准备魔法咒语、召唤超自然装备的复杂奥术公式。数十年的研究才编成这册神秘秘典；现在就去用它们毁掉别人的一天吧。
 
 ent-ImmovableRodDespawn = 不可阻挡之杆
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 你能感觉到它饿了。这通常是个坏兆头。
 
 ent-ImmovableRodSlow = 不可阻挡之杆
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 你能感觉到它饿了。这通常是个坏兆头。
 
 ent-ImmovableRodKeepTiles = 不可阻挡之杆
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 你能感觉到它饿了。这通常是个坏兆头。
 
 ent-ImmovableRodWizard = 不可阻挡之杆
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 你能感觉到它饿了。这通常是个坏兆头。
 
 ent-ImmovableRodKeepTilesStill = 不可阻挡之杆
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 你能感觉到它饿了。这通常是个坏兆头。
 
 ent-MaterialCardboard10 = 纸板
     .desc = 一种原材料。
@@ -6818,112 +6819,112 @@ ent-MaterialBananium1 = 香蕉矿
     .desc = 一种原材料。
 
 ent-MaterialWebSilk25 = 蛛丝
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一种蛛网般的材料。
 
 ent-MaterialWebSilk1 = 蛛丝
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一种蛛网般的材料。
 
 ent-MaterialToothSpaceCarp1 = 太空鲤鱼牙
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 个头挺小，但相当恶毒。你最喜欢它们的时候，就是它们没扎进你肉里的时候。
 
 ent-MaterialToothSharkminnow1 = 鲨鱼米诺鱼牙
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 看着就锋利。锋利到足以戳瞎别人的眼睛。我操，这也太大了。
 
 ent-MaterialBones1 = 骨头
     .desc = 一种原材料。
 
 ent-MaterialGoliathHide1 = 歌利亚甲皮
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 歌利亚坚硬外皮上的一块块甲片，也许能让你的防护服在本地动物袭击下更耐打一些。
 
 ent-GoldOre1 = 金矿石
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-DiamondOre1 = 钻石矿石
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-SteelOre1 = 铁矿石
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-PlasmaOre1 = 等离子矿石
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-SilverOre1 = 银矿石
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-SpaceQuartz1 = 太空石英
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-UraniumOre1 = 铀矿石
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-BananiumOre1 = 香蕉矿石
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-Coal1 = 煤
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-Coal5 = 煤
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-Coal10 = 煤
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-Coal15 = 煤
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-Salt1 = 盐
-    .desc = 一块未经精炼的矿石。
+    .desc = 一块未精炼的矿石。
 
 ent-PaperAcquisitionSlipMedical = 采购单
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一张写有订单详情的单据。可以交给货运部来完成订单。
 
 ent-PaperAcquisitionSlipScience = 采购单
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一张写有订单详情的单据。可以交给货运部来完成订单。
 
 ent-PaperAcquisitionSlipSecurity = 采购单
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一张写有订单详情的单据。可以交给货运部来完成订单。
 
 ent-PaperAcquisitionSlipService = 采购单
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一张写有订单详情的单据。可以交给货运部来完成订单。
 
 ent-PaperAcquisitionSlipCargo = 采购单
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一张写有订单详情的单据。可以交给货运部来完成订单。
 
 ent-PaperAcquisitionSlipEngineering = 采购单
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一张写有订单详情的单据。可以交给货运部来完成订单。
 
 ent-BriefcaseSyndie = 棕色公文包
-    .desc = 方便用手提着携带物品。
+    .desc = 方便用来装下你手里那些零碎东西。
 
 ent-BriefcaseWeaponSmall = 安全武器箱
-    .desc = 对梦想成为雇佣兵的人很有用，无论你为公司、国家还是别的什么而战。也可以拿来做一份特别大的煎蛋卷。
+    .desc = 对有志成为雇佣兵的人来说相当实用，无论你是在为公司、为国家还是为别的什么势力而战。或者只是想打一份超大的煎蛋卷。
 
 ent-FloorCarpetItemBlack = 地毯
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorCarpetItemBlue = 地毯
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorCarpetItemGreen = 地毯
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorCarpetItemOrange = 地毯
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorCarpetItemSkyBlue = 地毯
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorCarpetItemPurple = 地毯
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorCarpetItemPink = 地毯
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorCarpetItemCyan = 地毯
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorCarpetItemWhite = 地毯
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-BoxFolderBase = 文件夹
     .desc = 一个装满绝密文件的文件夹。
@@ -7019,7 +7020,8 @@ ent-BoxFolderCentComClipboardThreePapers = 中央指挥部写字板
     .desc = 一块铺有绿色天鹅绒的豪华写字板。中央指挥部官员常把它带在身边，却很少真的使用。
 
 ent-ImplanterAdmeme = 植入物提取器
-    .desc = 一种双用途注射器，专用于移除特定的皮下植入物。植入物被提取后会储存在其中，并可再次植入。\n警告：选择并不存在的植入物类型等操作失误，会对操作者造成严重的基因损伤。
+    .desc = 一种双用途注射器，设计用于取出特定的皮下植入物。一旦植入物被取出，它会储存在注射器内，并可重新注射。
+        警告：操作失误，例如选择了不存在的植入物类型，会对操作者造成严重的基因创伤。
 
 ent-WeakKudzu = 葛藤
     .desc = 一种生长迅速的危险植物。你为什么还停下来盯着它看？！
@@ -7041,7 +7043,7 @@ ent-NukeCodePaperStation = 核弹授权密码
     .desc = 一张白纸。
 
 ent-WrappedParcel = 包好的包裹
-    .desc = 用纸包起来的某样东西。不知道里面是什么……
+    .desc = 用纸包着的东西。我很好奇里面是什么……
 
 ent-TreasureCoinSilver = 硬币
     .desc = 一小片扁平的金属。要是还在流通，它早就因通货膨胀而一文不值了；正因为不再流通，它才值得被夹进收藏册。
@@ -7187,7 +7189,7 @@ ent-CableDetStack1 = 爆破索
 ent-TrashBananaPeelExplosive = 香蕉皮
 
 ent-SnapPopExplosive = 摔炮
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 往地上摔一个，听它「啪」的一声！
 
 ent-PenExploding = 钢笔
     .desc = 一支使用深色墨水的钢笔。
@@ -7229,64 +7231,64 @@ ent-MeteorLarge = 流星
     .desc = 你还是更喜欢它们在大气层里烧光的样子。
 
 ent-BaseBulletTrigger = 弹药
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletDisabler = 弹药
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletDisablerPractice = 弹药
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletKineticShuttle = 弹药
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-AnomalousParticleDeltaStrong = 德尔塔粒子
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-AnomalousParticleEpsilonStrong = 艾普西隆粒子
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-AnomalousParticleZetaStrong = 泽塔粒子
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletDisablerSmg = 弹药
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletEnergyTurretBase = 弹药
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletEnergyTurretLaser = 弹药
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletEnergyTurretDisabler = 弹药
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-WeaponRevolverMatebaAP = 马特巴
-    .desc = 纳米传讯近乎传说的精锐“死亡小队”特遣队所使用的现代左轮手枪。独特的扳机机构与枪管位置带来极高射速，同时大幅减少枪口上跳。许多人曾直视这根枪管，却鲜有人能活着讲述经历。弹巢可装6发.45马格南弹。 # SL
+    .desc = 纳米传讯近乎传说的精锐“死亡小队”特遣队所使用的现代左轮手枪。独特的扳机机构与枪管位置带来极高射速，同时大幅减少枪口上跳。许多人曾直视这根枪管，却鲜有人能活着讲述经历。弹巢可装6发.45马格南弹。
 
 ent-WeaponRevolverPythonAP = 蟒蛇
-    .desc = 辛迪加制造的强力双动式左轮手枪。声势浩大又十分惹眼，最适合想要表明态度的特工。弹巢可装6发.45马格南弹，还能进行双发点射，给人真正的痛击。 # Starlight
+    .desc = 辛迪加制造的强力双动式左轮手枪。声势浩大又十分惹眼，最适合想要表明态度的特工。弹巢可装6发.45马格南弹，还能进行双发点射，给人真正的痛击。
 
 ent-WeaponRevolverPirateEmpty = 海盗左轮手枪
     .desc = 太空海盗手工制作的粗糙单动式左轮手枪。老旧且锈迹斑斑，却不知为何仍能开火。弹巢可装5发.45马格南弹。
 
 ent-WeaponShotgunSentielRubber = 哨兵
-    .desc = 一款高档半自动霰弹枪，所有安保力量的骄傲。使用12号霰弹。 # Starlight: .50 -> 12 gauge
+    .desc = 一款高档半自动霰弹枪，所有安保力量的骄傲。使用12号霰弹。
 
 ent-WeaponPistolFlintlockEmpty = 燧发手枪
     .desc = 海盗的好伙伴。呀哈！使用.45马格南弹。
 
 ent-WeaponTurretSyndicate = 弹道炮塔
-    .desc = 一座使用实弹机枪的自动炮塔。
+    .desc = 一具实弹机枪自动炮塔。
 
 ent-WeaponTurretNanoTrasen = 弹道炮塔
-    .desc = 一座使用实弹机枪的自动炮塔。
+    .desc = 一具实弹机枪自动炮塔。
 
 ent-WeaponTurretHostile = 弹道炮塔
-    .desc = 一座使用实弹机枪的自动炮塔。
+    .desc = 一具实弹机枪自动炮塔。
 
 ent-WeaponTurretAllHostile = 弹道炮塔
-    .desc = 一座使用实弹机枪的自动炮塔。
+    .desc = 一具实弹机枪自动炮塔。
 
 ent-WeaponEnergyTurretAI = 哨戒炮塔
     .desc = 用于阻止未授权人员进入敏感区域的高科技自主武器系统。
@@ -7298,25 +7300,25 @@ ent-WeaponEnergyTurretCommand = 哨戒炮塔
     .desc = 用于阻止未授权人员进入敏感区域的高科技自主武器系统。
 
 ent-PelletShotgunSpread = 弹丸（.50）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-PelletShotgunIncendiarySpread = 弹丸（.50 燃烧弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-PelletShotgunPracticeSpread = 弹丸（.50 训练弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-PelletShotgunImprovisedSpread = 简易霰弹
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-PelletShotgunUraniumSpread = 弹丸（.50 铀弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-PelletGrapeshotSpread = 葡萄弹弹丸
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-PelletGlassSpread = 玻璃碎片
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-CargoPallet = 货物托盘
     .desc = 物流、货物通用夹具。巧妙地提醒运输过程中板条箱的去向，以避免擦伤小腿。
@@ -7682,7 +7684,7 @@ ent-ChemistryBottleIceialin = 瓶子
     .desc = 一个小瓶子。
 
 ent-VestineChemistryVial = 小瓶
-    .desc = 小瓶。
+    .desc = 一个小瓶。
 
 ent-RadiumChemistryVial = 迷你瓶
     .desc = 较小的小瓶。
@@ -7764,7 +7766,7 @@ ent-BrutepackAdvanced1 = 药缝线
     .desc = 一种浸有药物的缝合线，可有效治疗钝器创伤并闭合伤口。
 
 ent-Bloodpack1 = 血包
-    .desc = 包含由 NanoTrasen 先进医学科学创造的突破性通用血液替代品。 # SL
+    .desc = 包含由 NanoTrasen 先进医学科学创造的突破性通用血液替代品。
 
 ent-Gauze1 = 纱布卷
     .desc = 一些无菌纱布，用于包裹血淋淋的残肢。
@@ -7882,19 +7884,19 @@ ent-ArtifactFragment1 = 神器碎片
     .desc = 一块破碎的神器。如果再多一些碎片，或许能把它修好。
 
 ent-SheetGlass = 玻璃
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一片玻璃，空间站上常用于各种用途。
 
 ent-SheetGlass10 = 玻璃
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一片玻璃，空间站上常用于各种用途。
 
 ent-SheetGlass1 = 玻璃
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一片玻璃，空间站上常用于各种用途。
 
 ent-SheetPlasma10 = 等离子体
-    .desc = 一张材料薄板，在空间站内用途广泛。
+    .desc = 一块材料板，在空间站上用途广泛。
 
 ent-MaterialSheetMeat1 = 肉片
-    .desc = 一张材料薄板，在空间站内用途广泛。
+    .desc = 一块材料板，在空间站上用途广泛。
 
 ent-UplinkLighterBox = 新奇打火机盲盒
     .desc = 一盒已停产的促销打火机，其中许多如今已被列为“违禁品”。
@@ -7903,136 +7905,136 @@ ent-PlushieLizardMirrored = 蜥蜴毛绒玩偶
     .desc = 一个酷似蜥蜴人的可爱毛绒玩具。由中央指挥部制作，是为消除工作环境中的物种歧视而摆出的象征性姿态。“张开双臂拥抱这只玩偶，也同样欢迎你的新同事！”
 
 ent-DoorElectronicsCaptain = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsHeadOfPersonnel = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsCommand = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsBar = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsBarKitchen = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsHydroponics = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsChapel = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsTheatre = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsKitchen = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsKitchenHydroponics = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsJanitor = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsInternalAffairs = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsService = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsServiceTheatre = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsQuartermaster = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsSalvage = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsCargo = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsChiefEngineer = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsAtmospherics = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsEngineering = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsMorgue = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsResearchDirector = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsMedicalResearch = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsResearch = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsHeadOfSecurity = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsArmory = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsDetective = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsSecurity = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsSecurityInternalAffairs = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsBrig = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsChiefMedicalOfficer = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsChemistry = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsMedical = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsNukeop = 辛迪加门电子板
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsSyndicateAgent = 辛迪加门电子板
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsCentralCommand = 中央指挥部门电子板
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsExternal = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsMaintenance = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsVault = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-DoorElectronicsXenoborg = 异种赛博格门电子板
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-WeaponEnergyTurretSecurityControlPanelElectronics = 哨戒炮塔控制面板电子元件
-    .desc = 用于哨戒炮塔控制面板电子元件的电子元件。
+    .desc = 用于哨戒炮塔控制面板的电子板。
 
 ent-WeaponEnergyTurretAIControlPanelElectronics = 哨戒炮塔控制面板电子元件
-    .desc = 用于哨戒炮塔控制面板电子元件的电子元件。
+    .desc = 用于哨戒炮塔控制面板的电子板。
 
 ent-WeaponEnergyTurretCommandControlPanelElectronics = 哨戒炮塔控制面板电子元件
-    .desc = 用于哨戒炮塔控制面板电子元件的电子元件。
+    .desc = 用于哨戒炮塔控制面板的电子板。
 
 ent-DnaInjector = DNA 注射器
-    .desc = 用于DNA 注射器的电子元件。
+    .desc = 可用于从某人身上采集DNA样本，并注射到另一个人体内，将其变成原主的克隆体。
 
 ent-ReinforcementRadioSyndicateAncestorNukeops = 辛迪加遗传先祖增援无线电
     .desc = 呼叫一名由你选择、受过特殊训练的先祖前来协助。
@@ -8521,85 +8523,85 @@ ent-DrinkBloodGlass = 变形玻璃杯
     .desc = 会魔法般自动变成适合杯中饮料形状的玻璃杯。杯底的专利编号被磨掉了。
 
 ent-DrinkBottleAle = 熔岩艾尔酒瓶
-    .desc = 真正矮人的首选饮料。
+    .desc = 真正矮人的首选饮品。
 
 ent-DrinkBottleBeer = 啤酒瓶
-    .desc = 由麦芽谷物、啤酒花、酵母和水酿制的酒精饮料。
+    .desc = 一种由发芽谷物、啤酒花、酵母和水酿成的酒精饮料。
 
 ent-DrinkBottleAbsinthe = 绿越狱者苦艾酒
-    .desc = 只消一口，你就知道今晚肯定会很尽兴。
+    .desc = 只喝一口，你就知道自己会玩得很开心。
 
 ent-DrinkBottleAlcoClear = 蓝柑小姐
-    .desc = 果香浓郁、蓝得出奇的酒。喝了也不能让你施展第五种魔法。
+    .desc = 一种果香浓郁、蓝得不同寻常的饮品。不会让饮用者掌握第五魔法。
 
 ent-DrinkBottleCognac = 干邑酒瓶
-    .desc = 经过多次蒸馏和多年陈酿制成，甜美而烈性十足。这次你最好别再大喊“废物安保”了。
+    .desc = 一种甜美而烈度很高的酒，经过多次蒸馏和多年陈酿而成。这次你最好别大喊“SHITCURITY”。
 
 ent-DrinkBottleGin = 噬恶者金酒
-    .desc = 一瓶产自新伦敦空间站的优质金酒。
+    .desc = 一瓶高品质金酒，产自新伦敦空间站。
 
 ent-DrinkBottleGildlager = 金箔猎手酒瓶
-    .desc = 酒精度数 100 度的肉桂烈酒，专为春假里嗜酒的少女酿制。
+    .desc = 100 proof 肉桂烈酒，专为春假期间喝到烂醉的少女们打造。
 
 ent-DrinkBottlePatron = 包装大师培恩龙舌兰酒瓶
-    .desc = 掺有银丝的龙舌兰酒，供应于银河各处的太空夜店。
+    .desc = 银纹龙舌兰酒，在全银河的太空夜店里供应。
 
 ent-DrinkBottlePoisonWine = 术士天鹅绒酒瓶
-    .desc = 多么精美的包装，这酒肯定品质上乘！年份一定也很惊人！
+    .desc = 这包装真讨喜，里面肯定是高品质葡萄酒！年份一定惊人！
 
 ent-DrinkBottleRum = 皮特舰长古巴香料朗姆酒
-    .desc = 这可不只是朗姆酒。哦不，它简直是装在瓶里的恶作剧。
+    .desc = 这可不只是朗姆酒，哦不。这简直是一瓶“GRIFF”。
 
 ent-DrinkBottleTequila = 卡卡沃保质龙舌兰酒瓶
-    .desc = 采用优质石油馏分、纯正沙利度胺及其他上等原料酿制！
+    .desc = 用高级石油馏分、纯沙利度胺以及其他优质原料制成！
 
 ent-DrinkBottleVermouth = 金眼苦艾酒瓶
-    .desc = 甜美，甜美的干爽！
+    .desc = 甜美的干爽！
 
 ent-DrinkBottleVodka = 伏特加酒瓶
-    .desc = 啊，伏特加。全世界俄罗斯人的首选饮料，也是首选燃料。
+    .desc = 啊，伏特加。全世界俄罗斯人首选的饮品兼燃料。
 
 ent-DrinkBottleWhiskey = 吉特叔叔特藏威士忌
-    .desc = 在核掩体隧道里温柔熟成的优质单一麦芽威士忌。隧道威士忌万岁！
+    .desc = 高级单一麦芽威士忌，在核避难所隧道中温柔陈酿。隧道威士忌最棒。
 
 ent-DrinkBottleWine = 双胡子特制葡萄酒瓶
-    .desc = 酒瓶周围萦绕着一丝令人不安又坐立难安的气息。
+    .desc = 瓶身散发着一缕不安与蛋疼的气息。
 
 ent-DrinkCartonLime = 青柠汁
     .desc = 酸甜可口。
 
 ent-DrinkCartonOrange = 橙汁
-    .desc = 既富含维生素，又美味可口！
+    .desc = 富含维生素与美味！
 
 ent-DrinkCartonTomato = 番茄汁
-    .desc = 嗯，至少它看起来像番茄汁。红成这样，谁分得清呢。
+    .desc = 好吧，至少它看起来像番茄汁。红成那样，你也分不出来。
 
 ent-DrinkCartonCream = 奶油
-    .desc = 这是奶油，用牛奶做的。你还以为里面能有什么？
+    .desc = 这是奶油。牛奶做的。不然你以为里面还能有什么？
 
 ent-DrinkCartonMilk = 牛奶
-    .desc = 由哺乳动物乳腺分泌的不透明白色液体。
+    .desc = 哺乳动物乳腺分泌的不透明白色液体。
 
 ent-DrinkCartonSoyMilk = 豆奶
-    .desc = 洁白、营养又充满豆香！
+    .desc = 洁白又营养的大豆美味！
 
 ent-DrinkCartonOatMilk = 燕麦奶
-    .desc = 这是燕麦奶，浅褐色，营养又美味！
+    .desc = 燕麦奶。棕褐色又营养的美味！
 
 ent-CigaretteSpent = 香烟
     .desc = 一卷烟草和尼古丁。
 
 ent-PaperRolling1 = 卷烟纸
-    .desc = 用于卷烟纸的电子元件。
+    .desc = 一张薄纸，用来制作上等烟卷。
 
 ent-CigaretteFilter1 = 香烟滤嘴
-    .desc = 与香烟滤嘴有关的烟草制品。
+    .desc = 一条结实的纸条，用作手卷香烟的滤嘴。
 
 ent-CigarSpent = 雪茄
-    .desc = 与雪茄有关的烟草制品。
+    .desc = 一卷棕色的烟草，还有……嗯，你也不太确定那是什么。
 
 ent-CigarGoldSpent = 高级哈瓦那雪茄
-    .desc = 与高级哈瓦那雪茄有关的烟草制品。
+    .desc = 一支只配得上最顶尖中的最顶尖者享用的雪茄。
 
 ent-FoodDonutPoison = 粉红甜甜圈
     .desc = 配豆奶拿铁很棒。
@@ -8754,28 +8756,28 @@ ent-ReagentSlimeRobustHarvest = 试剂史莱姆
     .desc = 它由液体构成，而且想把你溶解在自己体内。
 
 ent-MobFleshJared = 异常血肉
-    .desc = 一团在异常能量驱动下蹒跚移动的血肉。
+    .desc = 一团蹒跚蠕动的血肉，由异常能量驱动。
 
 ent-MobFleshGolem = 异常血肉
-    .desc = 一团在异常能量驱动下蹒跚移动的血肉。
+    .desc = 一团蹒跚蠕动的血肉，由异常能量驱动。
 
 ent-MobFleshClamp = 异常血肉
-    .desc = 一团在异常能量驱动下蹒跚移动的血肉。
+    .desc = 一团蹒跚蠕动的血肉，由异常能量驱动。
 
 ent-MobFleshLover = 异常血肉
-    .desc = 一团在异常能量驱动下蹒跚移动的血肉。
+    .desc = 一团蹒跚蠕动的血肉，由异常能量驱动。
 
 ent-MobFleshJaredSalvage = 异常血肉
-    .desc = 一团在异常能量驱动下蹒跚移动的血肉。
+    .desc = 一团蹒跚蠕动的血肉，由异常能量驱动。
 
 ent-MobFleshGolemSalvage = 异常血肉
-    .desc = 一团在异常能量驱动下蹒跚移动的血肉。
+    .desc = 一团蹒跚蠕动的血肉，由异常能量驱动。
 
 ent-MobFleshClampSalvage = 异常血肉
-    .desc = 一团在异常能量驱动下蹒跚移动的血肉。
+    .desc = 一团蹒跚蠕动的血肉，由异常能量驱动。
 
 ent-MobFleshLoverSalvage = 异常血肉
-    .desc = 一团在异常能量驱动下蹒跚移动的血肉。
+    .desc = 一团蹒跚蠕动的血肉，由异常能量驱动。
 
 ent-MobLuminousPerson = 发光人形
     .desc = 由纯粹光芒构成的刺眼人形，似乎没有实体。
@@ -8837,7 +8839,7 @@ ent-MobObserver = 观察者
     .desc = 呜！
 
 ent-MobParadoxTimed = 时空悖论
-    .desc = 一大团摇摇晃晃、时间味十足的玩意儿。
+    .desc = 一大团晃晃悠悠、时间兮兮的东西。
 
 ent-MobRatvarSpawn = 拉特瓦尔
     .desc = 你的思维无法理解眼前事物的复杂机械结构，因而隐隐作痛。
@@ -8864,10 +8866,10 @@ ent-PlayerBorgSyndicateAssaultGhostRole = 辛迪加突击赛博格
     .desc = 精悍凶猛的杀戮机器，可使用多种致命模块。
 
 ent-PlayerBorgSyndicateSaboteurBattery = 辛迪加破坏者赛博格
-    .desc = 装备隐秘模块的流线型工程赛博格。它的变色龙投影仪能让自己伪装成纳米传讯赛博格。 # SL
+    .desc = 装备隐秘模块的流线型工程赛博格。它的变色龙投影仪能让自己伪装成纳米传讯赛博格。
 
 ent-PlayerBorgSyndicateSaboteurGhostRole = 辛迪加破坏者赛博格
-    .desc = 装备隐秘模块的流线型工程赛博格。它的变色龙投影仪能让自己伪装成纳米传讯赛博格。 # SL
+    .desc = 装备隐秘模块的流线型工程赛博格。它的变色龙投影仪能让自己伪装成纳米传讯赛博格。
 
 ent-PlayerEngineeringBorgDerelict = 废弃工程赛博格
     .desc = 协助工程部工作的半人半机器混合体。这一台的表面似乎嵌满了奇怪的晶体碎块。
@@ -8976,55 +8978,55 @@ ent-SalvageSpawnerMobMagnet75 = 打捞磁铁生物 生成器
 ent-SalvageSpawnerMobMagnet100 = 打捞磁铁生物 生成器
 
 ent-ClothingBackpackDuffelSyndicateAmmo = 辛迪加旅行包
-    .desc = 这是一件辛迪加旅行包，具有与其用途相符的设计。
+    .desc = 一个大号旅行包，用来装各种叛徒物品。
 
 ent-ClothingBackpackDuffelSyndicateMedical = 辛迪加旅行包
-    .desc = 这是一件辛迪加旅行包，具有与其用途相符的设计。
+    .desc = 一个大号旅行包，用来装各种叛徒物品。
 
 ent-ClothingBackpackSatchelSmugglerFilled = 走私者挎包
-    .desc = 这是一件走私者挎包，具有与其用途相符的设计。
+    .desc = 一个方便、形迹可疑的挎包。扁平得刚好能塞进地板砖下面。
 
 ent-ClothingEyesGlassesHiddenSecurity = 太阳镜
-    .desc = 这是一件太阳镜，具有与其用途相符的设计。
+    .desc = 一副黑色墨镜。
 
 ent-ClothingEyesEyepatchFlipped = 单眼眼罩
-    .desc = 一件海盗garb，兼具实用性与独特风格。
+    .desc = 呀哈。
 
 ent-ClothingHandsGlovesConducting = 绝缘手套
-    .desc = 这是一件绝缘手套，具有与其用途相符的设计。
+    .desc = 这双手套能保护佩戴者免受电击。
 
 ent-ClothingHandsGlovesBoxingRigged = 蓝色拳击手套
     .desc = 这是一件蓝色拳击手套，具有与其用途相符的设计。
 
 ent-ThievingGloves = 黑色手套
-    .desc = 这是一件黑色手套，具有与其用途相符的设计。
+    .desc = 普通的黑色手套，可防不了你被电焦。
 
 ent-ClothingHandsChameleonThief = 黑色手套
-    .desc = 这是一件黑色手套，具有与其用途相符的设计。
+    .desc = 普通的黑色手套，可防不了你被电焦。
 
 ent-ClothingHeadHatJesterAlt = 弄臣帽
-    .desc = 这是一件弄臣帽，具有与其用途相符的设计。
+    .desc = 一顶带着铃铛的帽子，给你的脑袋添点乐子。
 
 ent-ClothingHeadHelmetJusticeEmpty = 正义头盔
-    .desc = 先进的安保装备，保护空间站免受不法之徒侵扰。
+    .desc = 高级安保装备。保护空间站免受不法之徒侵扰。
 
 ent-ClothingHeadHelmetHardsuitCarp = 鲤鱼兜帽
-    .desc = 这是一件鲤鱼兜帽，具有与其用途相符的设计。
+    .desc = 一顶粗犷的兜帽，饰有塑料太空鲤鱼牙。
 
 ent-ClothingHeadHatCatEarsValid = 猫耳朵
-    .desc = 一件猫耳朵，兼具实用性与独特风格。
+    .desc = 喵呜！
 
 ent-ClothingMaskGasVoiceChameleon = 防毒面具
-    .desc = 一件防毒面具，兼具实用性与独特风格。
+    .desc = 一具可遮住面部的面罩，能连接到供气装置。
 
 ent-ClothingOuterArmorBasic = 防弹背心
-    .desc = 一件防弹背心，兼具实用性与独特风格。
+    .desc = 一件标准的I型防弹背心，能对大多数伤害类型提供不错的防护。
 
 ent-ClothingOuterCoatDetectiveLoadout = 侦探装甲风衣
-    .desc = 一件侦探装甲风衣，兼具实用性与独特风格。
+    .desc = 一件18世纪的多用途风衣。穿上它的人一看就是来办正事的。
 
 ent-ClothingOuterCoatJensenSyndie = jensen外套
-    .desc = 一件jensen外套，兼具实用性与独特风格。
+    .desc = 一件 jensen 外套。
 
 ent-ClothingOuterHardsuitCarp = 太空鲤鱼服
     .desc = 一件能让你看起来像太空鲤鱼的特别服装——前提是看的人眼神不太好。
@@ -9039,16 +9041,16 @@ ent-ClothingUniformJumpsuitJesterAlt = 弄臣服
     .desc = 欢快的服装，正适合逗主人开心，叔叔。
 
 ent-ClothingBackpackDuffelSyndicateCostumeClown = 小丑旅行包
-    .desc = 这是一件小丑旅行包，具有与其用途相符的设计。
+    .desc = 用于装额外呵叫道具的大号旅行包。
 
 ent-ClothingBackpackChameleonFill = 背包
-    .desc = 你可以把它背在背上，并往里面装东西。
+    .desc = 你把它背在背上，往里面装东西。
 
 ent-BookshelfFilled = 书架
     .desc = 里面大多摆满了书。
 
 ent-BoxSurvivalNitrogen = 生存箱
-    .desc = 一个装有基础内供气设备的箱子。
+    .desc = 一个装着基础呼吸装备的箱子。
 
 ent-BoxSurvivalEngineeringNitrogen = 扩容生存箱
     .desc = 一个装有基础内呼吸设备的盒子。标签注明其中装有扩容气罐。
@@ -9060,22 +9062,22 @@ ent-BoxSurvivalSecurityNitrogen = 扩容生存箱
     .desc = 一个装有基础内呼吸设备的盒子。标签注明其中装有扩容气罐。
 
 ent-BoxSurvivalMedical = 生存箱
-    .desc = 一个装有基础内供气设备的箱子。
+    .desc = 一个装着基础呼吸装备的箱子。
 
 ent-BoxSurvivalMedicalNitrogen = 生存箱
-    .desc = 一个装有基础内供气设备的箱子。
+    .desc = 一个装着基础呼吸装备的箱子。
 
 ent-BoxHugNitrogen = 拥抱盒
     .desc = 为心思敏感之人准备的特殊盒子。
 
 ent-BoxMime = 生存箱
-    .desc = 一个装有基础内供气设备的箱子。
+    .desc = 一个装着基础呼吸装备的箱子。
 
 ent-BoxMimeNitrogen = 生存箱
-    .desc = 一个装有基础内供气设备的箱子。
+    .desc = 一个装着基础呼吸装备的箱子。
 
 ent-BoxMimeMoth = 生存箱
-    .desc = 一个装有基础内供气设备的箱子。
+    .desc = 一个装着基础呼吸装备的箱子。
 
 ent-BoxSurvivalSyndicate = 扩容生存箱
     .desc = 一个装有基础内呼吸设备的盒子。标签注明其中装有扩容气罐。
@@ -9093,73 +9095,73 @@ ent-CrateFunToyBox = 玩具箱
     .desc = 一个满溢着欢乐的箱子。
 
 ent-CrateNPCHamster = 仓鼠笼
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateNPCHamlet = 仓鼠笼
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CratePermaEscapeDigging = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CratePermaEscapeEVA = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CratePermaEscapeGun = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CratePermaEscapeBureaucracy = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CratePermaEscapeLights = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CratePermaEscapeMats = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CratePermaEscapeGiftsFromSyndicate = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CratePermaEscapeMerc = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CratePermaEscapeComs = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CratePermaEscapeTowercap = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateSalvageAssortedGoodies = 板条箱
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-CrateTrashCartFilled = 垃圾推车
-    .desc = 用来存放物品的大型容器。
+    .desc = 用于装载物品的大容器。
 
 ent-ClothingBeltUtilityFilled = 工具腰带
-    .desc = 这是一件工具腰带，具有与其用途相符的设计。
+    .desc = 可容纳各种东西。
 
 ent-ClothingBeltUtilityEngineering = 工具腰带
-    .desc = 这是一件工具腰带，具有与其用途相符的设计。
+    .desc = 可容纳各种东西。
 
 ent-ClothingBeltChiefEngineerFilled = 工程主管工具腰带
-    .desc = 这是一件工程主管工具腰带，具有与其用途相符的设计。
+    .desc = 能装工具，看起来时髦。
 
 ent-ClothingBeltSecurityFilled = 安保腰带
-    .desc = 这是一件安保腰带，具有与其用途相符的设计。
+    .desc = 可容纳手铐和闪光弹等安保装备。
 
 ent-ClothingBeltSecurityWebbingFilled = 安保携行具
     .desc = 独特而多用途的胸挂，可容纳安保装备。
 
 ent-ClothingBeltJanitorFilled = 清洁工腰带
-    .desc = 这是一件清洁工腰带，具有与其用途相符的设计。
+    .desc = 用于放置大多数清洁用品的腰带。
 
 ent-ClothingBeltMedicalFilled = 医疗腰带
-    .desc = 这是一件医疗腰带，具有与其用途相符的设计。
+    .desc = 可容纳各种医疗设备。
 
 ent-ClothingBeltMedicalEMTFilled = 急救员腰带
-    .desc = 这是一件急救员腰带，具有与其用途相符的设计。
+    .desc = 非常适合存放医疗紧急情况所需的各种设备。
 
 ent-ClothingBeltPlantFilled = 植物腰带
-    .desc = 这是一件植物腰带，具有与其用途相符的设计。
+    .desc = 用于放置大多数水培用品的腰带。令人惊讶的是，它不是绿色的。
 
 ent-ClothingBeltSheathFilled = 军刀鞘
     .desc = 用来装军官佩刀的华丽刀鞘。
@@ -9174,19 +9176,19 @@ ent-ClothingBeltHolsterFilled = 肩挂枪套
     .desc = 用来携带手枪和弹药的枪套。警告：仅限狠角色。
 
 ent-ClothingBeltChefFilled = 厨师腰带
-    .desc = 这是一件厨师腰带，具有与其用途相符的设计。
+    .desc = 用于放置厨刀和调味品的腰带，方便快速取用。
 
 ent-BriefcaseBrownFilled = 棕色公文包
-    .desc = 方便用手提着携带物品。
+    .desc = 方便用来装下你手里那些零碎东西。
 
 ent-BriefcaseSyndieSniperBundleFilled = 棕色公文包
-    .desc = 方便用手提着携带物品。
+    .desc = 方便用来装下你手里那些零碎东西。
 
 ent-BriefcaseSyndieLobbyingBundleFilled = 棕色公文包
-    .desc = 方便用手提着携带物品。
+    .desc = 方便用来装下你手里那些零碎东西。
 
 ent-BriefcaseThiefBribingBundleFilled = 棕色公文包
-    .desc = 方便用手提着携带物品。
+    .desc = 方便用来装下你手里那些零碎东西。
 
 ent-MedkitFilled = 急救箱
     .desc = 这是针对那些严重的嘘声的紧急医疗包。
@@ -9246,7 +9248,7 @@ ent-ClothingShoesBootsMercFilled = 雇佣兵靴
     .desc = 历经多场冲突、战斗可靠性久经考验的靴子。
 
 ent-ClothingShoesBootsSyndieFilled = 战斗靴
-    .desc = 结实的战斗靴，适用于战斗场景或战斗状况。无时无刻不在战斗。
+    .desc = 坚固的战斗靴，适用于战斗场景或战斗情况。全天候战斗，时刻准备着。
 
 ent-ToolboxSyndicateFilled = 可疑工具箱
     .desc = 外观阴森的工具箱，装满辛迪加精英工具。
@@ -9270,55 +9272,55 @@ ent-ClosetL3ScienceFilled = 三级生化防护装备柜
     .desc = 用于存放三级生化防护装备的储物单元。
 
 ent-LockerSalvageSpecialistFilledHardsuit = 打捞专员装备柜
-    .desc = 别在意那把镐子。
+    .desc = 别管镐子的事了。
 
 ent-LockerSalvageSpecialistFilled = 打捞专员装备柜
-    .desc = 别在意那把镐子。
+    .desc = 别管镐子的事了。
 
 ent-DresserCaptainFilled = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-DresserChiefEngineerFilled = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-DresserChiefMedicalOfficerFilled = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-DresserHeadOfPersonnelFilled = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-DresserHeadOfSecurityFilled = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-DresserQuarterMasterFilled = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-DresserResearchDirectorFilled = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-DresserWardenFilled = 衣柜
-    .desc = 仔细检查可以了解它的用途与特性。
+    .desc = 木制梳妆台，内部可以存放物品，适合放内衣，还有某人的肾？……
 
 ent-ClosetToolFilled = 工具柜
     .desc = 用于存放工具的储物单元。
 
 ent-LockerElectricalSuppliesFilled = 电气用品储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerWeldingSuppliesFilled = 焊接用品储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerAtmosphericsFilledHardsuit = 大气技师储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerAtmosphericsFilled = 大气技师储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerEngineerFilledHardsuit = 工程师储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerEngineerFilled = 工程师储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-ClosetRadiationSuitFilled = 防辐射服柜
     .desc = 比辐射中毒舒服多了。
@@ -9330,58 +9332,58 @@ ent-LockerWallEvacRepairFilled = 紧急撤离穿梭机应急壁挂储物柜
     .desc = 从里到外全是应急用品。
 
 ent-LockerQuarterMasterFilled = 军需官储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerCaptainFilledNoLaser = 舰长储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerCaptainFilled = 舰长储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerCaptainFilledHardsuit = 舰长储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerHeadOfPersonnelFilled = 人事主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerChiefEngineerFilled = 工程主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerChiefEngineerFilledHardsuit = 工程主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerChiefMedicalOfficerFilled = 医疗主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerChiefMedicalOfficerFilledHardsuit = 医疗主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerResearchDirectorFilled = 研究主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerResearchDirectorFilledHardsuit = 研究主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerHeadOfSecurityFilled = 安保主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerHeadOfSecurityFilledHardsuit = 安保主管储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerFreezerVaultFilled = 冷冻柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerMedicineFilled = 药品储物柜
     .desc = 塞满了各种医疗杂物。
 
 ent-LockerMedicalFilled = 医师储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerChemistryFilled = 化学品储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerParamedicFilled = 急救员储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-ClosetEmergencyFilledRandom = 应急 壁橱
     .desc = 用于存放应急呼吸面罩和氧气罐的储物单元。
@@ -9408,19 +9410,19 @@ ent-ClosetWallMaintenanceFilledRandom = 维护 壁挂壁橱
     .desc = 一个储物单元。
 
 ent-LockerScienceFilled = 科学家储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerWardenFilledHardsuit = 典狱长储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerWardenFilled = 典狱长储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerSecurityFilled = 安保干员储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerBrigmedicFilled = 狱医储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerDetectiveFilled = 侦探柜
     .desc = 通常又冷又空……就像你的心。
@@ -9441,10 +9443,10 @@ ent-ClosetLegalFilled = 法律用品柜
     .desc = 用于存放法庭服装及用品的储物单元。
 
 ent-LockerBotanistFilled = 植物学家储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerBotanistLoot = 植物学家储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-ClosetJanitorBombFilled = 清洁用防爆服柜
     .desc = 用于存放清洁用防爆服的储物单元。
@@ -9522,10 +9524,10 @@ ent-ClosetWallWardrobeGreyFilled = 灰色 壁挂壁橱
     .desc = 塞满如潮水般灰色服装的衣柜。
 
 ent-WardrobeMixedFilled = 混色 衣柜
-    .desc = 塞满各色服装的衣柜。
+    .desc = 一个塞满各色混搭衣物的衣柜。
 
 ent-ClosetWallWardrobeMixedFilled = 混色 壁挂壁橱
-    .desc = 塞满各色服装的衣柜。
+    .desc = 一个塞满各色混搭衣物的衣柜。
 
 ent-WardrobeYellowFilled = 黄色 衣柜
     .desc = 塞满时尚黄色服装的衣柜。
@@ -9564,7 +9566,7 @@ ent-ClosetWallWardrobeGreenFilled = 绿色 壁挂壁橱
     .desc = 塞满时尚绿色服装的衣柜。
 
 ent-ClosetWallWardrobePrisonFilled = 监狱 壁挂壁橱
-    .desc = 纳米传讯标准配发的储物单元，现在挂到了墙上。 # SL
+    .desc = 纳米传讯标准配发的储物单元，现在挂到了墙上。
 
 ent-WardrobeSalvageFilled = 打捞 衣柜
     .desc = 值得一提的是，它不是捡来的。
@@ -9573,211 +9575,211 @@ ent-PaperWrittenAMEScribbles = 纸
     .desc = 一张白纸。
 
 ent-XenoArtifactEffectUniversalIntercom = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactBecomeRandomInstrument = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactStorage = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactPhasing = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactWandering = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactSolutionStorage = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactSpeedUp = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactDrill = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactGenerateEnergy = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 电磁扰动
 
 ent-XenoArtifactGun = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactGhost = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactOmnitool = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactEffectBadFeeling = 效果
-    .desc = 广播崇高讯息。
+    .desc = 形而上扰动
 
 ent-XenoArtifactEffectGoodFeeling = 效果
-    .desc = 广播崇高讯息。
+    .desc = 形而上扰动
 
 ent-XenoArtifactEffectJunkSpawn = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发无机创造
 
 ent-XenoArtifactEffectLightFlicker = 效果
-    .desc = 广播崇高讯息。
+    .desc = 电磁扰动
 
 ent-XenoArtifactPotassiumWave = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发有机创造
 
 ent-XenoArtifactFloraSpawn = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发有机创造
 
 ent-XenoArtifactChemicalPuddle = 效果
-    .desc = 广播崇高讯息。
+    .desc = 产生一滩化学混合物
 
 ent-XenoArtifactThrowThingsAround = 效果
-    .desc = 广播崇高讯息。
+    .desc = 形而上扰动
 
 ent-XenoArtifactColdWave = 效果
-    .desc = 广播崇高讯息。
+    .desc = 温度扰动
 
 ent-XenoArtifactHeatWave = 效果
-    .desc = 广播崇高讯息。
+    .desc = 温度扰动
 
 ent-XenoArtifactFoamMild = 效果
-    .desc = 广播崇高讯息。
+    .desc = 产生化学泡沫
 
 ent-XenoArtifactRandomInstrumentSpawn = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发无机创造
 
 ent-XenoArtifactMonkeySpawn = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发有机创造
 
 ent-XenoArtifactRadioactive = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 放射扰动
 
 ent-XenoArtifactChargeBattery = 效果
-    .desc = 广播崇高讯息。
+    .desc = 电磁干扰
 
 ent-XenoArtifactKnock = 效果
-    .desc = 广播崇高讯息。
+    .desc = 电磁干扰
 
 ent-XenoArtifactMagnet = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactMagnetNegative = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactStealth = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 形而上扰动
 
 ent-XenoArtifactRareMaterialSpawn = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发无机创造
 
 ent-XenoArtifactRareMaterialSpawnSilver = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发无机创造
 
 ent-XenoArtifactRareMaterialSpawnPlasma = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发无机创造
 
 ent-XenoArtifactRareMaterialSpawnGold = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发无机创造
 
 ent-XenoArtifactRareMaterialSpawnUranium = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发无机创造
 
 ent-XenoArtifactAngryCarpSpawn = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发有机创造
 
 ent-XenoArtifactFaunaSpawn = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发有机创造
 
 ent-XenoArtifactHostileFaunaSpawn = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发有机创造
 
 ent-XenoArtifactCashSpawn = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发无机创造
 
 ent-XenoArtifactShatterWindows = 效果
-    .desc = 广播崇高讯息。
+    .desc = 形而上扰动
 
 ent-XenoArtifactFoamGood = 效果
-    .desc = 广播崇高讯息。
+    .desc = 产生一波有益泡沫
 
 ent-XenoArtifactFoamDangerous = 效果
-    .desc = 广播崇高讯息。
+    .desc = 产生一波有害泡沫
 
 ent-XenoArtifactPuddleRare = 效果
-    .desc = 广播崇高讯息。
+    .desc = 生成一滩有益化学物质
 
 ent-XenoArtifactAnomalySpawn = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 自发无机创造
 
 ent-XenoArtifactIgnite = 效果
-    .desc = 广播崇高讯息。
+    .desc = 烟火扰动
 
 ent-XenoArtifactTeleport = 效果
-    .desc = 广播崇高讯息。
+    .desc = 蓝空间扰动
 
 ent-XenoArtifactEmp = 效果
-    .desc = 广播崇高讯息。
+    .desc = 电磁干扰
 
 ent-XenoArtifactPolyMonkey = 效果
-    .desc = 广播崇高讯息。
+    .desc = 形而上扰动
 
 ent-XenoArtifactPolyLizard = 效果
-    .desc = 广播崇高讯息。
+    .desc = 形而上扰动
 
 ent-XenoArtifactPolyLuminous = 效果
-    .desc = 广播崇高讯息。
+    .desc = 形而上扰动
 
 ent-XenoArtifactRadioactiveStrong = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 放射扰动
 
 ent-XenoArtifactMaterialSpawnGlass = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发无机创造
 
 ent-XenoArtifactMaterialSpawnSteel = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发无机创造
 
 ent-XenoArtifactMaterialSpawnPlastic = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发无机创造
 
 ent-XenoArtifactPortal = 效果
-    .desc = 广播崇高讯息。
+    .desc = 蓝空间扰动
 
 ent-XenoArtifactArtifactSpawn = 效果
-    .desc = 广播崇高讯息。
+    .desc = 自发无机创造
 
 ent-XenoArtifactShuffle = 效果
-    .desc = 广播崇高讯息。
+    .desc = 蓝空间扰动
 
 ent-XenoArtifactHealAll = 效果
-    .desc = 广播崇高讯息。
+    .desc = 形而上扰动
 
 ent-XenoArtifactTesla = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 烟火扰动
 
 ent-XenoArtifactSingularity = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 静电扰动
 
 ent-XenoArtifactExplosionScary = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 放射扰动
 
 ent-XenoArtifactBoom = 一次性效果
-    .desc = 获得远程通讯设备的能力。
+    .desc = 烟火扰动
 
 ent-XenoArtifactEffectCreationGasPlasma = 效果
-    .desc = 广播崇高讯息。
+    .desc = 喷出一股神秘气体
 
 ent-XenoArtifactEffectCreationGasTritium = 效果
-    .desc = 广播崇高讯息。
+    .desc = 喷出一股神秘气体
 
 ent-XenoArtifactEffectCreationGasAmmonia = 效果
-    .desc = 广播崇高讯息。
+    .desc = 喷出一股神秘气体
 
 ent-XenoArtifactEffectCreationGasFrezon = 效果
-    .desc = 广播崇高讯息。
+    .desc = 喷出一股神秘气体
 
 ent-XenoArtifactEffectCreationGasNitrousOxide = 效果
-    .desc = 广播崇高讯息。
+    .desc = 喷出一股神秘气体
 
 ent-XenoArtifactEffectCreationGasCarbonDioxide = 效果
-    .desc = 广播崇高讯息。
+    .desc = 喷出一股神秘气体
 
 ent-CosmicPolymorphEntHuman = ？？？
     .desc = 困在此处与彼处之间的裂隙中。
@@ -9801,583 +9803,583 @@ ent-CosmicPolymorphEntDecapoid = ？？？
     .desc = 困在此处与彼处之间的裂隙中。
 
 ent-ScanGate = 扫描门
-    .desc = 物品通过时会扫描其中的违禁品。
+    .desc = 物品通过时会扫描其是否属于违禁品。
 
 ent-ScanGateBlack = 扫描门
-    .desc = 物品通过时会扫描其中的违禁品。
+    .desc = 物品通过时会扫描其是否属于违禁品。
 
 ent-AsteroidRockBluespace = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含蓝空间矿的矿脉。
 
 ent-IronRockBluespace = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含蓝空间矿的矿脉。
 
 ent-WallRockDarkBluespace = 暗石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含蓝空间矿的矿脉。
 
 ent-WallRockDarkPasma = 暗石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含等离子体的矿脉。
 
 ent-IronRockCoalCrab100 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含煤的矿脉。
 
 ent-IronRockCoalCrab2 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含煤的矿脉。
 
 ent-IronRockGoldCrab100 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含黄金的矿脉。
 
 ent-IronRockGoldCrab2 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含黄金的矿脉。
 
 ent-IronRockBananiumCrab100 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含香蕉矿的矿脉。
 
 ent-IronRockBananiumCrab2 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含香蕉矿的矿脉。
 
 ent-IronRockIronCrab100 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含铁的矿脉。
 
 ent-IronRockIronCrab2 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含铁的矿脉。
 
 ent-IronRockQuartzCrab100 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含石英的矿脉。
 
 ent-IronRockQuartzCrab2 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含石英的矿脉。
 
 ent-IronRockSilverCrab100 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含银的矿脉。
 
 ent-IronRockSilverCrab2 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含银的矿脉。
 
 ent-IronRockUraniumCrab100 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含铀的矿脉。
 
 ent-IronRockUraniumCrab2 = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含铀的矿脉。
 
 ent-WallSolidHoneypot = 实心墙
-    .desc = 受损时会通知管理员。可像普通墙一样被摧毁。
+    .desc = 受损时会通知管理员。可以正常被摧毁。
 
 ent-WallSolidHoneypotIndestructible = 实心墙
-    .desc = 受损时会通知管理员。可像普通墙一样被摧毁。
+    .desc = 受损时会通知管理员，而且暗地里无法被摧毁。
 
 ent-WallReinforcedHoneypot = 强化墙
-    .desc = 受损时会通知管理员。可像普通墙一样被摧毁。
+    .desc = 受损时会通知管理员。可以正常被摧毁。
 
 ent-WallReinforcedHoneypotIndestructible = 强化墙
-    .desc = 受损时会通知管理员。可像普通墙一样被摧毁。
+    .desc = 受损时会通知管理员，而且暗地里无法被摧毁。
 
 ent-ReinforcedWindowHoneypot = 强化窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员。可以正常被摧毁。
 
 ent-ReinforcedWindowHoneypotIndestructible = 强化窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员，而且暗地里无法被摧毁。
 
 ent-ReinforcedWindowDiagonalHoneypot = 强化窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员。可以正常被摧毁。
 
 ent-ReinforcedWindowDiagonalHoneypotIndestructible = 强化窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员，而且暗地里无法被摧毁。
 
 ent-WindowReinforcedDirectionalHoneypot = 定向强化窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员。可以正常被摧毁。
 
 ent-WindowReinforcedDirectionalHoneypotIndestructible = 定向强化窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员，而且暗地里无法被摧毁。
 
 ent-ReinforcedPlasmaWindowHoneypot = 强化等离子窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员。可以正常被摧毁。
 
 ent-ReinforcedPlasmaWindowHoneypotIndestructible = 强化等离子窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员，而且暗地里无法被摧毁。
 
 ent-ReinforcedPlasmaWindowDiagonalHoneypot = 强化等离子窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员。可以正常被摧毁。
 
 ent-ReinforcedPlasmaWindowDiagonalHoneypotIndestructible = 强化等离子窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员，而且暗地里无法被摧毁。
 
 ent-PlasmaReinforcedWindowDirectionalHoneypot = 定向强化等离子窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员。可以正常被摧毁。
 
 ent-PlasmaReinforcedWindowDirectionalHoneypotIndestructible = 定向强化等离子窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员，而且暗地里无法被摧毁。
 
 ent-ReinforcedUraniumWindowHoneypot = 强化铀窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员。可以正常被摧毁。
 
 ent-ReinforcedUraniumWindowHoneypotIndestructible = 强化铀窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员，而且暗地里无法被摧毁。
 
 ent-ReinforcedUraniumWindowDiagonalHoneypot = 强化铀窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员。可以正常被摧毁。
 
 ent-ReinforcedUraniumWindowDiagonalHoneypotIndestructible = 强化铀窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员，而且暗地里无法被摧毁。
 
 ent-UraniumReinforcedWindowDirectionalHoneypot = 定向强化铀窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员。可以正常被摧毁。
 
 ent-UraniumReinforcedWindowDirectionalHoneypotIndestructible = 定向强化铀窗
-    .desc = 受损时会通知管理员。可像普通窗一样被摧毁。
+    .desc = 受损时会通知管理员，而且暗地里无法被摧毁。
 
 ent-AnomalyClown = 异常
-    .desc = 一辆看似普通的车，却仿佛能扭曲其内部的空间。
+    .desc = 这是一辆看似普通、却似乎能扭曲其内部空间的汽车。你感觉到里面的生物正不惜一切代价要让你发笑……
 
 ent-AnomalyCoreClown = 异常核心
-    .desc = 被摧毁的小丑异常的核心。它散发着最纯粹的喜剧精华。
+    .desc = 一个被摧毁的小丑异常的核心。它散发着呵叫之母最纯净的本质。
 
 ent-AnomalyCoreClownInert = 异常核心
-    .desc = 被摧毁的小丑异常的核心。它散发着最纯粹的喜剧精华。
+    .desc = 一个被摧毁的小丑异常的惰性核心。它散发着呵叫之母最纯净的本质。
 
 ent-BookOfCantripsDebug = 精简魔典
-    .desc = 一本薄薄的手稿，仅记载了精灵族的部分次级秘密。
+    .desc = 一本薄薄的手稿，只记载了精灵族一些较次要的秘密。有人在扉页内侧写了“M.A.G.E. 的财产”。
 
 ent-ImmovableRodSlug = 不动杆
-    .desc = 它朝我们冲过来了！
+    .desc = 它正朝我们飞来！
 
 ent-WeaponLauncherHydraEMP = 改装九头蛇
-    .desc = 噗噜噗噜……滋啦
+    .desc = 噗噜…… 滋啪
 
 ent-WeaponPistolTSFBorg = TSF-Model17
-    .desc = 基于 Model 17 手枪的赛博格武器系统。可自行生成弹药。
+    .desc = 一种安装在赛博格上的武器系统，基于 Model 17 手枪。通过内置制造器即时生成弹药，制造器会缓慢自行充能。
 
 ent-WeaponShotgunToz106Extended = ZOZ-106
-    .desc = 一把廉价的苏维埃霰弹枪，猎人们对它反应冷淡。
+    .desc = 一把廉价的苏联霰弹枪，在猎人中反响平平。瞄准头部和眼睛效果最佳。使用威力较弱的 20 号霰弹。扩展弹匣版本。
 
 ent-DrinkTheLastCall = 蜕变玻璃
-    .desc = 没有好坏之分的选择，只有后果。
+    .desc = 没有好坏选择，只有后果。
 
 ent-FoodPlateFestiveTrash = 破碎的盘子
-    .desc = 圣诞节结束了。
+    .desc = 圣诞节已经结束了。
 
 ent-StationBorgiChassis = 智能机械狗
-    .desc = 一只聪明的狗，喜欢念出自己的法则。
+    .desc = 一条聪明的机械狗，总爱把自己的法则念出来。
 
 ent-CCMoproachGlasses = 中央指挥部官员眼镜
-    .desc = 适配蛾蟑的中央指挥部官员眼镜。可惜……
+    .desc = 一副与蛾蟑兼容的中央指挥部官员眼镜。可惜正因如此，这副眼镜牢牢粘在了它们脸上。
 
 ent-ClothingHeadHatBeretNCTGreen = NT 职业训练师贝雷帽
-    .desc = 职业培训队的导师和训练师佩戴的贝雷帽。
+    .desc = 由职业培训团队的导师与培训员佩戴的贝雷帽。这顶是绿色的！
 
 ent-MobCosmicColossusLone = 熵变巨像
-    .desc = 一具由邪恶装甲与树状侵蚀构成的远古怪物。
+    .desc = 由恶质装甲和枝状侵染构成的远古畸变巨兽。
 
 ent-BoxSurvivalIPC = 生存箱
-    .desc = 装有为 IPC 准备的生存补给的箱子。
+    .desc = 这是一个装有生存物资的盒子，供 IPC 使用。
 
 ent-BoxSurvivalNonBreather = 生存箱
-    .desc = 装有为 IPC 准备的生存补给的箱子。
+    .desc = 这是一个装有生存物资的盒子，供不需要呼吸者使用。
 
 ent-BoxSurvivalNonBreatherExtended = 生存箱
-    .desc = 装有为 IPC 准备的生存补给的箱子。
+    .desc = 一箱供无需呼吸者使用的生存补给。这个箱子上标着内含双份口粮。
 
 ent-BoxHugNonBreather = 生存箱
-    .desc = 装有为 IPC 准备的生存补给的箱子。
+    .desc = 一个专为不需要呼吸的敏感人士准备的特殊盒子。
 
 ent-BoxMimeNonBreather = 生存箱
-    .desc = 装有为 IPC 准备的生存补给的箱子。
+    .desc = 这是一个装有生存物资的盒子，供不需要呼吸者使用。
 
 ent-BoxSurvivalDwarf = 生存箱
-    .desc = 装有为 IPC 准备的生存补给的箱子。
+    .desc = 这是一个装有基础内部维生装备的盒子。这个盒子标注内装矮人口粮。
 
 ent-BoxSurvivalMedicalDwarf = 生存箱
-    .desc = 装有为 IPC 准备的生存补给的箱子。
+    .desc = 这是一个装有基础内部维生装备的盒子。这个盒子标注内装矮人口粮。
 
 ent-BoxMimeDwarf = 生存箱
-    .desc = 装有为 IPC 准备的生存补给的箱子。
+    .desc = 这是一个装有基础内部维生装备的盒子。这个盒子标注内装矮人口粮。
 
 ent-PlushieSuperLizard = 彩虹蜥蜴人毛绒玩具
-    .desc = 一只可爱的填充玩具，形似五彩斑斓的蜥蜴人。
+    .desc = 一个可爱的填充玩具，外形像拥有所有颜色的蜥蜴人。异常轻，让你能极快地挥舞它。
 
 ent-NuclearReactorMeltedSalvage = 核反应堆
-    .desc = 一座早已熔毁的核反应堆容器，仍散发着残余的辐射光芒。
+    .desc = 一座早已熔毁的核反应堆容器。它仍因余热和辐射而发光。
 
 ent-NuclearReactorSmallMeltedSalvage = 小型核反应堆
-    .desc = 一座早已熔毁的核反应堆容器，仍散发着残余的辐射光芒。
+    .desc = 一座早已熔毁的核反应堆容器。它仍因余热和辐射而发光。
 
 ent-PortalRed = 蓝空间传送门
     .desc = 这个看起来更像红空间传送门。
 
 ent-AtmosFixVoxMarker = 大气修复氮气标记
-    .desc = 氮气 @ 101 kPa, 20C
+    .desc = 氮气 @ 101 kPa，20°C
 
 ent-PottedPlant10 = 盆栽
-    .desc = 盆中一抹赏心悦目的自然风光。
+    .desc = 一盆被限制在花盆里的美丽自然。
 
 ent-PottedPlant26 = 盆栽
-    .desc = 盆中一抹赏心悦目的自然风光。
+    .desc = 是我的错觉，还是它在眨眼？
 
 ent-CarpStatueEmpty = 鲤鱼雕像
-    .desc = 一块贵金属，即将成为一尊华丽的鲤鱼雕像。
+    .desc = 一块贵金属，很快就会变成一尊闪闪发光的鲤鱼雕像。
 
 ent-CarpStatueEyes = 鲤鱼雕像
-    .desc = 一块贵金属，即将成为一尊华丽的鲤鱼雕像。
+    .desc = 这尊雕像刻画的是让我们走到今天的勇敢鲤鱼之一。这一条该看牙医了……
 
 ent-BarrelChemFilledLube = 化学桶
-    .desc = 滑溜溜……
+    .desc = 滑溜溜的……
 
 ent-AsteroidRockCoal = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含煤的矿脉。
 
 ent-AsteroidRockCoalCrab = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含煤的矿脉。
 
 ent-AsteroidRockGold = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含黄金的矿脉。
 
 ent-AsteroidRockGoldCrab = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含黄金的矿脉。
 
 ent-AsteroidRockDiamond = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含钻石的矿脉。
 
 ent-AsteroidRockPlasma = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含等离子体的矿脉。
 
 ent-AsteroidRockQuartz = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含石英的矿脉。
 
 ent-AsteroidRockQuartzCrab = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含石英的矿脉。
 
 ent-AsteroidRockSilver = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含银的矿脉。
 
 ent-AsteroidRockSilverCrab = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含银的矿脉。
 
 ent-AsteroidRockTin = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含铁的矿脉。
 
 ent-AsteroidRockTinCrab = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含铁的矿脉。
 
 ent-AsteroidRockUranium = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含铀的矿脉。
 
 ent-AsteroidRockUraniumCrab = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含铀的矿脉。
 
 ent-AsteroidRockBananium = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含香蕉矿的矿脉。
 
 ent-AsteroidRockBananiumCrab = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含香蕉矿的矿脉。
 
 ent-AsteroidRockSalt = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含盐的矿脉。
 
 ent-AsteroidRockArtifactFragment = 小行星岩石
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一堵岩壁。上面凸出来的是什么东西？
 
 ent-IronRockCoal = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含煤的矿脉。
 
 ent-IronRockGold = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含黄金的矿脉。
 
 ent-IronRockPlasma = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含等离子体的矿脉。
 
 ent-IronRockQuartz = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含石英的矿脉。
 
 ent-IronRockSilver = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含银的矿脉。
 
 ent-IronRockIron = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含铁的矿脉。
 
 ent-IronRockUranium = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含铀的矿脉。
 
 ent-IronRockBananium = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含香蕉矿的矿脉。
 
 ent-IronRockSalt = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含盐的矿脉。
 
 ent-IronRockArtifactFragment = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一堵岩壁。上面凸出来的是什么东西？
 
 ent-IronRockDiamond = 铁岩
-    .desc = 富含蓝空间的矿脉。
+    .desc = 一条富含钻石的矿脉。
 
 ent-WallRockCoal = 岩石
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含煤的矿脉。
 
 ent-WallRockGold = 岩石
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含黄金的矿脉。
 
 ent-WallRockDiamond = 岩石
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含钻石的矿脉。
 
 ent-WallRockPlasma = 岩石
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含等离子体的矿脉。
 
 ent-WallRockQuartz = 岩石
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含石英的矿脉。
 
 ent-WallRockSilver = 岩石
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含银的矿脉。
 
 ent-WallRockTin = 岩石
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铁的矿脉。
 
 ent-WallRockUranium = 岩石
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铀的矿脉。
 
 ent-WallRockBananium = 岩石
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含香蕉矿的矿脉。
 
 ent-WallRockArtifactFragment = 岩石
-    .desc = 富含煤炭的矿脉。
+    .desc = 一堵岩壁。上面凸出来的是什么东西？
 
 ent-WallRockSalt = 岩石
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含盐的矿脉。
 
 ent-WallRockBasaltCoal = 玄武岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含煤的矿脉。
 
 ent-WallRockBasaltGold = 玄武岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含黄金的矿脉。
 
 ent-WallRockBasaltDiamond = 玄武岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含钻石的矿脉。
 
 ent-WallRockBasaltPlasma = 玄武岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含等离子体的矿脉。
 
 ent-WallRockBasaltQuartz = 玄武岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含石英的矿脉。
 
 ent-WallRockBasaltSilver = 玄武岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含银的矿脉。
 
 ent-WallRockBasaltTin = 玄武岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铁的矿脉。
 
 ent-WallRockBasaltUranium = 玄武岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铀的矿脉。
 
 ent-WallRockBasaltBananium = 玄武岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含香蕉矿的矿脉。
 
 ent-WallRockBasaltArtifactFragment = 玄武岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一堵岩壁。上面凸出来的是什么东西？
 
 ent-WallRockBasaltSalt = 玄武岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含盐的矿脉。
 
 ent-WallRockSnowCoal = 雪堆
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含煤的矿脉。
 
 ent-WallRockSnowGold = 雪堆
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含黄金的矿脉。
 
 ent-WallRockSnowDiamond = 雪堆
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含钻石的矿脉。
 
 ent-WallRockSnowPlasma = 雪堆
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含等离子体的矿脉。
 
 ent-WallRockSnowQuartz = 雪堆
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含石英的矿脉。
 
 ent-WallRockSnowSilver = 雪堆
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含银的矿脉。
 
 ent-WallRockSnowTin = 雪堆
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铁的矿脉。
 
 ent-WallRockSnowUranium = 雪堆
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铀的矿脉。
 
 ent-WallRockSnowBananium = 雪堆
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含香蕉矿的矿脉。
 
 ent-WallRockSnowArtifactFragment = 雪堆
-    .desc = 富含煤炭的矿脉。
+    .desc = 一堵岩壁。上面凸出来的是什么东西？
 
 ent-WallRockSnowSalt = 雪堆
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含盐的矿脉。
 
 ent-WallRockSandCoal = 砂岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含煤的矿脉。
 
 ent-WallRockSandGold = 砂岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含黄金的矿脉。
 
 ent-WallRockSandDiamond = 砂岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含钻石的矿脉。
 
 ent-WallRockSandPlasma = 砂岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含等离子体的矿脉。
 
 ent-WallRockSandQuartz = 砂岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含石英的矿脉。
 
 ent-WallRockSandSilver = 砂岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含银的矿脉。
 
 ent-WallRockSandTin = 砂岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铁的矿脉。
 
 ent-WallRockSandUranium = 砂岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铀的矿脉。
 
 ent-WallRockSandBananium = 砂岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含香蕉矿的矿脉。
 
 ent-WallRockSandArtifactFragment = 砂岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一堵岩壁。上面凸出来的是什么东西？
 
 ent-WallRockSandSalt = 砂岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含盐的矿脉。
 
 ent-WallRockChromiteCoal = 铬铁矿
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含煤的矿脉。
 
 ent-WallRockChromiteGold = 铬铁矿
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含黄金的矿脉。
 
 ent-WallRockChromiteDiamond = 铬铁矿
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含钻石的矿脉。
 
 ent-WallRockChromitePlasma = 铬铁矿
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含等离子体的矿脉。
 
 ent-WallRockChromiteQuartz = 铬铁矿
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含石英的矿脉。
 
 ent-WallRockChromiteSilver = 铬铁矿
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含银的矿脉。
 
 ent-WallRockChromiteTin = 铬铁矿
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铁的矿脉。
 
 ent-WallRockChromiteUranium = 铬铁矿
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铀的矿脉。
 
 ent-WallRockChromiteBananium = 铬铁矿
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含香蕉矿的矿脉。
 
 ent-WallRockChromiteArtifactFragment = 铬铁矿
-    .desc = 富含煤炭的矿脉。
+    .desc = 一堵岩壁。上面凸出来的是什么东西？
 
 ent-WallRockChromiteSalt = 铬铁矿
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含盐的矿脉。
 
 ent-WallRockAndesiteCoal = 安山岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含煤的矿脉。
 
 ent-WallRockAndesiteGold = 安山岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含黄金的矿脉。
 
 ent-WallRockAndesiteDiamond = 安山岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含钻石的矿脉。
 
 ent-WallRockAndesitePlasma = 安山岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含等离子体的矿脉。
 
 ent-WallRockAndesiteQuartz = 安山岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含石英的矿脉。
 
 ent-WallRockAndesiteSilver = 安山岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含银的矿脉。
 
 ent-WallRockAndesiteTin = 安山岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铁的矿脉。
 
 ent-WallRockAndesiteUranium = 安山岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铀的矿脉。
 
 ent-WallRockAndesiteBananium = 安山岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含香蕉矿的矿脉。
 
 ent-WallRockAndesiteArtifactFragment = 安山岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一堵岩壁。上面凸出来的是什么东西？
 
 ent-WallRockAndesiteSalt = 安山岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含盐的矿脉。
 
 ent-MeteorRockCoal = 陨石岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含煤的矿脉。
 
 ent-MeteorRockGold = 陨石岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含黄金的矿脉。
 
 ent-MeteorRockDiamond = 陨石岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含钻石的矿脉。
 
 ent-MeteorRockPlasma = 陨石岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含等离子体的矿脉。
 
 ent-MeteorRockQuartz = 陨石岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含石英的矿脉。
 
 ent-MeteorRockSilver = 陨石岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含银的矿脉。
 
 ent-MeteorRockTin = 陨石岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铁的矿脉。
 
 ent-MeteorRockUranium = 陨石岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含铀的矿脉。
 
 ent-MeteorRockBananium = 陨石岩
-    .desc = 富含煤炭的矿脉。
+    .desc = 一条富含香蕉矿的矿脉。
 
 ent-AirAlarmXeno = 大气警报器
-    .desc = 一个外星大气警报器。但愿它们呼吸的不是毒气。
+    .desc = 一个异形空气警报器。希望它们呼吸的不是毒气。
 
 ent-AirAlarmAssemblyXeno = 大气警报器组件
-    .desc = 一个外星大气警报器。这些电线为什么在跳动？……
+    .desc = 一个异形空气警报器。为什么电线在跳动？……
 
 ent-FireAlarmXeno = 火灾警报器
-    .desc = 一个外星火灾警报器。用起来毫无二致！
+    .desc = 一个异星火灾警报器。工作原理完全一样！
 
 ent-FireAlarmAssemblyXeno = 火灾警报器组件
-    .desc = 一个外星火灾警报器组件。祝你接线好运。
+    .desc = 一个异星火灾警报器组件。接线时祝你好运。
 
 ent-IntercomCommand = 对讲机
-    .desc = 一台对讲机。已用金属加固。
+    .desc = 一个对讲机。它用金属加固过。
 
 ent-IntercomSecurity = 对讲机
-    .desc = 一台对讲机。已用金属加固。
+    .desc = 一个对讲机。它用安保头盔上的金属加固过，想撬开它简直要了老命。
 
 ent-AnomalyCoreFlesh = 异常核心
-    .desc = 被摧毁的小丑异常的核心。它散发着最纯粹的喜剧精华。
+    .desc = 一个被摧毁的血肉异常的核心。令人作呕地搏动着，但如果烹饪得当，可能是一顿丰盛的大餐。
 
 ent-AnomalyCoreFleshInert = 异常核心
-    .desc = 被摧毁的小丑异常的核心。它散发着最纯粹的喜剧精华。
+    .desc = 一颗被摧毁的肉体异常残留的惰性核心。它令人作呕地搏动着，不过在合适的人手里也许还算不错的食物？
 
 ent-ScurretPDA = 透明 PDA
-    .desc = 临时发给斯库雷特临时工的 PDA。没什么用。娃！
+    .desc = 发给鼠工临时工的临时 PDA。没什么功能。唧唧！
 
 ent-SecurityWhistle = 哨子
-    .desc = 它的声音令人恐惧。
+    .desc = 它的声音令人胆寒。
 
 ent-EvilBeachBall = 沙滩球
-    .desc = 有人用不褪色的墨水在这个沙滩球侧面画了个「>:3c」。
+    .desc = 有人在沙滩球侧面用不褪色墨水画了个“>:3c”。
 
 ent-WizardsGrimoireDebug = 巫师魔典
-    .desc = 一本厚重的书，记载着施展魔法所需的复杂奥术公式。
+    .desc = 一本厚重的书卷，记载着准备魔法咒语、召唤超自然装备的复杂奥术公式。内封上有人写着「仅供实验使用」。
 
 ent-BookRandom = 书
-    .desc = 每本书都独一无二！这本里藏着什么？
+    .desc = 每本书都是独一无二的！这本里藏着什么秘密？
 
 ent-BookRandomStory = 书
-    .desc = 每本书都独一无二！这本里藏着什么？
+    .desc = 每本书都是独一无二的！这本里藏着什么秘密？
 
 ent-WrappedParcelHumanoid = 包裹
-    .desc = 用纸包起来的东西。形状可疑地像人。
+    .desc = 用纸包着的东西。形状可疑地像个人。
 
 ent-SpaceCash10 = 斯佩索
     .desc = 有钱才行。
@@ -10413,118 +10415,118 @@ ent-RCDEmpty = RCD
     .desc = 快速建造设备可用于快速放置和拆除各种结构。
 
 ent-FireBombFuel = 燃烧弹
-    .desc = 一件威力微弱的简易燃烧装置。这个缺了引线。
+    .desc = 一个弱小的简易燃烧装置。这个还缺了导线。
 
 ent-CyborgEnergySword = 能量剑
-    .desc = 一把极其响亮又危险的剑，剑刃由纯粹浓缩的等离子体构成。
+    .desc = 一把非常吵闹且危险的剑，光束由纯粹浓缩的等离子体构成。专为辛迪加赛博格设计。
 
 ent-CyborgEnergySwordDouble = 双刃能量剑
-    .desc = 辛迪加指挥部实习生觉得能量剑该有两片刃。
+    .desc = 辛迪加指挥部的实习生觉得能量剑上只有一片剑刃不够。专为辛迪加赛博格设计。
 
 ent-Soap = 肥皂
-    .desc = 一块廉价的肥皂。没有气味。
+    .desc = 一块便宜肥皂。没什么味道。
 
 ent-SoapNT = 肥皂
-    .desc = 纳米传讯品牌的肥皂。闻起来有等离子体的味道。
+    .desc = 纳米传讯品牌的肥皂。闻起来是等离子体味。
 
 ent-SoapDeluxe = 肥皂
-    .desc = 一块廉价的肥皂。没有气味。
+    .desc = 华夫公司品牌的高级肥皂。闻起来是草莓味。
 
 ent-SoapSyndie = 肥皂
-    .desc = 一块廉价的肥皂。没有气味。
+    .desc = 一块来路可疑的肥皂。闻起来是恐惧的味道。
 
 ent-SoapHomemade = 肥皂
-    .desc = 一块廉价的肥皂。没有气味。
+    .desc = 一块自制肥皂。闻起来是……呃……
 
 ent-SprayBottleSpaceCleaner = 喷雾瓶
-    .desc = BLAM! 牌无泡沫太空清洁剂！
+    .desc = BLAM! 品牌的无泡沫太空清洁剂！
 
 ent-MegaSprayBottleSpaceCleaner = 特大喷雾瓶
-    .desc = BLAM! 牌无泡沫太空清洁剂，现推出大容量装。
+    .desc = BLAM! 牌无泡沫太空清洁剂，现在推出更大包装，专治那些巨大的血泊！
 
 ent-DrinkHoochGlass = 蜕变玻璃
-    .desc = 没有好坏之分的选择，只有后果。
+    .desc = 你真是跌到谷底了……你的肝昨晚已经收拾行李走人了。
 
 ent-DrinkBacchusBlessing = 蜕变玻璃
-    .desc = 没有好坏之分的选择，只有后果。
+    .desc = 你没想到一种液体竟能如此令人作呕。你确定要这么做吗……？
 
 ent-HappyHonkMime = 欢乐哔哔套餐
-    .desc = 欢乐哔哔套餐的哑剧限定版。
+    .desc = 限量哑剧演员版的欢乐哔哔套餐。
 
 ent-MobQuartzCrab = 矿石蟹
-    .desc = 一只由石英构成的矿石蟹。
+    .desc = 由石英制成的矿石蟹。
 
 ent-MobIronCrab = 矿石蟹
-    .desc = 一只由石英构成的矿石蟹。
+    .desc = 由铁制成的矿石蟹。
 
 ent-MobCoalCrab = 矿石蟹
-    .desc = 一只由石英构成的矿石蟹。
+    .desc = 由煤制成的矿石蟹。
 
 ent-MobUraniumCrab = 矿石蟹
-    .desc = 一只由石英构成的矿石蟹。
+    .desc = 由铀制成的矿石蟹。
 
 ent-MobBananiumCrab = 矿石蟹
-    .desc = 一只由石英构成的矿石蟹。
+    .desc = 由香蕉矿制成的矿石蟹。
 
 ent-MobSilverCrab = 矿石蟹
-    .desc = 一只由石英构成的矿石蟹。
+    .desc = 由银制成的矿石蟹。
 
 ent-MobGoldCrab = 矿石蟹
-    .desc = 一只由石英构成的矿石蟹。
+    .desc = 由金制成的矿石蟹。
 
 ent-ClothingMaskClown = 小丑假发面具
-    .desc = 一副小丑面具，配有可折叠假发；真正恶作剧者的装束。
+    .desc = 一具配有可折叠假发的小丑面具，是真正恶作剧大师的行头。
 
 ent-BoxSurvivalMilitaryDouble = 小纸箱
-    .desc = 装有基础内置氧气的箱子。这个标注为装有……
+    .desc = 一个装着基础呼吸装备的箱子。这个箱子上标着内含一个双倍扩容气瓶。
 
 ent-BoxSurvivalMilitaryDoubleNitrogen = 小纸箱
-    .desc = 装有基础内置氧气的箱子。这个标注为装有……
+    .desc = 一个装着基础呼吸装备的箱子。这个箱子上标着内含一个双倍扩容气瓶。
 
 ent-LockerSyndicatePersonalFilled = 血红储物柜
-    .desc = 存放特工装备的个人储物单元。
+    .desc = 这是一个存放特工装备的个人储物柜。
 
 ent-LockerSyndicateWallFilled = 血红壁挂储物柜
-    .desc = 存放特工装备的个人储物单元。
+    .desc = 这是一个存放特工装备的个人储物柜。
 
 ent-WardrobePrisonFilled = 监狱衣柜
-    .desc = 为享受牢狱时光的人准备的一批橙色衣物。
+    .desc = 里面有几件漂亮的橙色衣服，专供在禁闭室里「享受」逗留时光的人。
 
 ent-WardrobeRoboticsFilled = 机械学衣柜
-    .desc = 你可以用这个储物柜造一个机器人。
+    .desc = 你能用这个衣柜造出一个机器人。
 
 ent-WardrobeChemistryFilled = 化学衣柜
-    .desc = 柜中光滑的橙色衣物让你不那么容易受到威胁。
+    .desc = 里面那些利落的橙色衣物，能让你被赶出化学实验室的概率大大降低。
 
 ent-WardrobeGeneticsFilled = 基因学衣柜
-    .desc = 柜中光滑的蓝色衣物让你不那么容易受到威胁。
+    .desc = 里面那些利落的蓝色衣物，能让你被赶出遗传学实验室的概率大大降低。
 
 ent-WardrobeVirologyFilled = 病毒学衣柜
-    .desc = 柜中光滑的绿色衣物让你不那么容易受到威胁。
+    .desc = 里面那些光鲜的绿色行头，能让你被赶出病毒学实验室的概率大大降低。
 
 ent-WardrobeScienceFilled = 科研衣柜
-    .desc = 你读过几篇科普文章，现在该来点真家伙了。
+    .desc = 你读过几篇科普文章，现在该来点真格的了。
 
 ent-WardrobeBotanistFilled = 植物学家衣柜
-    .desc = 穿上这些 100% 天然植物纤维衣物，融入植物人之中。
+    .desc = 穿上这些 100% 天然植物制成的衣服，把自己「种」进植物人的行列吧。
 
 ent-WardrobeMedicalDoctorFilled = 医师衣柜
-    .desc = 我们都玩过医生扮演，现在来真正行医吧。
+    .desc = 咱们都玩过「扮医生」，现在该真正行医了。
 
 ent-WardrobeChapelFilled = 牧师衣柜
-    .desc = 你得在信众面前保持得体的仪容。
+    .desc = 你在你的羊群面前总得体面些。
 
 ent-WardrobeSecurityFilled = 安保衣柜
-    .desc = 跨越那条细细的红线。
+    .desc = 越过那条细细的红线。
 
 ent-WardrobeCargoFilled = 货运衣柜
-    .desc = 这个柜子？也许值 500 斯佩索。兄弟情谊？无价。
+    .desc = 这个衣柜？大概值 500 spesos。兄弟情谊？无价。
 
 ent-WardrobeAtmosphericsFilled = 大气衣柜
-    .desc = 柜中是大气技师的制服。
+    .desc = 这个储物柜里装着一套大气技师的制服。
 
 ent-ClosetWallWardrobeAtmosphericsFilled = 大气壁橱
-    .desc = 柜中是大气技师的制服。
+    .desc = 这个储物柜里装着一套大气技师的制服。
 
 ent-WardrobeEngineeringFilled = 工程衣柜
-    .desc = 柜中是工程或社会工程用的制服。
+    .desc = 这个衣柜里装的制服，可用于工程学，也可用于社会工程学。

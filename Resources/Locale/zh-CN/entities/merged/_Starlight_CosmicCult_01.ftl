@@ -128,7 +128,7 @@ ent-CosmicShuttleCore = 邪异仪器
     .desc = 它的表面亮起无数不可解读的符文，将一个词直接传入你的心智：“飞行”。
 
 ent-CosmicChair = 邪异长椅
-    .desc = 你会坐在这上面。自愿也好，被迫也罢。
+    .desc = 你坐在这把椅子上。要么自愿，要么被逼。
 
 ent-CosmicObelisk = 邪异方尖碑
     .desc = 一座神秘却毫无动静的建筑。令人不安。

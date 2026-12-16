@@ -34,17 +34,17 @@ ent-BoxMagazinePistolSubMachineGun = .35自动冲锋枪弹匣盒
 ent-BoxMagazinePistolSubMachineGunPractice = .35自动冲锋枪训练弹匣盒
     .desc = 装满.35自动冲锋枪训练弹匣的盒子。
 
-ent-BoxMagazineShotgun = 12号鹿弹弹鼓盒 # Starlight change: .50 -> 12 gauge
-    .desc = 装满12号鹿弹弹鼓的盒子。 # Starlight change: .50 -> 12 gauge
+ent-BoxMagazineShotgun = 12号鹿弹弹鼓盒
+    .desc = 装满12号鹿弹弹鼓的盒子。
 
-ent-BoxMagazineShotgunBeanbag = 12号豆袋弹弹鼓盒 # Starlight change: .50 -> 12 gauge
-    .desc = 装满12号豆袋弹弹鼓的盒子。 # Starlight change: .50 -> 12 gauge
+ent-BoxMagazineShotgunBeanbag = 12号豆袋弹弹鼓盒
+    .desc = 装满12号豆袋弹弹鼓的盒子。
 
-ent-BoxMagazineShotgunSlug = 12号独头弹弹鼓盒 # Starlight change: .50 -> 12 gauge
-    .desc = 装满12号独头弹弹鼓的盒子。 # Starlight change: .50 -> 12 gauge
+ent-BoxMagazineShotgunSlug = 12号独头弹弹鼓盒
+    .desc = 装满12号独头弹弹鼓的盒子。
 
-ent-BoxMagazineShotgunIncendiary = 12号燃烧弹弹鼓盒 # Starlight change: .50 -> 12 gauge
-    .desc = 装满12号燃烧弹弹鼓的盒子。 # Starlight change: .50 -> 12 gauge
+ent-BoxMagazineShotgunIncendiary = 12号燃烧弹弹鼓盒
+    .desc = 装满12号燃烧弹弹鼓的盒子。
 
 ent-BoxMagazineRifleSP = .20步枪弹匣盒
     .desc = 装满.20步枪弹匣的盒子。

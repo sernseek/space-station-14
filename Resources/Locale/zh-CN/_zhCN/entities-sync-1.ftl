@@ -98,7 +98,7 @@ ent-AntiAnomalyZone50 = 反异常区域
     .desc = 异常将不会出现在此点 50 格半径内。
 
 ent-AssistantManagerIDCard = 助理经理ID卡
-    .desc = 进入空间站各区域所必需的卡。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-AssistantManagerPDA = 助理经理PDA
     .desc = 穷人堆里最不穷的那个。
@@ -128,7 +128,7 @@ ent-BluespaceStorageImplant = 蓝空间储物植入体
     .desc = 这枚植入体利用蓝空间技术在人体内提供隐藏储物空间。
 
 ent-BluespaceStorageImplanter = 蓝空间储物植入器
-    .desc = 专为注射皮下植入体设计的紧凑一次性注射器。用后记得用肥皂擦洗，去除残留 DNA！
+    .desc = 一款专为注射皮下植入物而设计的紧凑型一次性注射器。使用后务必用肥皂擦洗以去除残留 DNA！
 
 ent-BookApocolypse = 《末世录》
     .desc = 写作大赛获奖作品。适合摸鱼的班次、漫长的穿梭机旅途，以及逃避正经工作时阅读。本书纯属虚构。大概吧。
@@ -254,7 +254,7 @@ ent-BrassWindow = 黄铜窗
     .desc = 别把下面的玻璃蹭脏了。
 
 ent-BrassWindowDiagonal = 黄铜窗
-    .desc = 别把下面的玻璃蹭脏了。
+    .desc = 别把下面的玻璃弄脏了。
 
 ent-BrighteyePortalObjective = 开启通往黑暗的传送门
     .desc = 开启一道通往黑暗的传送门并保持开启。

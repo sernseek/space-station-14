@@ -80,16 +80,16 @@ ent-PitcherEndlessWater = 古怪的金属水壶
     .desc = 一把重得出奇的水壶。内壁似乎格外厚，几乎能感觉到里面有什么机关在运转。
 
 ent-PlastitaniumAirlock = 塑钛气闸门
-    .desc = 它会开，会关，还可能把你夹扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-PlastitaniumAirlockCentralCommand = 塑钛气闸门
-    .desc = 它会开，会关，还可能把你夹扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-PlastitaniumAirlockCentralCommandIndestructible = 塑钛气闸门
-    .desc = 它会开，会关，还可能把你夹扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-PlastitaniumAirlockIndestructible = 塑钛气闸门
-    .desc = 它会开，会关，还可能把你夹扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-PlayerDerelictEngiXenoborg = 废弃工程异种赛博格
     .desc = 以自我复制为目标的人机混合体。这台已经风光不再。
@@ -298,7 +298,7 @@ ent-RaccoonBed = 浣熊窝
     .desc = 给浣熊准备的、略带气味的窝。你甚至可以把宠物绑在上面，以防重力突然消失。
 
 ent-RadioHostIDCard = 电台主持ID卡
-    .desc = 进入空间站各区域所需的门禁卡。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-RadioHostPDA = 电台主持PDA
     .desc = 您正在收听的是145.9 FM的柔美之声。
@@ -414,10 +414,10 @@ ent-RedWizardDuelistMedallion = 格鲁布拉巴鲁徽章
     .desc = 证明红袍巫师在奥秘之道上技高一筹的证物。
 
 ent-ReinforcedBrassWindow = 加固黄铜窗
-    .desc = 别把下面的玻璃蹭脏了。
+    .desc = 别把下面的玻璃弄脏了。
 
 ent-ReinforcedBrassWindowDiagonal = 加固黄铜窗
-    .desc = 别把下面的玻璃蹭脏了。
+    .desc = 别把下面的玻璃弄脏了。
 
 ent-ReinforcementRadioSyndicateMothroach = 辛迪加蛾蠊增援电台
     .desc = 呼叫一只受过特殊训练的蛾蠊。

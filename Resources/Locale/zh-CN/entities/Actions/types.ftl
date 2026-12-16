@@ -38,7 +38,7 @@ ent-ActionCombatModeToggle = [color=red]战斗模式[/color]
     .desc = 进入战斗模式
 
 ent-ActionChangeVoiceMask = 设置姓名
-    .desc = 改变他人听到的姓名。
+    .desc = 将别人听到的名字改成其他内容。
 
 ent-ActionShootWater = 喷水！
     .desc = 朝你的敌人喷水。
@@ -50,7 +50,7 @@ ent-ActionToggleBlock = 格挡
     .desc = 举起或放下你的盾牌。
 
 ent-ActionClearNetworkLinkOverlays = 清除网络连接标记
-    .desc = 清除网络连接标记。
+    .desc = 清除网络连接覆盖层。
 
 ent-ActionAnimalLayEgg = 产卵
     .desc = 消耗饱食度产下一枚卵。

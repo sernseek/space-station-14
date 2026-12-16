@@ -1,14 +1,14 @@
 ent-CasinoIDCardDealer = 蛾摩拉荷官 ID 卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-CasinoIDCardOwner = 蛾摩拉老板 ID 卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-CasinoIDCardManager = 蛾摩拉经理 ID 卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-CasinoIDCardSecurity = 蛾摩拉安保 ID 卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 
 ent-MechHouse = 庄家
@@ -43,7 +43,7 @@ ent-ClothingBeltNTNC = NTNC 腰带
 
 
 ent-ClothingHeadsetAltNTNC = NTNC 耳麦
-    .desc = 升级版模块化头戴式通讯器，可安装加密密钥。
+    .desc = 一款升级版模块化头戴式对讲机，可插入加密钥匙。
 
 
 ent-ClothingEyesGlassesNTNC = 纳米传讯海军陆战队眼镜
@@ -255,19 +255,19 @@ ent-MedTakHypo = 梅德塔克喷射注射器
 
 
 ent-MedTakIDCardTeamLead = 梅德塔克队长 ID 卡
-    .desc = 进入空间站内各个区域所必需的卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-MedTakIDCardDispatcher = 梅德塔克调度员 ID 卡
-    .desc = 进入空间站内各个区域所必需的卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-MedTakIDCardMedic = 梅德塔克医护员 ID 卡
-    .desc = 进入空间站内各个区域所必需的卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-MedTakIDCardPilot = 梅德塔克驾驶员 ID 卡
-    .desc = 进入空间站内各个区域所必需的卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-MedTakIDCardSecurity = 梅德塔克安保 ID 卡
-    .desc = 进入空间站内各个区域所必需的卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 
 ent-BottleCaseMedTak = 化学药瓶箱
@@ -300,11 +300,12 @@ ent-MedTakPDADispatcher = 梅德塔克调度员 PDA
 
 
 ent-RubberStampMedTak = 梅德塔克橡皮章
-    .desc = 一枚用来在重要文件上盖章的橡皮章。
+    .desc = 用于在重要文件上盖章的橡皮章。医疗可不是免费的。
 
 
 ent-StasisBedMedTak = 梅德塔克停滞医疗床
-    .desc = 为梅德塔克 AV-40 穿梭机打造的停滞与医疗两用床。\n注入化学药剂前，请确保已关闭停滞功能。
+    .desc = 一张为 MedTak AV-40 穿梭机打造的双用停滞/医疗床。
+        使用化学品前请确认已关闭停滞功能。
 
 
 ent-PlumbingSmartDispenserMedTakFilled = 智能分配器
@@ -326,19 +327,23 @@ ent-HammerMedTakOneHanded = CODE-12“破门者”
 
 
 ent-WeaponMedTakLightMachineGun = CODE-6“仲裁”
-    .desc = 为 MedTak 安保研发的超轻型突击轻机枪。\n使用 HVA 盒式弹匣。
+    .desc = 为 MedTak 安保研发的超轻型突击轻机枪。
+        可使用 HVA 弹匣。
 
 ent-WeaponMedTakRifle = CODE-9“服从”
-    .desc = 为 MedTak 干员设计的无托步枪。\n使用 MVA 弹匣。
+    .desc = 为 MedTak 干员设计的无托步枪。
+        可使用 MVA 弹匣。
 
 ent-WeaponMedTakRifleROW = CODE-9 ROW 型
     .desc = 为赛博格设计的短管 CODE-9 步枪，由缓慢充能的内置弹药制造器供弹。
 
 ent-WeaponMedTakPistol = CODE-4“分诊”
-    .desc = 配发给梅德塔克干员的重型佩枪。\n使用 .40 手枪弹匣。
+    .desc = 配发给 MedTak 干员的重型副武器。
+        可使用 .40 手枪弹匣。
 
 ent-WeaponMedTakSubMachineGun = CODE-10“介入”
-    .desc = 一把内置消音器的紧凑型冲锋枪。配备先进的枪后坐力系统，但射速略慢。\n使用 LVA 弹匣。
+    .desc = 一款紧凑型冲锋枪，内置消音器。它采用高级后坐力系统，但射速略受影响。
+        可使用 LVA 弹匣。
 
 ent-WeaponMedTakShotgun = CODE-11“妥协”
     .desc = 一把外形流畅的弹鼓供弹霰弹枪，通过副扳机半自动上膛。
@@ -388,7 +393,7 @@ ent-ClothingHandsGlovesCombatmous = 无法脱下的鼠鼠战斗手套
     .desc = 由毛茸茸打造，为毛茸茸服务！
 
 ent-ClothingBackpackDuffelSyndicateAmmoMouse = 鼠鼠特工弹药包
-    .desc = 可容纳各种叛徒用品的大号旅行包。
+    .desc = 一个大号旅行包，用来装各种叛徒物品。
 
 ent-ClothingOuterHardsuitSyndieMouseOps = 鼠鼠红色硬装宇航服
     .desc = 由毛茸茸打造，为毛茸茸服务！
@@ -422,7 +427,7 @@ ent-SkubPack = 斯卡布包
     .desc = 这……什么鬼……
 
 ent-SkubSpreadShot = 斯卡布广域弹幕
-    .desc = 斯卡布是第五位混沌之神。
+    .desc = Skub 是第五位混沌邪神。
 
 ent-SkubPDA = 斯卡布 PDA
     .desc = 非常斯卡布。
@@ -448,28 +453,28 @@ ent-RandomHumanoidSpawnerBlackstarInitiate = 黑星新晋者
 
 
 ent-BlackstarIDCard = 黑星 ID 卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-BlackstarLegionCommanderIDCard = 军团指挥官 ID 卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-BlackstarHighLegateIDCard = 高阶军团使 ID 卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-BlackstarLegateIDCard = 军团使 ID 卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-BlackstarDreadwalkerIDCard = 恐行者 ID 卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-BlackstarLegionnaireIDCard = 军团士兵 ID 卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-BlackstarBlackguardIDCard = 黑卫 ID 卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-BlackstarInitiateIDCard = 新晋者 ID 卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 
 ent-BlackstarLegionCommanderPDA = 军团指挥官 PDA

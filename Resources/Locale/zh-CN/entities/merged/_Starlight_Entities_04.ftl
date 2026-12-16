@@ -959,7 +959,7 @@ ent-MicrowaveFlatpack = 微波炉平板包装
     .desc = 用于建造微波炉的平板包装。
 
 ent-SyndicateMicrowaveFlatpack = 微波炉平板包装
-    .desc = 用于建造微波炉的平板包装。
+    .desc = 一套平板包装，用于组装一台热得纳米传讯都受不了的微波炉。
 
 
 ent-HoloprojectorEngineering = 工程警示全息投影仪

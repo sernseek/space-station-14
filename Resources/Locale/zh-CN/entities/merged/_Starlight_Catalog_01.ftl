@@ -247,13 +247,13 @@ ent-CrateVendingMachineRestockDonkFilled = Donk 随行补货箱
 ent-CrateVendingMachineRestockIceCreamFilled = 冰淇淋补货箱
     .desc = 内含一个“尖叫冰淇淋”售货机补货盒。
 
-ent-SyndieDeadDropSpawner = 辛迪加最高指挥部 # Used for radio announcement
+ent-SyndieDeadDropSpawner = 辛迪加最高指挥部
 
 ent-BriefcaseSyndieDeadDrop = 辛迪加公文包
-    .desc = 方便用手提着携带物品。
+    .desc = 方便用来装下你手里那些零碎东西。
 
 ent-BriefcaseWeaponDMRFilled = 安全细剑箱
-    .desc = 对梦想成为雇佣兵的人很有用，无论你为公司、国家还是别的什么而战。也可以拿来做一份特别大的煎蛋卷。
+    .desc = 对有志成为雇佣兵的人来说相当实用，无论你是在为公司、为国家还是为别的什么势力而战。或者只是想打一份超大的煎蛋卷。
 
 ent-HealiumTankEmpty = 催眠气体罐
     .desc = 内含空气与催眠气体的混合物。将压力保持在 65，应该连呼吸氮气的生物也能放倒。可容纳 5 L 气体。
@@ -277,7 +277,7 @@ ent-ToolboxRoboticistFilled = 机器人专家工具箱
     .desc = 怎么了，这不就是个机器人专家工具箱吗？你还期待别的东西？
 
 ent-GunSafeEnergySniper = LWAP 枪械保险柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-GunSafeLMG = 重武器保险柜
     .desc = 当讲道理已经不够用时。
@@ -438,10 +438,10 @@ ent-PrintedDocumentCentCommCommunication = 中央指挥部通讯
 ent-PrintedDocumentGreenshiftAlert = 空间站位置通知
     .desc = 官僚主义的基本单位。一份由打印机打印出来的文件。
 
-ent-BasePaperQuietChaos = Q 的终结 # no longer "the" since when you emote it would come out to "the the end of Q x"
+ent-BasePaperQuietChaos = Q 的终结
     .desc = 一张无法传真的可怕纸张，但它自有四处传播的办法。
 
-ent-PaperTooQuietNeedChaos = Q 的终结 # no longer "the" since when you emote it would come out to "the the end of Q x"
+ent-PaperTooQuietNeedChaos = Q 的终结
     .desc = 一份塞不进传真机的可怕纸张。
 
 ent-PaperIonstormBorgs = 机器人太守规矩了？

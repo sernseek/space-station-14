@@ -55,7 +55,7 @@ ent-BiomassReclaimer = 生物质回收机
 ent-BaseAnomalyInjector = 异常注入器
 
 ent-FloorCarpetItemRed = 地毯
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-ToteBase = 电路板周转箱
     .desc = 用于携带电路板的大型周转箱。
@@ -181,7 +181,7 @@ ent-GasFilterInline = 直通式气体过滤器
     .desc = 在不将管网一分为二的情况下过滤其中的气体。
 
 ent-IngotAbyssium = 深渊矿锭
-    .desc = 一块印有纳米传讯标志的沉重金属锭。 # SL
+    .desc = 一块沉重的金属锭，上面印有纳米传讯的标志。
 
 ent-PinpointerTerminator = 目标信标
     .desc = 你目标当前所在位置。
@@ -190,7 +190,7 @@ ent-BriefcaseSecure = 安全公文包
     .desc = 方便用手提着携带物品。配有电子锁。
 
 ent-BriefcaseSyndicateRedspace = 辛迪加公文包
-    .desc = 方便用手提着携带物品。
+    .desc = 方便用来装下你手里那些零碎东西。
 
 ent-Ticket = 票券
     .desc = 一张印有编号和 NT 标志的白纸。
@@ -232,7 +232,7 @@ ent-VampiricClawsItem = 吸血鬼利爪
     .desc = 由鲜血铸成的利爪，命中时可汲取生命精华。挥击 15 次后，或遭到驱散时便会消散。
 
 ent-BulletCaselessRifleRubber = 子弹（.25 无壳橡胶弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-MagazineGrenadeCleanade = 清洁弹榴弹弹药筒
 
@@ -311,16 +311,16 @@ ent-ActionAGhostShowCharacterRecords = 角色档案界面
     .desc = 查看所有角色档案
 
 ent-IngotPlutonium = 钚锭
-    .desc = 一块印有纳米传讯标志的沉重金属锭。 # SL
+    .desc = 一块沉重的金属锭，上面印有纳米传讯的标志。
 
 ent-IngotPlutonium1 = 钚锭
-    .desc = 一块印有纳米传讯标志的沉重金属锭。 # SL
+    .desc = 一块沉重的金属锭，上面印有纳米传讯的标志。
 
 ent-ClothingHeadHelmetMetalHydrogen = 金属氢头盔
     .desc = 采用人类所能获得的最坚固、最稀有材料打造的顶级头盔。
 
 ent-EeepGunBullet = 咿噗闪电
-    .desc = 如果你看得见这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-NunoCardDeckBox = 扑克牌盒
     .desc = 一个小纸盒，用来装一叠小卡纸片。真刺激。

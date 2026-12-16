@@ -8,46 +8,46 @@ ent-ElectrolyzerMachineCircuitboard = 电解器机器电路板
     .desc = 用于电解器的机器印刷电路板。
 
 ent-MetalHydrogen = 金属氢
-    .desc = 一块印有纳米传讯标志的沉重金属锭。 # SL
+    .desc = 一块沉重的金属锭，上面印有纳米传讯的标志。
 
 ent-MetalHydrogen10 = 金属氢
-    .desc = 一块印有纳米传讯标志的沉重金属锭。 # SL
+    .desc = 一块沉重的金属锭，上面印有纳米传讯的标志。
 
 ent-MetalHydrogen1 = 金属氢
-    .desc = 一块印有纳米传讯标志的沉重金属锭。 # SL
+    .desc = 一块沉重的金属锭，上面印有纳米传讯的标志。
 
 ent-Electrolyzer = 电解器
-    .desc = 通过电解处理并转化气体的机器。以等离子体或铀板为燃料。 # Starlight
+    .desc = 通过电解处理并转化气体的机器。以等离子体或铀板为燃料。
 
 ent-BZCanister = BZ 储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-HealiumCanister = 治愈气储气罐
-    .desc = 一种可容纳任意气体的储气罐。可用扳手将其连接到接口。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-NitriumCanister = 氮素气储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其连接至接口。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-PluoxiumCanister = 增氧气储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其连接至接口。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-HydrogenCanister = 氢气储气罐
-    .desc = 一种可容纳任意气体的储气罐。可用扳手将其连接到接口。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-HyperNobliumCanister = 超惰气储气罐
-    .desc = 一种可容纳任意气体的储气罐。可用扳手将其连接到接口。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-ProtoNitrateCanister = 原硝气储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其连接至接口。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-ZaukerCanister = 佐克气储气罐
-    .desc = 一个可以容纳任何气体的储气罐。可用扳手将其连接到接口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-HalonCanister = 哈龙储气罐
-    .desc = 一种可容纳任意气体的储气罐。可用扳手将其连接到接口。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-HeliumCanister = 氦气储气罐
-    .desc = 一种可容纳任意气体的储气罐。可用扳手将其连接到接口。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。
 
 ent-AntiNobliumCanister = 反惰气储气罐
-    .desc = 可容纳任意气体的储气罐。可用扳手将其接到连接端口上。
+    .desc = 一个能装载任何类型气体的气罐。可用扳手将其接到连接端口上。

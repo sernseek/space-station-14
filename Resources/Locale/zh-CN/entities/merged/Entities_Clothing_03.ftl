@@ -7,8 +7,8 @@ ent-ClothingOuterHoodieGrey = 灰色连帽衫
 ent-ClothingOuterCardborg = 纸箱机器人服
     .desc = 一个普通纸箱，两侧挖了几个洞。
 
-ent-ClothingOuterHoodieChaplain = 牧师连帽衫 # Starlight
-    .desc = 黑色而庄严的牧师连帽衫。 # Starlight
+ent-ClothingOuterHoodieChaplain = 牧师连帽衫
+    .desc = 黑色而庄严的牧师连帽衫。
 
 ent-ClothingOuterPonchoClassic = 经典斗篷
     .desc = 一件温暖舒适的经典斗篷。
@@ -28,11 +28,11 @@ ent-ClothingOuterSanta = 圣诞老人服
 ent-ClothingOuterWizardViolet = 紫罗兰色巫师长袍
     .desc = 一件镶嵌着奇异宝石的紫罗兰色长袍，散发出魔法能量。
 
-ent-ClothingOuterWizard = 蓝色巫师长袍 # Starlight name consistency
+ent-ClothingOuterWizard = 蓝色巫师长袍
     .desc = 一件镶嵌着奇异宝石的蓝色长袍，散发出魔法能量。
 
 ent-ClothingOuterWizardRed = 红色巫师长袍
-    .desc = 一件镶嵌着奇异宝石的红色长袍，散发出魔法能量。 # Starlight, description fix
+    .desc = 一件镶嵌着奇异宝石的红色长袍，散发出魔法能量。
 
 ent-ClothingOuterSkub = 斯库布服
     .desc = 这件圆筒状服装外歪歪扭扭地写着“斯库布”。
@@ -87,7 +87,7 @@ ent-ClothingOuterSuitEmergency = 应急EVA服
 ent-ClothingOuterHardsuitEVAPrisoner = 囚犯EVA服
     .desc = 供囚犯使用的应急EVA服。它慢得要命，隔温性能也很差，但足以让你在严酷真空中多撑一会儿。
 
-ent-ClothingOuterHardsuitAncientEVA = NTSRA虚空服 #Nanotrasen Space Research Association
+ent-ClothingOuterHardsuitAncientEVA = NTSRA虚空服
     .desc = 由中央指挥部的NTSRA分部设计的古老太空服。做工极为精细，活动性胜过大多数现代太空服。
 
 ent-ClothingOuterHardsuitVoidParamed = 急救员虚空服
@@ -122,7 +122,7 @@ ent-ClothingOuterSuitWitchRobes = 女巫长袍
     .desc = 魔法最重要的就是火力呀，哒☆贼！
 
 ent-ClothingOuterSuitMonkey = 猴子服
-    .desc = 一件外形像灵长类动物的服装。
+    .desc = 一套看起来像灵长类动物的服装。
 
 ent-ClothingOuterSuitIan = 伊恩服
     .desc = 谁是乖狗狗？
@@ -145,46 +145,46 @@ ent-ClothingOuterWinterCoat = 冬季大衣
     .desc = 用“合成”动物毛皮制成的厚重大衣。
 
 ent-ClothingOuterWinterCoatToggleable = 带兜帽的冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterAtmos = 大气冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterBar = 酒保冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterCap = 舰长冬季大衣
-    .desc = 结实的大衣，暖和的大衣，但不是装甲大衣。
+    .desc = 一件结实的大衣，一件保暖的大衣，但不是装甲大衣。
 
 ent-ClothingOuterWinterCargo = 货运部冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterCE = 工程主管冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterCentcom = 中央指挥部冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterChef = 厨师冷库大衣
     .desc = 专为冷库工作设计的大衣，冷血的蜥蜴人厨师尤其需要它。
 
 ent-ClothingOuterWinterChem = 化学冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterCMO = 医疗主管冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterClown = 小丑冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterEngi = 工程部冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterGen = 遗传学冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterHoP = 人事主管冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterHoS = 安保主管装甲冬季大衣
     .desc = 结实实用的冬季大衣，可保护安保主管免受押往禁闭室的威胁和失温事故伤害。
@@ -193,40 +193,40 @@ ent-ClothingOuterWinterHoSUnarmored = 安保主管冬季大衣
     .desc = 结实又暖和，但没有装甲。
 
 ent-ClothingOuterWinterHydro = 水培冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterJani = 清洁工冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterMed = 医疗部冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterMime = 哑剧演员冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterMiner = 采矿冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterPara = 急救员冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterQM = 军需官冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterRD = 研究主管冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterRobo = 机器人学冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterSci = 科研部冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterSec = 安保部冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterViro = 病毒学冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterWarden = 典狱长装甲冬季大衣
     .desc = 结实实用的冬季大衣，可保护典狱长免受禁闭室相关威胁和失温事故伤害。
@@ -250,44 +250,44 @@ ent-ClothingOuterWinterWeb = 蛛网冬季大衣
     .desc = 摸起来像茧的内壁，不过这并不会让你待在茧里时少害怕一点。
 
 ent-ClothingOuterWinterColorBlack = 黑色冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterColorPurple = 紫色冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterColorRed = 红色冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterColorBlue = 蓝色冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterColorBrown = 棕色冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterColorGray = 灰色冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterColorGreen = 绿色冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterColorLightBrown = 浅棕色冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterColorOrange = 橙色冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterColorWhite = 白色冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWinterColorYellow = 黄色冬季大衣
-    .desc = 用“合成”动物毛皮制成的厚重夹克。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 
 ent-ClothingShoesBootsWork = 工作靴
     .desc = 专为一线蓝领准备的工程系带工作靴。
 
 ent-ClothingShoesBootsJack = 军靴
-    .desc = 纳米传讯配发的安保战斗靴，适用于战斗场景或战斗状况。无时无刻不在战斗。 # SL
+    .desc = 纳米传讯配发的安保战斗靴，适用于战斗场景或战斗状况。无时无刻不在战斗。
 
 ent-ClothingShoesBootsSalvage = 打捞靴
     .desc = 带钢包头的打捞靴，适合在危险环境中进行打捞。
@@ -308,22 +308,22 @@ ent-ClothingShoesBootsLaceup = 系带鞋
     .desc = 时尚巅峰，而且出厂前就擦亮了！
 
 ent-ClothingShoesBootsWinter = 冬靴
-    .desc = 毛茸茸的靴子，助你熬过最严寒的冬天。
+    .desc = 毛茸茸的靴子，帮你熬过最寒冷的严冬。
 
 ent-ClothingShoesBootsWinterCargo = 货运部冬靴
-    .desc = 毛茸茸的靴子，助你熬过最严寒的冬天。
+    .desc = 毛茸茸的靴子，帮你熬过最寒冷的严冬。
 
 ent-ClothingShoesBootsWinterEngi = 工程部冬靴
-    .desc = 毛茸茸的靴子，助你熬过最严寒的冬天。
+    .desc = 毛茸茸的靴子，帮你熬过最寒冷的严冬。
 
 ent-ClothingShoesBootsWinterMed = 医疗部冬靴
-    .desc = 毛茸茸的靴子，助你熬过最严寒的冬天。
+    .desc = 毛茸茸的靴子，帮你熬过最寒冷的严冬。
 
 ent-ClothingShoesBootsWinterSci = 科研部冬靴
-    .desc = 毛茸茸的靴子，助你熬过最严寒的冬天。
+    .desc = 毛茸茸的靴子，帮你熬过最寒冷的严冬。
 
 ent-ClothingShoesBootsWinterSec = 安保部冬靴
-    .desc = 毛茸茸的靴子，助你熬过最严寒的冬天。
+    .desc = 毛茸茸的靴子，帮你熬过最寒冷的严冬。
 
 ent-ClothingShoesBootsWinterSyndicate = 辛迪加冬靴
     .desc = 耐用的厚重靴子，看起来像“辛迪乐园”的周边商品。
@@ -335,41 +335,41 @@ ent-ClothingShoesBootsCowboyBrown = 棕色牛仔靴
     .desc = 靴刺走起来叮叮当当，或者当当叮叮。
 
 ent-ClothingShoesBootsCowboyBlack = 黑色牛仔靴
-    .desc = 靴上的马刺叮铃作响，或是咣啷作响。
+    .desc = 靴子上的马刺叮当作响。
 
 ent-ClothingShoesBootsCowboyWhite = 白色牛仔靴
-    .desc = 靴上的马刺叮铃作响，或是咣啷作响。
+    .desc = 靴子上的马刺叮当作响。
 
 ent-ClothingShoesBootsCowboyFancy = 华丽牛仔靴
-    .desc = 靴上的马刺叮铃作响，或是咣啷作响。
+    .desc = 靴子上的马刺叮当作响。
 
 
 ent-ClothingShoesColorBlack = 黑色鞋
-    .desc = 时髦的黑色鞋。
+    .desc = 时髦的黑色鞋子。
 
 ent-ClothingShoesColorWhite = 白色鞋
     .desc = 办公室圣诞派对上可别把它脱下来。
 
 ent-ClothingShoesColorBlue = 蓝色鞋
-    .desc = 时髦的蓝色鞋。
+    .desc = 时髦的蓝色鞋子。
 
 ent-ClothingShoesColorBrown = 棕色鞋
     .desc = 一双棕色鞋。
 
 ent-ClothingShoesColorGreen = 绿色鞋
-    .desc = 时髦的绿色鞋。
+    .desc = 时髦的绿色鞋子。
 
 ent-ClothingShoesColorOrange = 橙色鞋
-    .desc = 时髦的橙色鞋。
+    .desc = 时髦的橙色鞋子。
 
 ent-ClothingShoesColorRed = 红色鞋
-    .desc = 时髦的红色鞋。
+    .desc = 时髦的红色鞋子。
 
 ent-ClothingShoesColorYellow = 黄色鞋
-    .desc = 时髦的黄色鞋。
+    .desc = 时髦的黄色鞋子。
 
 ent-ClothingShoesColorPurple = 紫色鞋
-    .desc = 时髦的紫色鞋。
+    .desc = 时髦的紫色鞋子。
 
 
 ent-ClothingShoesBootsMagBase = 磁力靴
@@ -456,9 +456,9 @@ ent-ClothingShoesWizard = 巫师鞋
     .desc = 一双魔法鞋。
 
 ent-ClothingShoesChameleon = 黑色鞋
-    .desc = 时髦的黑色鞋。
+    .desc = 时髦的黑色鞋子。
 
-ent-ClothingShoesChameleonNoSlips = 黑色鞋 #actual name and description in uplink_catalog.yml
+ent-ClothingShoesChameleonNoSlips = 黑色鞋
     .desc = 时髦的黑色鞋。
 
 ent-ClothingShoesJester = 弄臣鞋
@@ -531,28 +531,28 @@ ent-ClothingUniformJumpskirtYellowOldDress = 黄色古典连衣裙
 
 
 ent-ClothingUniformJumpskirtColorWhite = 白色连衣裙制服
-    .desc = 通用白色连衣裙制服，没有职级标识。
+    .desc = 一条无军衔标识的通用白色连体裙。
 
 ent-ClothingUniformJumpskirtColorGrey = 灰色连衣裙制服
     .desc = 雅致的灰色连衣裙制服，让你想起过去的美好时光。
 
 ent-ClothingUniformJumpskirtColorBlack = 黑色连衣裙制服
-    .desc = 通用黑色连衣裙制服，没有职级标识。
+    .desc = 一条无军衔标识的通用黑色连体裙。
 
 ent-ClothingUniformJumpskirtColorBlue = 蓝色连衣裙制服
-    .desc = 通用蓝色连衣裙制服，没有职级标识。
+    .desc = 一条无军衔标识的通用蓝色连体裙。
 
 ent-ClothingUniformJumpskirtColorDarkBlue = 深蓝色连衣裙制服
-    .desc = 通用深蓝色连衣裙制服，没有职级标识。
+    .desc = 一条无军衔标识的通用深蓝色连体裙。
 
 ent-ClothingUniformJumpskirtColorTeal = 青绿色连衣裙制服
-    .desc = 通用青绿色连衣裙制服，没有职级标识。
+    .desc = 一条无军衔标识的通用青绿色连体裙。
 
 ent-ClothingUniformJumpskirtColorGreen = 绿色连衣裙制服
-    .desc = 通用绿色连衣裙制服，没有职级标识。
+    .desc = 一条无军衔标识的通用绿色连体裙。
 
 ent-ClothingUniformJumpskirtColorDarkGreen = 深绿色连衣裙制服
-    .desc = 通用深绿色连衣裙制服，没有职级标识。
+    .desc = 一条无军衔标识的通用深绿色连体裙。
 
 ent-ClothingUniformJumpskirtColorOrange = 橙色连衣裙制服
     .desc = 别穿着它靠近疑神疑鬼的安保干员。
@@ -561,50 +561,50 @@ ent-ClothingUniformJumpskirtColorPink = 粉色连衣裙制服
     .desc = 光是看着它，你就觉得自己<i>美极了</i>。
 
 ent-ClothingUniformJumpskirtColorRed = 红色连衣裙制服
-    .desc = 通用红色连衣裙制服，没有职级标识。
+    .desc = 一条无军衔标识的通用红色连体裙。
 
 ent-ClothingUniformJumpskirtColorYellow = 黄色连衣裙制服
-    .desc = 通用黄色连衣裙制服，没有职级标识。
+    .desc = 一条无军衔标识的通用黄色连体裙。
 
 ent-ClothingUniformJumpskirtColorPurple = 紫色连衣裙制服
     .desc = 通用浅紫色连衣裙制服，没有职级标识。
 
 ent-ClothingUniformJumpskirtColorLightBrown = 浅棕色连衣裙制服
-    .desc = 通用浅棕色连衣裙制服，没有职级标识。
+    .desc = 一条无军衔标识的通用浅棕色连体裙。
 
 ent-ClothingUniformJumpskirtColorBrown = 棕色连衣裙制服
-    .desc = 通用棕色连衣裙制服，没有职级标识。
+    .desc = 一条无军衔标识的通用棕色连体裙。
 
 ent-ClothingUniformJumpskirtColorMaroon = 栗色连衣裙制服
-    .desc = 通用栗色连衣裙制服，没有职级标识。
+    .desc = 一条无军衔标识的通用栗色连体裙。
 
 ent-ClothingUniformJumpskirtColorRainbow = 彩虹色连衣裙制服
     .desc = 五彩缤纷的连衣裙制服！
 
 
 ent-ClothingUniformJumpsuitColorWhite = 白色连体衣
-    .desc = 通用白色连体衣，没有职级标识。
+    .desc = 一件没有任何军衔标记的通用白色连体衣。
 
 ent-ClothingUniformJumpsuitColorGrey = 灰色连体衣
     .desc = 雅致的灰色连体衣，让你想起过去的美好时光。
 
 ent-ClothingUniformJumpsuitColorBlack = 黑色连体衣
-    .desc = 通用黑色连体衣，没有职级标识。
+    .desc = 一件没有任何军衔标记的通用黑色连体衣。
 
 ent-ClothingUniformJumpsuitColorBlue = 蓝色连体衣
-    .desc = 通用蓝色连体衣，没有职级标识。
+    .desc = 一件没有任何军衔标记的通用蓝色连体衣。
 
 ent-ClothingUniformJumpsuitColorDarkBlue = 深蓝色连体衣
-    .desc = 通用深蓝色连体衣，没有职级标识。
+    .desc = 一件没有任何军衔标记的通用深蓝色连体衣。
 
 ent-ClothingUniformJumpsuitColorTeal = 青绿色连体衣
-    .desc = 通用青绿色连体衣，没有职级标识。
+    .desc = 一件没有任何军衔标记的通用青绿色连体衣。
 
 ent-ClothingUniformJumpsuitColorGreen = 绿色连体衣
-    .desc = 通用绿色连体衣，没有职级标识。
+    .desc = 一件没有任何军衔标记的通用绿色连体衣。
 
 ent-ClothingUniformJumpsuitColorDarkGreen = 深绿色连体衣
-    .desc = 通用深绿色连体衣，没有职级标识。
+    .desc = 一件没有任何军衔标记的通用深绿色连体衣。
 
 ent-ClothingUniformJumpsuitColorOrange = 橙色连体衣
     .desc = 别穿着它靠近疑神疑鬼的安保干员。
@@ -613,22 +613,22 @@ ent-ClothingUniformJumpsuitColorPink = 粉色连体衣
     .desc = 光是看着它，你就觉得自己<i>美极了</i>。
 
 ent-ClothingUniformJumpsuitColorRed = 红色连体衣
-    .desc = 通用红色连体衣，没有职级标识。
+    .desc = 一件没有任何军衔标记的通用红色连体衣。
 
 ent-ClothingUniformJumpsuitColorYellow = 黄色连体衣
-    .desc = 通用黄色连体衣，没有职级标识。
+    .desc = 一件没有任何军衔标记的通用黄色连体衣。
 
 ent-ClothingUniformJumpsuitColorPurple = 紫色连体衣
     .desc = 通用浅紫色连体衣，没有职级标识。
 
 ent-ClothingUniformJumpsuitColorLightBrown = 浅棕色连体衣
-    .desc = 通用浅棕色连体衣，没有职级标识。
+    .desc = 一件没有任何军衔标记的通用浅棕色连体衣。
 
 ent-ClothingUniformJumpsuitColorBrown = 棕色连体衣
-    .desc = 通用棕色连体衣，没有职级标识。
+    .desc = 一件没有任何军衔标记的通用棕色连体衣。
 
 ent-ClothingUniformJumpsuitColorMaroon = 栗色连体衣
-    .desc = 通用栗色连体衣，没有职级标识。
+    .desc = 一件没有任何军衔标记的通用栗色连体衣。
 
 ent-ClothingUniformColorRainbow = 彩虹色连体衣
     .desc = 五彩缤纷的连体衣！
@@ -656,7 +656,7 @@ ent-ClothingUniformJumpskirtChef = 厨师制服
     .desc = 做饭少不了它。
 
 ent-ClothingUniformJumpskirtChemistry = 化学连衣裙制服
-    .desc = 这件制服上有些奇怪的污渍。嗯。
+    .desc = 这条连体裙上有些奇怪的污渍。嗯。
 
 ent-ClothingUniformJumpskirtVirology = 病毒学连衣裙制服
     .desc = 采用能特别抵御生物危害的纤维制成，并带有病毒学家职级条纹。
@@ -698,7 +698,7 @@ ent-ClothingUniformJumpskirtHydroponics = 水培连衣裙制服
     .desc = 有股浓重的土腥味。希望只是沾了泥，而不是别的脏东西。
 
 ent-ClothingUniformJumpskirtJanitor = 清洁工连衣裙制服
-    .desc = 属于那个拿着拖把的倒霉蛋的制服。
+    .desc = 给拿着拖把的可怜虫穿的连体短裙。
 
 ent-ClothingUniformJumpskirtMedicalDoctor = 医师连衣裙制服
     .desc = 采用能略微抵御生物危害的特殊纤维制成，胸前十字表明穿戴者受过医疗训练。
@@ -731,7 +731,7 @@ ent-ClothingUniformJumpskirtRoboticist = 机器人专家连衣裙制服
     .desc = 显瘦黑色款，接缝经过加固，非常适合工业作业。
 
 ent-ClothingUniformJumpskirtSec = 安保部连衣裙制服
-    .desc = 由坚韧材料制成的制服，防护性能可靠。
+    .desc = 由坚固材料制成的裙装，提供可靠的防护。
 
 ent-ClothingUniformJumpskirtWarden = 典狱长制服
     .desc = 一件正式的安保制服，配有纳米传讯皮带扣。
@@ -866,7 +866,7 @@ ent-ClothingUniformJumpsuitChiefEngineer = 工程主管连体衣
 ent-ClothingUniformJumpsuitChiefEngineerTurtle = 工程主管高领衫
     .desc = 专为工程部工作环境设计的黄色高领衫。
 
-ent-ClothingUniformJumpsuitChaplain = 牧师连体衣 # Starlight: chaplain's -> chaplain
+ent-ClothingUniformJumpsuitChaplain = 牧师连体衣
     .desc = 宗教人士常穿的黑色连体衣。
 
 ent-ClothingUniformJumpsuitCentcomAgent = 中央指挥部特工连体衣
@@ -882,7 +882,7 @@ ent-ClothingUniformJumpsuitChef = 厨师制服
     .desc = 做饭少不了它。
 
 ent-ClothingUniformJumpsuitChemistry = 化学连体衣
-    .desc = 这件制服上有些奇怪的污渍。嗯。
+    .desc = 这件连体衣上有一些奇怪的污渍。嗯。
 
 ent-ClothingUniformJumpsuitVirology = 病毒学连体衣
     .desc = 采用能特别抵御生物危害的纤维制成，并带有病毒学家职级条纹。
@@ -942,7 +942,7 @@ ent-ClothingUniformJumpsuitHydroponics = 水培连体衣
     .desc = 有股浓重的土腥味。希望只是沾了泥，而不是别的脏东西。
 
 ent-ClothingUniformJumpsuitJanitor = 清洁工连体衣
-    .desc = 属于那个拿着拖把的倒霉蛋的制服。
+    .desc = 给拿着拖把的可怜虫穿的连体衣。
 
 ent-ClothingUniformJumpsuitKimono = 和服
     .desc = 传统中式服装。
@@ -984,19 +984,19 @@ ent-ClothingUniformJumpsuitRoboticist = 机器人专家连体衣
     .desc = 显瘦黑色款，接缝经过加固，非常适合工业作业。
 
 ent-ClothingUniformJumpsuitSec = 安保部连体衣
-    .desc = 由坚韧材料制成的制服，防护性能可靠。
+    .desc = 一件由坚固材料制成的连体衣，提供强韧的保护。
 
 ent-ClothingUniformJumpsuitSecBlue = 蓝衬衫配领带
     .desc = 我现在有点忙，卡尔霍恩。
 
 ent-ClothingUniformJumpsuitSecGrey = 灰色安保连体衣
-    .desc = 昔日的战术遗物，那时纳米传讯还没发现把制服染红比洗掉血迹更便宜。 # SL
+    .desc = 昔日的战术遗物，那时纳米传讯还没发现把制服染红比洗掉血迹更便宜。
 
 ent-ClothingUniformSecurityTrooper = 纳米传讯骑警制服
-    .desc = 配发给纳米传讯骑警的正式制服，通常还配一辆车。 # SL
+    .desc = 配发给纳米传讯骑警的正式制服，通常还配一辆车。
 
 ent-ClothingUniformJumpsuitWarden = 典狱长制服
-    .desc = 安保干员的正式制服，配有纳米传讯腰带扣。 # SL
+    .desc = 安保干员的正式制服，配有纳米传讯腰带扣。
 
 ent-ClothingUniformOveralls = 工装背带裤
     .desc = 非常适合户外工作。

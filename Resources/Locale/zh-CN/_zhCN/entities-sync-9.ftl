@@ -419,16 +419,16 @@ ent-VocalCyberTongue = 赛博发声义舌
     .desc = 一条通过手术植入的赛博舌头，具备完整活动范围，还带有一些味觉感受器。它能让你模仿任何类人生物物种的发声习惯。
 
 ent-WallBrass = 黄铜墙
-    .desc = 把空气挡在里面，把助理挡在外面。
+    .desc = 把空气关在里面，把助理挡在外面。
 
 ent-WallBrassDiagonal = 黄铜墙
-    .desc = 把空气挡在里面，把助理挡在外面。
+    .desc = 把空气关在里面，把助理挡在外面。
 
 ent-WallReinforcedBrass = 加固黄铜墙
-    .desc = 把空气挡在里面，把助理挡在外面。
+    .desc = 把空气关在里面，把助理挡在外面。
 
 ent-WallReinforcedBrassDiagonal = 加固黄铜墙
-    .desc = 把空气挡在里面，把助理挡在外面。
+    .desc = 把空气关在里面，把助理挡在外面。
 
 ent-WallStainFireEffect = 火焰
     .desc = 哎呀……

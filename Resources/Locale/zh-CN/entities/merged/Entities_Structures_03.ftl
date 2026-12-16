@@ -136,12 +136,12 @@ ent-BarSignMaltroach = 麦芽蟑螂
     .desc = 吱！
 
 ent-BarSignWhiskeyEchoes = 威士忌回声
-    .desc = 为精英特工打造的精英酒吧——等等，这里是纳米传讯空间站。这个招牌为什么会在数据库里？ # SL
+    .desc = 为精英特工打造的精英酒吧——等等，这里是纳米传讯空间站。这个招牌为什么会在数据库里？
 
 ent-BlankFlag = 空白旗帜
     .desc = 一块白布。绝对不是法国国旗。
 
-ent-NTFlag = 纳米传讯旗帜 # SL
+ent-NTFlag = 纳米传讯旗帜
     .desc = 荣耀归于 NT！等等，他们真给一家公司做了面旗？
 
 ent-SyndieFlag = 辛迪加旗帜
@@ -198,8 +198,8 @@ ent-PaintingOlympia = 《奥林匹亚》
 ent-PaintingSaturn = 《农神吞噬其子》
     .desc = 这幅画描绘了一个正在吞食人类尸体的巨人，他眼神骇人。
 
-ent-PaintingSleepingGypsy = 《沉睡的游牧者》 #SL Edit g to nomad
-    .desc = 这幅画描绘了一位在沙漠中枕着行李沉睡的游牧者，一头狮子站在其身后。 #Sl edit g to nomad
+ent-PaintingSleepingGypsy = 《沉睡的游牧者》
+    .desc = 这幅画描绘了一位在沙漠中枕着行李沉睡的游牧者，一头狮子站在其身后。
 
 ent-PaintingRedBlueYellow = 《红黄蓝的构成》
     .desc = 这幅画由若干方块组成，方块中填着平坦的色块。
@@ -238,13 +238,13 @@ ent-PosterContrabandSmoke = 《烟》
     .desc = 一张为竞争对手公司的香烟品牌打广告的海报。
 
 ent-PosterContrabandMissingGloves = 《失踪的绝缘手套》
-    .desc = “这张海报提及了纳米传讯削减绝缘手套采购经费后引发的轩然大波。” # SL
+    .desc = “这张海报提及了纳米传讯削减绝缘手套采购经费后引发的轩然大波。”
 
 ent-PosterContrabandHackingGuide = 《破解指南》
-    .desc = “这张海报详细介绍了常见纳米传讯气闸门的内部原理。遗憾的是，内容似乎过时了。” # SL
+    .desc = “这张海报详细介绍了常见纳米传讯气闸门的内部原理。遗憾的是，内容似乎过时了。”
 
 ent-PosterContrabandRIPBadger = 《安息吧，獾》
-    .desc = “这张煽动性海报提及纳米传讯对一座满是獾的空间站实施的种族灭绝。” # SL
+    .desc = “这张煽动性海报提及纳米传讯对一座满是獾的空间站实施的种族灭绝。”
 
 ent-PosterContrabandAmbrosiaVulgaris = 寻常神馐草
     .desc = 老兄，这张海报看起来可真迷幻。
@@ -259,7 +259,7 @@ ent-PosterContrabandTools = 《工具》
     .desc = 这张海报看起来像工具广告，实际上是在暗讽中央指挥部的那些“工具人”。
 
 ent-PosterContrabandPower = 《权力》
-    .desc = “一张宣称权力中心并不在纳米传讯手中的海报。” # SL
+    .desc = “一张宣称权力中心并不在纳米传讯手中的海报。”
 
 ent-PosterContrabandSpaceCube = 《太空立方体》
     .desc = 太空人无视自然和谐的六面太空立方创世论，既愚钝无知，又受奇点教育而变得愚蠢邪恶。
@@ -280,7 +280,7 @@ ent-PosterContrabandKosmicheskayaStantsiya = 《宇宙空间站 13 不存在》
     .desc = 一张嘲讽中央指挥部否认 13 号空间站附近存在废弃空间站的海报。
 
 ent-PosterContrabandRebelsUnite = 《反抗者联合起来》
-    .desc = “一张敦促观看者反抗纳米传讯的海报。” # SL
+    .desc = “一张敦促观看者反抗纳米传讯的海报。”
 
 ent-PosterContrabandC20r = C-20r
     .desc = 一张斯卡伯勒武器公司 C-20r 的广告海报。
@@ -409,7 +409,7 @@ ent-PosterLegitHereForYourSafety = 《为了你的安全》
     .desc = 一张歌颂空间站安保力量的海报。
 
 ent-PosterLegitNanotrasenLogo = 《纳米传讯标志》
-    .desc = “一张印有纳米传讯标志的海报。” # SL
+    .desc = “一张印有纳米传讯标志的海报。”
 
 ent-PosterLegitCleanliness = 《清洁》
     .desc = 一张警告卫生不良危害的海报。
@@ -481,16 +481,16 @@ ent-PosterLegitCohibaRobustoAd = 《高希霸罗布图广告》
     .desc = 高希霸罗布图，有格调的雪茄。
 
 ent-PosterLegit50thAnniversaryVintageReprint = 《五十周年复古再版》
-    .desc = “一张 2505 年海报的再版，用以纪念纳米传讯旗下纳米海报制造公司成立五十周年。” # SL
+    .desc = “一张 2505 年海报的再版，用以纪念纳米传讯旗下纳米海报制造公司成立五十周年。”
 
 ent-PosterLegitFruitBowl = 《水果碗》
     .desc = 简单，却令人赞叹。
 
 ent-PosterLegitPDAAd = 《PDA 广告》
-    .desc = “一张宣传纳米传讯供应商最新款 PDA 的海报。” # SL
+    .desc = “一张宣传纳米传讯供应商最新款 PDA 的海报。”
 
 ent-PosterLegitEnlist = 《入伍》
-    .desc = “今天就加入纳米传讯特种部队！” #starlight
+    .desc = “今天就加入纳米传讯特种部队！”
 
 ent-PosterLegitNanomichiAd = 《纳米道广告》
     .desc = 一张宣传纳米道牌录音带的海报。
@@ -505,7 +505,7 @@ ent-PosterLegitTheOwl = 《猫头鹰》
     .desc = 猫头鹰会竭尽全力保护空间站。你会吗？
 
 ent-PosterLegitNoERP = 禁止 ERP
-    .desc = “这张海报提醒船员，纳米传讯空间站禁止色情与淫秽内容。” # SL
+    .desc = “这张海报提醒船员，纳米传讯空间站禁止色情与淫秽内容。”
 
 ent-PosterLegitCarbonDioxide = 《二氧化碳》
     .desc = 这张科普海报向观看者讲解什么是二氧化碳。
@@ -514,7 +514,7 @@ ent-PosterLegitDickGumshue = 《迪克·冈舒》
     .desc = 一张宣传老鼠侦探迪克·冈舒冒险故事的海报，鼓励船员让正义的铁拳砸向破坏电线者。
 
 ent-PosterLegitThereIsNoGasGiant = 《不存在气态巨行星》
-    .desc = “纳米传讯向所有空间站发放了这样的海报，提醒人们有关气态巨行星的传言纯属虚构。” # SL
+    .desc = “纳米传讯向所有空间站发放了这样的海报，提醒人们有关气态巨行星的传言纯属虚构。”
 
 ent-PosterLegitJustAWeekAway = 《只差一周……》
     .desc = 一张宣传某个长期延期项目的海报，它依然声称项目“只差一周……”
@@ -546,7 +546,7 @@ ent-PosterLegitSafetyMothMeth = 《安全蛾——甲基苯丙胺》
 ent-PosterLegitSafetyMothHardhat = 《安全蛾——安全帽》
     .desc = 这张科普海报用安全蛾™提醒观看者在危险区域佩戴安全帽。“就像给你的脑袋装了盏灯！”
 
-ent-PosterLegitVacation = “纳米传讯公司福利：度假” # SL
+ent-PosterLegitVacation = “纳米传讯公司福利：度假”
     .desc = 这张科普海报介绍了 NT 公司福利计划提供的部分奖品，包括两人前往度假世界伊狄勒斯享受两周假期。
 
 ent-PosterLegitPeriodicTable = 《元素周期表》
@@ -555,8 +555,8 @@ ent-PosterLegitPeriodicTable = 《元素周期表》
 ent-PosterLegitRenault = 《雷诺海报》
     .desc = 嗷。
 
-ent-PosterLegitNTTGC = “纳米传讯战术游戏卡牌” # SL
-    .desc = “纳米传讯 TCG 卡牌的广告：多买点卡。” # SL
+ent-PosterLegitNTTGC = “纳米传讯战术游戏卡牌”
+    .desc = “纳米传讯 TCG 卡牌的广告：多买点卡。”
 
 ent-PosterLegitSafetyMothSSD = 《安全蛾——太空睡眠障碍》
     .desc = 这张科普海报用安全蛾™向观看者介绍太空睡眠障碍（SSD），患者会停止对外界作出反应。“请小心照料 SSD 船员！他们随时可能醒来！”
@@ -621,8 +621,8 @@ ent-SignDirectionalBridge = 舰桥方向牌
 ent-SignDirectionalBrig = 禁闭区方向牌
     .desc = 指向禁闭区所在方向的指示牌。
 
-ent-SignDirectionalChapel = 神龛方向牌 # Starlight: Chapel -> Shrine
-    .desc = 指向神龛所在方向的指示牌。 # Starlight: Chapel -> Shrine
+ent-SignDirectionalChapel = 神龛方向牌
+    .desc = 指向神龛所在方向的指示牌。
 
 ent-SignDirectionalChemistry = 化学实验室方向牌
     .desc = 指向化学实验室所在方向的指示牌。
@@ -747,8 +747,8 @@ ent-SignCargo = 货运区标牌
 ent-SignCargoDock = 货运停靠站标牌
     .desc = 表示此处为货运停靠站的标牌。
 
-ent-SignChapel = 神龛标牌 # Starlight: Chapel -> Shrine
-    .desc = 表示此处为神龛的标牌。 # Starlight: Chapel -> Shrine
+ent-SignChapel = 神龛标牌
+    .desc = 表示此处为神龛的标牌。
 
 ent-SignChem = 化学实验室标牌
     .desc = 表示此处为化学实验室的标牌。
@@ -799,7 +799,7 @@ ent-SignGravity = 重力发生器标牌
     .desc = 表示此处为重力发生器的标牌。
 
 ent-SignHead = 部门主管标牌
-    .desc = 表示此处为纳米传讯认证部门主管居所的官方标牌。 # SL
+    .desc = 表示此处为纳米传讯认证部门主管居所的官方标牌。
 
 ent-SignHydro1 = 水培区标牌
     .desc = 表示此处为水培区的标牌。
@@ -892,7 +892,7 @@ ent-SignCryogenics = 低温材料警告标牌
     .desc = 表示存在低温材料危险的标牌。记得带件外套！
 
 ent-SignDanger = 危险警告标牌
-    .desc = 警告存在某种危险的标牌。
+    .desc = 一块警告某种危险的标牌。
 
 ent-SignExplosives = 爆炸物警告标牌
     .desc = 表示存在爆炸性材料危险的标牌。
@@ -931,7 +931,7 @@ ent-SignXenobio = 外星生物学实验室标牌
     .desc = 表示此处为外星生物学实验室的标牌。
 
 ent-SignZomlab = 丧尸实验室标牌
-    .desc = 纳米传讯一项已终止研究计划的最后遗物；该计划试图驾驭罗梅罗尔的力量。不知道结果如何…… # SL
+    .desc = 纳米传讯一项已终止研究计划的最后遗物；该计划试图驾驭罗梅罗尔的力量。不知道结果如何……
 
 ent-SignSecureMedRed = 红色管制标牌
     .desc = 表示前方为管制区域的标牌。
@@ -949,7 +949,7 @@ ent-SignMagneticsMed = 磁力标牌
     .desc = 表示此处使用磁体的标牌。
 
 ent-SignDangerMed = 危险标牌
-    .desc = 警告存在某种危险的标牌。
+    .desc = 一块警告某种形式危险的标牌。
 
 ent-ExplosivesSignMed = 爆炸物标牌
     .desc = 表示此处有爆炸性材料的标牌。
@@ -966,7 +966,7 @@ ent-SignBiohazardMed = 生物危害标牌
 ent-SignRadiationMed = 辐射标牌
     .desc = 表示存在电离辐射危险的标牌。
 
-ent-SignFlammableMed = 易燃物标牌 #when flammable component is done, this sign needs it
+ent-SignFlammableMed = 易燃物标牌
     .desc = 表示此处有易燃材料的标牌。
 
 ent-SignLaserMed = 激光标牌

@@ -282,31 +282,31 @@ ent-TapeDeckCircuitboard = 磁带卡座机器主板
     .desc = 磁带卡座的机器印刷电路板。
 
 ent-TicketBlue = 蓝色票券
-    .desc = 一张印有号码和NT标志的纸。
+    .desc = 一张印有编号和 NT 标志的纸片。
 
 ent-TicketBrown = 棕色票券
-    .desc = 一张印有号码和NT标志的纸。
+    .desc = 一张印有编号和 NT 标志的纸片。
 
 ent-TicketCyan = 青色票券
-    .desc = 一张印有号码和NT标志的纸。
+    .desc = 一张印有编号和 NT 标志的纸片。
 
 ent-TicketGold = 黄金票券
     .desc = 一张印有号码和赌场标志的金色票券。
 
 ent-TicketGreen = 绿色票券
-    .desc = 一张印有号码和NT标志的纸。
+    .desc = 一张印有编号和 NT 标志的纸片。
 
 ent-TicketOrange = 橙色票券
-    .desc = 一张印有号码和NT标志的纸。
+    .desc = 一张印有编号和 NT 标志的纸片。
 
 ent-TicketPurple = 紫色票券
-    .desc = 一张印有号码和NT标志的纸。
+    .desc = 一张印有编号和 NT 标志的纸片。
 
 ent-TicketRed = 红色票券
-    .desc = 一张印有号码和NT标志的纸。
+    .desc = 一张印有编号和 NT 标志的纸片。
 
 ent-TicketYellow = 黄色票券
-    .desc = 一张印有号码和NT标志的纸。
+    .desc = 一张印有编号和 NT 标志的纸片。
 
 ent-ToiletPaper = 卫生纸
     .desc = 单层纸，把低效做到了极致。看来公司是能省一分是一分。

@@ -34,7 +34,7 @@ ent-ClothingHeadHatHairFlowerTeal = 大气青发饰花
 ent-ClothingHeadHatHairFlowerPurple = 打捞紫发饰花
     .desc = 一朵可以插在发丝间的美丽花朵。
 
-ent-ClothingHeadHatHairFlowerGrey = 访客灰发饰花 # Starlight rename to visitor since we don't have passengers
+ent-ClothingHeadHatHairFlowerGrey = 访客灰发饰花
     .desc = 一朵可以插在发丝间的美丽花朵。
 
 ent-ClothingHeadHatHairFlowerBlack = 虚空黑发饰花
@@ -108,7 +108,7 @@ ent-TarotCardDeckBox = 大阿卡纳塔罗牌盒
 ent-TarotCardDeck = 一副牌
     .desc = 图案与色彩鲜艳夺目的纸牌，让你在等待轮到自己时也能赏心悦目。
 
-ent-WeaponNinjaChainSickle = 锁镰 # Starlight
+ent-WeaponNinjaChainSickle = 锁镰
     .desc = 一把连着蛛丝锁链的镰刀。蜘蛛氏族即使在窃取未来之时，也仍践行着古老之道。
 
 ent-BaseResearchAndDevelopmentServer = 抽象研发服务器

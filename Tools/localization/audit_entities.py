@@ -27,7 +27,7 @@ REPO = Path(__file__).resolve().parents[2]
 PROTO = REPO / "Resources/Prototypes"
 ZH = REPO / "Resources/Locale/zh-CN"
 
-ENTITY_RE = re.compile(r"^- type:\s*entity\s*$")
+ENTITY_RE = re.compile(r"^- type:\s*entity(\s+#.*)?\s*$")
 TYPE_RE = re.compile(r"^- type:")
 FIELD_RE = re.compile(r"^  (id|parent|name|description|suffix|abstract):\s*(.*)$")
 BLOCK_RE = re.compile(r"^[|>][+-]?\s*$")
@@ -50,8 +50,8 @@ def unquote(v: str) -> str:
 def parse_parents(raw: str) -> list[str]:
     raw = raw.strip()
     if raw.startswith("["):
-        raw = raw.strip("[]")
-        return [p.strip().lstrip("&*").strip() for p in raw.split(",") if p.strip()]
+        inner = raw[1 : raw.index("]")] if "]" in raw else raw[1:]
+        return [p.strip().lstrip("&*").strip() for p in inner.split(",") if p.strip()]
     raw = unquote(raw)
     return [raw.lstrip("&*").strip()] if raw else []
 

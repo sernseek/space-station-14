@@ -116,16 +116,16 @@ ent-AdmemeOxygenTankFilled = 无尽氧气罐
     .desc = 一个圆柱形氧气罐，通过蓝空间连接着一个大得多的气罐。可容纳 2³¹-1 升气体。
 
 ent-AirlockAssemblyNT = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyNTGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyService = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAssemblyServiceGlass = 气闸门组件
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCycler = 气闸循环控制器
     .desc = 循环气闸舱室。显示每扇门后的压力以及当前抽气方向。
@@ -146,33 +146,34 @@ ent-AirlockCyclerElectronics = 气闸门控制器电子元件
     .desc = 用于气闸循环控制器的电子板。
 
 ent-AirlockMaintCentralCommand = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintEVALocked = 维护通道入口
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintNTLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintVirologyLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockNT = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockNTGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockNTGlassLocked = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockNTLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockService = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockServiceGlass = 玻璃气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AloePlants = 芦荟
 
@@ -317,10 +318,10 @@ ent-BrownMushroomSeeds = 一包棕色蘑菇孢子
     .desc = 用于种植可食用棕色纽扣蘑菇的孢子。
 
 ent-BulletGrenadeBola = 绊索榴弹
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletImpactBolt = 冲击弩矢
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletKineticChain = 小型动能弩矢
     .desc = 还不算太糟，但你肯定还是不想挨上一发。
@@ -430,7 +431,7 @@ ent-CartridgeImpactBolt = 冲击弹
     .desc = 栓动武器使用的标准无壳爆炸弹药。
 
 ent-CentCommSectoralConsoleFilled = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 用这个可以同时把所有空间站的舰长烦个遍。
 
 ent-CentcommComputerCommsFilled = 中央指挥部通讯计算机
     .desc = 一台用于通过键盘向全世界发布公告的计算机。普通通讯计算机的高贵亲戚。
@@ -484,19 +485,19 @@ ent-ClaimLocationObjective = 占据地点
     .desc = 将此房间设为辛迪加的一处据点。
 
 ent-ClothingBackpackDuffelAKMSBundle = SSF旅行包
-    .desc = 用于分类收纳并携带各种物品的随身容器。
+    .desc = 印有褪色 SSF 徽记的笨重橄榄褐色旅行包。
 
 ent-ClothingBackpackERTSecurityBallisticRiflemenFilled = 应急响应队安保背包
-    .desc = 宽敞且口袋众多，供应急响应队安保干员使用。
+    .desc = 一个口袋众多的宽敞背包，由应急响应队的安保干员佩戴。
 
 ent-ClothingBackpackERTSecurityLaserBreacherFilled = 应急响应队安保背包
-    .desc = 宽敞且口袋众多，供应急响应队安保干员使用。
+    .desc = 一个口袋众多的宽敞背包，由应急响应队的安保干员佩戴。
 
 ent-ClothingBackpackERTSecurityLaserSniperFilled = 应急响应队安保背包
-    .desc = 宽敞且口袋众多，供应急响应队安保干员使用。
+    .desc = 一个口袋众多的宽敞背包，由应急响应队的安保干员佩戴。
 
 ent-ClothingBackpackERTSecurityLaserVanguardFilled = 应急响应队安保背包
-    .desc = 宽敞且口袋众多，供应急响应队安保干员使用。
+    .desc = 一个口袋众多的宽敞背包，由应急响应队的安保干员佩戴。
 
 ent-ClothingBackpackKitty = 猫咪背包
     .desc = 一个猫咪形状的痛包，专为我们当中的小可爱准备。
@@ -619,7 +620,7 @@ ent-ClothingHeadLittleDevilHorns = 小恶魔角
     .desc = 一对恶魔角，与整套装备相配！
 
 ent-ClothingHeadsetAltGorlex = 血红包耳式耳机
-    .desc = 一副用于保持通讯联络的耳机。
+    .desc = 一款升级版辛迪加模块化头戴式对讲机，可插入加密钥匙（共有 5 个钥匙槽）。
 
 ent-ClothingMaskBreathTube = 呼吸管
     .desc = 一根连接内置气瓶的细鼻管。不太舒服，还常常脱落，但如果你想让人看见你漂亮的脸蛋，那倒不错。
@@ -706,7 +707,7 @@ ent-ClothingNeckTieGrey = 灰色领带
     .desc = 潮人灰领带，让你在维护通道里也显得干练有型。
 
 ent-ClothingNeckTieRetro = 复古领带
-    .desc = 一件科学家的领带，兼具实用性与独特风格。
+    .desc = 为什么我们都得戴这些可笑的领带？
 
 ent-ClothingOuterApronSyndicate = 围裙
     .desc = 一条厚实的红色围裙，更能把你这身娇嫩的皮肉与泼溅、污垢和荆棘隔开。
@@ -742,7 +743,7 @@ ent-ClothingShoesSyndicateGaloshes = 辛迪加胶靴
     .desc = 专用防滑红色橡胶靴，旨在减少清洁工作中的工伤事故。
 
 ent-ClothingSyndiHeadHatCone = 警示锥筒
-    .desc = 一件警示锥筒，兼具实用性与独特风格。
+    .desc = 这个锥筒正试图警告你什么！
 
 ent-ClothingUnderSocksLittleAngel = 小天使袜
     .desc = 一双蓝白条纹袜子，与套装的其余部分正好相配！
@@ -903,25 +904,25 @@ ent-ComputerCommsBreakingNews = 突发新闻控制台
     .desc = 记者用来发布全站突发新闻公告的计算机。
 
 ent-ComputerCommsCargoFilled = 货运 通讯控制台
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
 ent-ComputerCommsEngineeringFilled = 工程 通讯控制台
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
 ent-ComputerCommsFilled = 通讯控制台
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
 ent-ComputerCommsMedicalFilled = 医疗 通讯控制台
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
 ent-ComputerCommsScienceFilled = 科研 通讯控制台
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
 ent-ComputerCommsSecurityFilled = 安保 通讯控制台
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
 ent-ComputerCommsServiceFilled = 服务 通讯控制台
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
 ent-ComputerSurveillanceWirelessMedTakCameraMonitor = MedTak 摄像头监视器
     .desc = 一台无线 MedTak 摄像头监视器。你在看着他们。也许吧。
@@ -1044,7 +1045,8 @@ ent-DeathRattleImplantUSSP = USSP 死亡通报器
     .desc = 若使用者陷入危急状态或死亡，该植入体会通知 USSP 无线电频道。
 
 ent-Deimplanter = MedTak 植入体取出器
-    .desc = 一支 MedTak 双用途注射器，专为取出 MedTak 皮下植入体而设计。植入体一经取出便会储存在其中，并可重新注入。\n警告：操作失误（例如选择不存在的植入体类型）会对操作者造成严重的基因创伤。
+    .desc = 一种双用途MedTak注射器，用于取出MedTak皮下植入体。植入体一旦被取出，就会储存在注射器内，并可重新注射。
+        警告：操作失误，例如选择了并不存在的植入体类型，会对操作者造成严重的基因创伤。
 
 ent-DisabilityFlag = 残障旗帜
     .desc = 并非所有残障都看得见。不，这不代表*你*是隐形的。
@@ -1053,7 +1055,7 @@ ent-DogCollarPDA = 狗项圈
     .desc = 一条结实的项圈，里面织入了一块数据板标签。
 
 ent-DoorElectronicsNT = 门控电子元件
-    .desc = 用于门控电子元件的电子元件。
+    .desc = 用于门和气闸门的电子板。
 
 ent-Doormat = 门垫
     .desc = 进门之前先擦擦脚。
@@ -1121,7 +1123,7 @@ ent-EmergencyMedipenMute = 应急医疗笔
     .desc = 一种单剂量、不可补充的医疗笔，含有肾上腺素和氨甲环酸，用于暂时稳定危重患者的病情，为他们接受适当的医疗争取时间。小心服用过量。
 
 ent-EmotionalSupportScurretIDCard = 情感支持斯库雷特 ID卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-EncryptionKeyGorlex = 戈莱克斯加密钥匙
     .desc = 一枚加密密钥，供……等等……这块芯片是谁的？
@@ -1629,7 +1631,7 @@ ent-GunSafeMelee = 近战保险柜
     .desc = 内含一套重型近战武器。
 
 ent-GunnerySergeantIDCard = 枪炮军士ID卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-GunnerySergeantPDA = 枪炮军士PDA
     .desc = 个人数字助理。
@@ -1748,7 +1750,7 @@ ent-ITGMindShieldImplant = ITG心灵护盾植入体
     .desc = 该植入体将确保对公会的忠诚，并防止心灵控制装置生效。
 
 ent-ITGMindShieldImplanter = ITG心灵护盾植入器
-    .desc = 一支专为注射皮下植入物设计的一次性注射器。
+    .desc = 一支一次性注射器，专用于注射皮下植入体。
 
 ent-IgniterFloor = 点火器
     .desc = 一种安装在地板上的点火装置。开启并通电后，它会让所在地块保持高温，足以点燃其上方任何燃烧混合物。
@@ -1778,7 +1780,7 @@ ent-K9CollarSeniorPDA = 高级 K9 项圈
     .desc = 挨过打、受过砸、已经破损，但勉强还能用。
 
 ent-K9IDCard = K9 ID卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-KillerTomatoPlants = 杀手番茄植株
 
@@ -1793,7 +1795,7 @@ ent-KoibeanPlants = 锦鲤豆植株
 ent-LaughinPeaPlants = 笑豌豆
 
 ent-LeadChemistryVial = 小瓶
-    .desc = 小瓶。
+    .desc = 一个小瓶。
 
 ent-LeaveCallingCardOnPersonObjective = 留下警告
     .desc = 此人已经越界，给他一个提醒。
@@ -1887,19 +1889,19 @@ ent-LittleDevilUniformSuit = 小恶魔连衣裙
     .desc = 一件恶魔般可爱的主题连衣裙，可与整套搭配！
 
 ent-Loadedd20Dice = d20 骰子
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一颗二十面骰。扔向 GM 的首选骰子。
 
 ent-Loadedd6Dice = d6 骰子
-    .desc = 一件用途与其名称相符的物品。
+    .desc = 一颗六面骰。基础而实用。
 
 ent-LoadoutRadioERTSec = 蓝空间配装电台
     .desc = 高度先进的蓝空间技术集成于这台电台中，让你可以呼叫多种不同的配装。
 
 ent-LockerGunnerySergeant = 枪炮军士储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerGunnerySergeantFilled = 枪炮军士储物柜
-    .desc = 纳米传讯制式储物单元。 # SL
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerMedicineJugsFilled = 药壶储物柜
     .desc = 一个预先装满药壶的储物柜。药剂师们欢呼吧！
@@ -2182,10 +2184,10 @@ ent-NeomothTippyGoloveToy = golove
     .desc = :golove:
 
 ent-NeomothTippyGosad = gosad
-    .desc = :gosad:
+    .desc = ：gosad：
 
 ent-NeomothTippyGosadToy = gosad
-    .desc = :gosad:
+    .desc = ：gosad：
 
 ent-NeomothTippyTrollface = 巨魔脸
     .desc = :tf:
@@ -2257,7 +2259,7 @@ ent-OrganXenoStomach = 胃
     .desc = 它在吞噬。
 
 ent-OrganXenoTongue = 舌头
-    .desc = 这是里面还有更多下颚的证明。
+    .desc = 这证明里面还有更多颚。
 
 ent-PKAUpgradeDamageAdv = 高级PKA改装套件（伤害）
     .desc = 伤害改装套件的高级版本，与其基础版或实验版不兼容。
@@ -2378,7 +2380,7 @@ ent-PortableATM = 便携式ATM
     .desc = 人质谈判从未如此轻松！
 
 ent-PosterLegitLawPoster = 标识装饰
-    .desc = 一件带有醒目标识或图案的装饰品。
+    .desc = 一张宣传同名律师事务所“屠夫 A. Hemmel”的海报，非常适合打赢谋杀官司！
 
 ent-PosterLegitNeverTooDead = 永远不算死透！
     .desc = 一张鼓励医疗团队无论如何都永不放弃的海报。18,000 点寒冷也敌不过 20 个带着灼伤自动治疗仪的助手！
@@ -2495,7 +2497,7 @@ ent-RadioImplantUSSP = USSP 无线电植入体
     .desc = 该植入体让你无需耳机即可收听并在 USSP 无线电频道中通话。
 
 ent-RadioImplanterUSSP = USSP 无线电植入器
-    .desc = 用于将专用皮下植入物注入体内的装置。
+    .desc = 一支紧凑的一次性注射器，专为注射皮下植入体而设计。
 
 ent-RainbowCannabisPlants = 彩虹大麻
 
@@ -2565,7 +2567,7 @@ ent-RubberStampAssistant = 助理的橡皮图章
     .desc = 用于在重要文件上盖章的橡皮图章。绿中之绿。助理的助理。助理的跟班。当你看到这枚图章，事情就要动真格了。你即将被盖章。
 
 ent-RubberStampGunnerySergeant = 枪炮中士的橡皮图章
-    .desc = 一枚用于在重要文件上盖章的橡皮章。
+    .desc = 用于给重要文件盖章的橡皮章。
 
 ent-RubberStampGunnerySergeantFake = 假的枪炮中士橡皮图章
     .desc = 用来伪造重要文件的橡皮印章。但愿没人看得太仔细。
@@ -2594,19 +2596,19 @@ ent-SeniorAtmosPDA = 高级大气技师 PDA
     .desc = 闻起来像加压湮灭的荣光，以及钢铁化为炉渣的恶臭。
 
 ent-SeniorK9IDCard = 高级 K9 ID卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-SharpPaper = 纸
-    .desc = 一张薄如剃刀的白纸。
+    .desc = 一张白纸，薄得跟剃刀似的。
 
 ent-SheetChitin = 几丁质蜡
-    .desc = 一张金属板，在空间站内用途广泛。
+    .desc = 一片金属，空间站上常用于各种用途。
 
 ent-SheetChitin1 = 几丁质蜡
-    .desc = 一张金属板，在空间站内用途广泛。
+    .desc = 一片金属，空间站上常用于各种用途。
 
 ent-SheetChitin10 = 几丁质蜡
-    .desc = 一张金属板，在空间站内用途广泛。
+    .desc = 一片金属，空间站上常用于各种用途。
 
 ent-ShippingContainerBloodRedFilled = 货运集装箱
     .desc = 加固钢架，扛得住战斗中被爆炸气浪掀来掀去。
@@ -2651,7 +2653,7 @@ ent-SnapshotPhotograph = 照片
     .desc = 一张照片，拍的是某人觉得值得记住的东西。
 
 ent-SolgovComputerCommsFilled = 功能设备
-    .desc = 一台用于执行其标示功能的设备。
+    .desc = 一台用于通过键盘发布全站公告、设置相应警报等级并呼叫紧急撤离穿梭机的计算机。
 
 ent-SolutionOrganBrain = 溶液
 
@@ -2681,7 +2683,7 @@ ent-SpearAthena = 雅典娜
 ent-SpearMintPlants = 长矛薄荷树
 
 ent-StationAiIDCard = 空间站 AI ID卡
-    .desc = 用于进入空间站各处的必备卡片。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-StationRadioMixer = 电台混音台
     .desc = 空间站电台的调音台。可调节每路播放器、主持人声音以及整体广播的音量。
@@ -2734,7 +2736,7 @@ ent-SyndicateMindShieldImplant = 辛迪加心灵护盾植入体
     .desc = 该植入体会确保对辛迪加的忠诚。侵犯了心灵护盾的商标权。
 
 ent-SyndicateMindShieldImplanter = 辛迪加心灵护盾植入器
-    .desc = 一种小巧的一次性注射器，专为注射皮下植入物而设计。用完后记得拿肥皂好好刷洗，清除残留的 DNA！
+    .desc = 一款专为注射皮下植入物而设计的紧凑型一次性注射器。使用后务必用肥皂擦洗以去除残留 DNA！
 
 ent-TableBrassFlipped = 翻倒的黄铜桌
     .desc = 被推到一侧当作掩体使用。穿过它的射击有时打不中。
@@ -2867,7 +2869,7 @@ ent-TwistyCube = 扭扭魔方
     .desc = 4.325×10¹⁹ 种不同组合！
 
 ent-USSPDeathRattleImplanter = SKB 临终遗言植入器
-    .desc = 用于将专用皮下植入物注入体内的装置。
+    .desc = 一支专供 SKB 特工注射皮下植入物的一次性易碎注射器。使用后溶解。
 
 ent-UniformScrubsSkirtColorCybersun = 赛博太阳手术裙
     .desc = 赛博太阳生物技术部门的官方制服。
@@ -2908,7 +2910,7 @@ ent-WeaponEnergyTurretStatusPanel = 哨戒炮台状态面板
     .desc = 一种只能读取的壁挂式界面，用于监视已连接的哨戒炮台及控制面板设置。
 
 ent-WeaponEnergyTurretStatusPanelElectronics = 哨戒炮塔控制面板电子元件
-    .desc = 用于哨戒炮塔控制面板电子元件的电子元件。
+    .desc = 用于哨戒炮塔控制面板的电子板。
 
 ent-WeaponGrapplingGunSyndie = 抓钩枪
     .desc = 这把抓钩枪沉甸甸的……你很好奇里面到底装了什么。
@@ -2923,19 +2925,19 @@ ent-WeaponLightMachineGunBlackstarMG42 = 黑星 MG-42
     .desc = 一把黑星弹链供弹机枪，配有长通风枪管套、折叠两脚架和深色木质枪身。使用标准 .30 步枪弹链盒供弹。
 
 ent-WeaponMeleeBoxcutterSyndi = 美工刀
-    .desc = 一件用途鲜明的武器；使用时请留意其弹药、射程与安全风险。
+    .desc = 总会不小心割坏盒子里装的东西。
 
 ent-WeaponPistolBolt = 栓动手枪
     .desc = 一把紧凑型手枪，发射爆炸冲击弹，具备完整步枪的威力，代价是射速和弹药容量。别让手腕承受太多。
 
 ent-WeaponPistolPDW9 = PDW-9 泰瑟手枪
-    .desc = 一件用途鲜明的武器；使用时请留意其弹药、射程与安全风险。
+    .desc = 经典纳米传讯军官手枪造型中的紧凑脉冲核心。关键不在于枪有多大，而在于它能在人身上打出多大的洞。
 
 ent-WeaponPistolPDW9TaserBorg = PDW-9 内置泰瑟
-    .desc = 一件用途鲜明的武器；使用时请留意其弹药、射程与安全风险。
+    .desc = 直接集成在安保赛博格底盘中的自充电 PDW-9 泰瑟。致命模式需要红色警戒或更高等级。
 
 ent-WeaponPistolStechkinAPS = APS 武器
-    .desc = 一件用途鲜明的武器；使用时请留意其弹药、射程与安全风险。
+    .desc = 配发给 SNKVD 精英和高官的高品质枪械。一半是手枪，一半是结案陈词。使用 .40 弹药。
 
 ent-WeaponRegulator = 调校者
     .desc = Vulkan 工业针对标准评估工具的竞品，更适合用在更耐用的产品上。
@@ -2944,13 +2946,14 @@ ent-WeaponRifleBolt = 栓动步枪
     .desc = 一把威力惊人且坚固的步枪，ITG 常用于其边境后勤护卫队和打捞队。发射大口径爆炸冲击弹。小心后坐力。
 
 ent-WeaponRifleIK60 = IK-60 激光卡宾枪
-    .desc = 一件用途鲜明的武器；使用时请留意其弹药、射程与安全风险。
+    .desc = 一种短小紧凑、形似步枪的卡宾枪，更依赖电池供能的弹药，而非内置电池。纳米传讯太空部队在战斗行动中使用。
 
 ent-WeaponRifleLr30 = 30 武器
-    .desc = 一件用途鲜明的武器；使用时请留意其弹药、射程与安全风险。
+    .desc = 带有致命模式的能量卡宾枪。
 
 ent-WeaponRifleVerdict = 裁决
-    .desc = 一把紧凑型重型步枪，其独特的枪声即为法律已经作出裁决的信号。\n发射 .45 马格南弹。
+    .desc = 一把紧凑型重型步枪，其独特的枪声象征着法律已经作出裁决。
+        口径为 .45 Magnum。
 
 ent-WeaponSPKA = SPKA
     .desc = 在近距离连发一轮低伤害的动能弹。
@@ -2958,7 +2961,7 @@ ent-WeaponSPKA = SPKA
 ent-WeaponSniperEnergy = 武器“LWAP”
 
 ent-WeaponSubMachineGunEnergy = 原型 5X 能量枪
-    .desc = 一件用途鲜明的武器；使用时请留意其弹药、射程与安全风险。
+    .desc = 独一无二的原型能量冲锋枪。它能提供高能火力，并拥有强大的自充能能力。
 
 ent-Weaponpkashotgun = VM97
     .desc = 火神型号 2497“残骸清扫者”，被魔改加装了一柄用胶带缠上的碾压匕首，用于刺击和撬动。
@@ -2984,3 +2987,86 @@ ent-ZoneMarkerDetective = 区域标记（侦探）
 ent-ZoneMarkerVirology = 区域标记（病毒学）
 
 ent-burningrag = 燃烧的破布
+
+# 补齐原正则漏扫的实体（带行尾注释等）
+
+ent-AirlockEVAGlassLocked = 玻璃气闸门
+    .desc = 它会开，会关，还可能把你压扁。
+
+ent-AirlockEVALocked = 气闸门
+    .desc = 它会开，会关，还可能把你压扁。
+
+ent-BigBoxSyndicateBundle = 纸板箱
+    .desc = 嗯？只是个箱子……
+
+ent-BorgHandheldGPSBasic = 集成GPS
+    .desc = 一种微型化的全球定位系统，供赛博格单元使用。
+
+ent-BulletGrenadeGas = 已激活毒气手雷
+    .desc = 如果你能看见这东西，那你多半已经死了！
+
+ent-BulletGrenadeStinger = 已激活针刺手雷
+    .desc = 如果你能看见这东西，那你多半已经死了！
+
+ent-ClothingBackpackDuffelSyndicateFilledSyndicateCyborgAssault = 辛迪加突击赛博格套装
+    .desc = 呼叫一架辛迪加突击赛博格，装备有改装 L6、双头能量剑和基础黑客工具。随附几张辛迪加 ID 卡，供你和你的伙伴使用，确保赛博格对你们有好脸色。
+
+ent-ClothingHandsKnuckleBoneCrushers = 碎骨拳套
+    .desc = 受神明祝福，专用来打碎一切不服管教的家伙。
+
+ent-ClothingShoesBootsCombatFilled = 战斗靴
+    .desc = 坚固的战斗靴，适用于战斗场景或战斗情况。全天候战斗，时刻准备着。
+
+ent-ClothingShoesBootsCowboyBlackFilled = 黑色牛仔靴
+    .desc = 靴子上的马刺叮当作响。
+
+ent-ClothingShoesBootsCowboyBrownFilled = 棕色牛仔靴
+    .desc = 靴子上的马刺叮当作响。
+
+ent-ClothingShoesBootsCowboyFancyFilled = 华丽牛仔靴
+    .desc = 靴子上的马刺叮当作响。
+
+ent-ClothingShoesBootsCowboyWhiteFilled = 白色牛仔靴
+    .desc = 靴子上的马刺叮当作响。
+
+ent-ClothingShoesBootsJackFilled = 军靴
+    .desc = 纳米传讯配发的安保作战靴，专为战斗情景或战斗场合而生。全天候战斗，时刻都在战斗。
+
+ent-ClothingShoesBootsWinterSecFilled = 安保部冬靴
+    .desc = 毛茸茸的靴子，帮你熬过最寒冷的严冬。
+
+ent-ClothingShoesHighheelBootsFilled = 高跟靴
+    .desc = 气派的靴子，让你既时髦又有所准备。
+
+ent-DoorElectronicsSalvageMining = 门控电子元件
+    .desc = 用于门和气闸门的电子板。
+
+ent-Grenade20mmGas = 物品
+
+ent-Grenade20mmStinger = 物品
+
+ent-HandheldStationMap = 空间站地图
+    .desc = 显示当前空间站的布局图。
+
+ent-HandheldStationMapEmpty = 空间站地图
+    .desc = 显示当前空间站的布局图。
+
+ent-HandheldStationMapStatic = 空间站地图
+    .desc = 显示当前空间站的布局图。
+
+ent-MobGiantSpiderAngry = 狼蛛
+    .desc = 被广泛认为是世上最糟糕的存在。
+
+ent-MobGiantSpiderAngrySmasher = 狼蛛
+    .desc = 被广泛认为是世上最糟糕的存在。
+
+ent-OrganResomiHeart = 瑞索米心脏
+    .desc = 瑞索米的心脏。
+
+ent-OrganVoxBrain = 沃克斯皮层堆栈
+    .desc = 一道沃克斯的皮层堆栈。是时候找个新躯壳了。
+
+ent-PelletClusterLesserRubber = 弹丸（球状，橡胶）
+    .desc = 如果你能看见这东西，那你多半已经死了！
+
+ent-SpaceTickSpawner = 打捞太空蜱生成器

@@ -8,15 +8,15 @@ ent-ClothingBackpackDuffelSyndicateFilledMedicine = 辛迪加药品行李袋
     .desc = 装有必备药剂的大号行李袋。
 
 ent-ClothingBackpackDuffelSyndicateFilledShotgun = 斗牛犬套装
-    .desc = “精悍凶猛：内含广受欢迎的斗牛犬霰弹枪、一个 12 号独头弹弹鼓和四个 12 号鹿弹弹鼓。” #, and a pair of Thermal Imaging Goggles.
+    .desc = “精悍凶猛：内含广受欢迎的斗牛犬霰弹枪、一个 12 号独头弹弹鼓和四个 12 号鹿弹弹鼓。”
 
 ent-ClothingBackpackDuffelSyndicateFilledSMG = C-20r 套装
-    .desc = “久经考验：经典 C-20r 冲锋枪，附带三个弹匣。” #, and a Suppressor.
+    .desc = “久经考验：经典 C-20r 冲锋枪，附带三个弹匣。”
 
 ent-ClothingBackpackDuffelSyndicateFilledRifle = Estoc 精确射手步枪套装
     .desc = 适合中距离精确射击的 Estoc 精确射手步枪。附带三个弹匣。
 
-ent-ClothingBackpackDuffelSyndicateFilledRevolver = 蟒蛇套装 # Starlight, capitalization
+ent-ClothingBackpackDuffelSyndicateFilledRevolver = 蟒蛇套装
     .desc = 满弹的马格南蟒蛇左轮配上两个快速装弹器，让你高调开火、尽情炫耀。
 
 ent-ClothingBackpackDuffelSyndicateFilledLMG = L6 SAW 套装
@@ -362,16 +362,16 @@ ent-CrateSyndicateSuperSurplusBundle = 辛迪加超级剩余物资箱
     .desc = 内含价值 125 遥晶的完全随机辛迪加物品。
 
 ent-BriefcaseWeaponHushpupFilled = Hushpup 安全武器箱
-    .desc = 对梦想成为雇佣兵的人很有用，无论你为公司、国家还是别的什么而战。也可以拿来做一份特别大的煎蛋卷。
+    .desc = 对有志成为雇佣兵的人来说相当实用，无论你是在为公司、为国家还是为别的什么势力而战。或者只是想打一份超大的煎蛋卷。
 
 ent-BriefcaseWeaponC20Filled = C-20r 安全武器箱
-    .desc = 对梦想成为雇佣兵的人很有用，无论你为公司、国家还是别的什么而战。也可以拿来做一份特别大的煎蛋卷。
+    .desc = 对有志成为雇佣兵的人来说相当实用，无论你是在为公司、为国家还是为别的什么势力而战。或者只是想打一份超大的煎蛋卷。
 
 ent-BriefcaseWeaponBulldogFilled = 斗牛犬安全武器箱
-    .desc = 对梦想成为雇佣兵的人很有用，无论你为公司、国家还是别的什么而战。也可以拿来做一份特别大的煎蛋卷。
+    .desc = 对有志成为雇佣兵的人来说相当实用，无论你是在为公司、为国家还是为别的什么势力而战。或者只是想打一份超大的煎蛋卷。
 
 ent-BriefcaseWeaponChinaLakeFilled = 中国湖安全武器箱
-    .desc = 对梦想成为雇佣兵的人很有用，无论你为公司、国家还是别的什么而战。也可以拿来做一份特别大的煎蛋卷。
+    .desc = 对有志成为雇佣兵的人来说相当实用，无论你是在为公司、为国家还是为别的什么势力而战。或者只是想打一份超大的煎蛋卷。
 
 ent-NitrogenTankFilled = 氮气罐
     .desc = 用于储存氮气的标准圆柱形气罐。可容纳 5 升气体。

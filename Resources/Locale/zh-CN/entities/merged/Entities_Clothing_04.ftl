@@ -17,7 +17,7 @@ ent-ClothingUniformJumpsuitMusician = 乐手燕尾服
     .desc = 为音乐爱好者准备的华丽燕尾服。任何酒廊演出都少不了它！
 
 ent-ClothingUniformJumpsuitERTChaplain = 应急响应队牧师制服
-    .desc = 为中央指挥部精英牧师团队特制的制服。 # Starlight
+    .desc = 为中央指挥部精英牧师团队特制的制服。
 
 ent-ClothingUniformJumpsuitERTEngineer = 应急响应队工程制服
     .desc = 为中央指挥部麾下精英工程师特制的制服。
@@ -101,10 +101,10 @@ ent-ClothingUniformJumpsuitFamilyGuy = 熟悉的行头
     .desc = 让你想起自己干过某件趣事的那一次。
 
 ent-UniformShortsRed = 拳击短裤
-    .desc = 这是短裤，不是内裤。
+    .desc = 这是短裤，不是拳击手（也不是平角内裤）。
 
 ent-UniformShortsRedWithTop = 带上衣的拳击短裤
-    .desc = 这是短裤，不是内裤。
+    .desc = 这是短裤，不是拳击手（也不是平角内裤）。
 
 ent-ClothingRandomSpawner = 随机彩色服装
     .desc = 由神经网络根据最新时尚潮流生成。
@@ -143,10 +143,10 @@ ent-ClothingUniformJumpsuitRepairmanNT = 维修工连体衣
     .desc = 这件连体衣会让你想起某种船员舱段的工作岗位。希望你不必和那些怪胎干一样的活。
 
 ent-ClothingUniformJumpsuitRepairmanSyndie = 辛迪加维修工连体衣
-    .desc = 实用、时尚，还酷得要命。纳米传讯的工程师做梦都想这么帅。 # SL
+    .desc = 实用、时尚，还酷得要命。纳米传讯的工程师做梦都想这么帅。
 
 ent-ClothingUniformJumpsuitParamedicSyndie = 辛迪加急救员连体衣
     .desc = 不知为何，穿上它会让你觉得自己离违反《日内瓦公约》只差一步。
 
 ent-ClothingUniformJumpsuitChiefEngineerSyndie = 辛迪加工程主管连体衣
-    .desc = 一件邪气十足的连体衣，配有反光背心和红色内衬衫。 #TODO: Write a better description for this once Ship vs. Ship is real and actual player habits begin forming
+    .desc = 一件邪气十足的连体衣，配有反光背心和红色内衬衫。

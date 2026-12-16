@@ -478,7 +478,7 @@ ent-XenoborgRadioJammer = 异星赛博格无线电干扰器
 ent-JawsOfLife = 液压救援钳
     .desc = 一套借助科学魔法压缩而成的液压救援钳。
 
-ent-SyndicateJawsOfLife = 死亡之钳 #SL
+ent-SyndicateJawsOfLife = 死亡之钳
     .desc = 适合用来闯入空间站或其中的各个部门。
 
 
@@ -541,19 +541,19 @@ ent-FlippoLighter = 翻盖打火机
 ent-FlippoEngravedLighter = 雕花翻盖打火机
     .desc = 坚固耐用的金色打火机。雕花完全不提供任何战术优势。
 
-ent-SyndicateFlippo = 血红翻盖打火机 # Starlight-edit
+ent-SyndicateFlippo = 血红翻盖打火机
     .desc = 打火机中的“合理处置”之选。不含铜。操作不当会造成严重烧伤。
 
 ent-CybersunFlippo = 赛博阳光翻盖打火机
     .desc = 流线型黑紫配色翻盖打火机，带有赛博阳光工业的标志和图案。
 
-ent-InterdyneFlippo = 跨星制药翻盖打火机 # Starlight-edit
+ent-InterdyneFlippo = 跨星制药翻盖打火机
     .desc = 深蓝色翻盖打火机，饰有跨星制药“基因净化”诊所的标志。做自己香烟的主人。
 
-ent-NanotrasenFlippo = 纳米传讯翻盖打火机  # Starlight-edit
+ent-NanotrasenFlippo = 纳米传讯翻盖打火机
     .desc = 海军蓝豪华翻盖打火机，通常用来发给忠诚的部门主管，代替加薪。以液态等离子体为燃料，火焰比普通款更热。
 
-ent-CentCommFlippo = 中央指挥部鎏金翻盖打火机  # Starlight-edit
+ent-CentCommFlippo = 中央指挥部鎏金翻盖打火机
     .desc = 华丽的鎏金翻盖打火机饰有玉石浮雕，内置由蓝空间供能的喷焰。锁扣装有微型权限读取器，只响应中央指挥部官员。这是人类所知最精美的打火机。
 
 ent-SpiderclanFlippo = 蜘蛛氏族打火机
@@ -566,7 +566,7 @@ ent-HonkCoFlippo = 呵叫公司翻盖打火机
     .desc = 呵叫公司生产的滑溜恶作剧打火机，藏在真正的香蕉皮里。
 
 ent-DonkcoLighter = Donk 公司翻盖打火机
-    .desc = "糟糕厨师的首选翻盖打火机。Donk 公司制造的裹面包屑新奇打火机，不知为何点燃时仍可食用。" #SL Edit: decription edit to remove 'traitor' reference
+    .desc = 糟糕厨子的首选翻盖打火机。Donk公司出品的裹面包糠新奇打火机。不知怎的，点燃时居然还能吃。
 
 
 ent-Matchstick = 火柴
@@ -907,33 +907,33 @@ ent-CartridgeRifleUranium = 弹药（.20步枪铀芯弹）
     .desc = 战斗步枪使用的现代中间威力弹。 铀芯弹以裂变材料取代铅制弹芯，从目标体内造成辐射。
 
 
-ent-BaseShellShotgun = 12号霰弹 # Starlight change: .50 -> 12 gauge
+ent-BaseShellShotgun = 12号霰弹
 
-ent-ShellShotgunBeanbag = 12号布袋独头弹 # Starlight change: .50 -> 12 gauge
+ent-ShellShotgunBeanbag = 12号布袋独头弹
     .desc = 大多数现代霰弹枪使用的标准弹药。 布袋弹含有一枚可击晕目标的低致命性弹丸。
 
-ent-ShellShotgunSlug = 12号独头弹 # Starlight change: .50 -> 12 gauge
+ent-ShellShotgunSlug = 12号独头弹
     .desc = 大多数现代霰弹枪使用的标准弹药。 独头弹含有一枚高密度弹丸，在远距离上比霰弹更有效。
 
-ent-ShellShotgunFlare = 12号照明弹 # Starlight change: .50 -> 12 gauge
+ent-ShellShotgunFlare = 12号照明弹
     .desc = 大多数现代霰弹枪使用的标准弹药。 照明弹含有一枚明亮燃烧的弹丸，用于照明和发信号，而非战斗。
 
-ent-ShellShotgun = 12号鹿弹 # Starlight change: .50 -> 12 gauge
+ent-ShellShotgun = 12号鹿弹
     .desc = 大多数现代霰弹枪使用的标准弹药。 标准动能弹十分常见，适用于大多数情况。
 
-ent-ShellShotgunIncendiary = 12号燃烧鹿弹 # Starlight change: .50 -> 12 gauge
+ent-ShellShotgunIncendiary = 12号燃烧鹿弹
     .desc = 大多数现代霰弹枪使用的标准弹药。 燃烧弹含有自燃化合物，可将目标点燃。
 
-ent-ShellShotgunPractice = 12号空包弹 # Starlight change: .50 -> 12 gauge
+ent-ShellShotgunPractice = 12号空包弹
     .desc = 大多数现代霰弹枪使用的标准弹药。 训练弹会射出略微刺痛的粉笔弹丸，除此之外不会造成持久伤害。
 
-ent-ShellTranquilizer = 12号镇静独头弹 # Starlight change: .50 -> 12 gauge
+ent-ShellTranquilizer = 12号镇静独头弹
     .desc = 大多数现代霰弹枪使用的标准弹药。 镇静弹含有一支装填强效镇静剂的弹道注射器，可无害地使目标入睡。
 
-ent-ShellShotgunImprovised = 简易12号霰弹 # Starlight change: .50 -> 12 gauge
+ent-ShellShotgunImprovised = 简易12号霰弹
     .desc = 装填玻璃碎片的自制霰弹。效果出奇地好，但散布宽得连谷仓侧墙都打不中。
 
-ent-ShellShotgunUranium = 12号铀芯鹿弹 # Starlight change: .50 -> 12 gauge
+ent-ShellShotgunUranium = 12号铀芯鹿弹
     .desc = 大多数现代霰弹枪使用的标准弹药。铀芯弹以裂变材料取代弹丸的铅芯，从目标体内造成辐射。
 
 
@@ -988,7 +988,7 @@ ent-MagazineLightRifleIncendiary = 弹匣（.30步枪燃烧弹）
     .desc = 战斗步枪使用的30发弧形双排弹匣。 用于装载可自行点燃的燃烧弹药。
 
 
-ent-BaseMagazineShotgun = 12号弹鼓 # Starlight change: .50 -> 12 gauge
+ent-BaseMagazineShotgun = 12号弹鼓
 
 ent-MagazineShotgunEmpty = 弹鼓（.50 任意霰弹）
     .desc = 某些军用级自动霰弹枪使用的大型弹鼓。
@@ -1011,73 +1011,73 @@ ent-MagazineFoamBox = L6SAW弹链箱（泡沫飞镖）
 
 
 ent-BulletAntiMateriel = 弹头（.60反器材）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 
 ent-BulletCaselessRifle = 弹头（.25无壳）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletCaselessRiflePractice = 弹头（.25无壳训练弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 
 ent-PelletClusterRubber = 弹丸（球形，橡胶）
-    .desc = 如果你能看清它，你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-PelletClusterLethal = 弹丸（球形，致命）
-    .desc = 如果你能看清它，你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-PelletClusterIncendiary = 弹丸（球形，燃烧弹）
-    .desc = 如果你能看清它，你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-PelletClusterLessLethal = 弹丸（球形，低致命）
-    .desc = 如果你能看清它，你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 
 ent-BulletHeavyRifle = 弹头（.10步枪）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletMinigun = 转管机枪弹头（.10步枪）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 
 ent-BulletLightRifle = 弹头（.30步枪）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletLightRiflePractice = 弹头（.30步枪训练弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletLightRifleIncendiary = 弹头（.30步枪燃烧弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletLightRifleUranium = 弹头（.30步枪铀芯弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 
 ent-BulletMagnum = 弹头（.45马格南）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletMagnumPractice = 弹头（.45马格南训练弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletMagnumIncendiary = 弹头（.45马格南燃烧弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletMagnumAP = 弹头（.45马格南穿甲弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletMagnumUranium = 弹头（.45马格南铀芯弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 
 ent-BulletPistol = 弹头（.35自动）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletPistolPractice = 弹头（.35自动训练弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletPistolIncendiary = 弹头（.35自动燃烧弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-BulletPistolUranium = 弹头（.35自动铀芯弹）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！

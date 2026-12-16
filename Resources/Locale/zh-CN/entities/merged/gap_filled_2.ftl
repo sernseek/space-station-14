@@ -13,103 +13,103 @@ ent-Airlock = 气闸门
     .desc = 它会打开，会关闭，没准还会把你压扁。
 
 ent-AirlockArmoryLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAtmospherics = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAtmosphericsLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockAttorneyLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBarKitchenLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBarLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBlackstarLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBrigLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBrigmed = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBrigmedLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBrigmedPara = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockBrigmedParaLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCaptainLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCargo = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCargoLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCentralCommand = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCentralCommandLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockChapelLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockChemistry = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockChemistryLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockChemistryLockedSyndicate = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockChiefEngineerLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockChiefMedicalOfficerLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCommand = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCommandLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCommandLockedSyndicate = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCommunistLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockCourtroomLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockDetectiveLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockEVA = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockEngineering = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockEngineeringLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockEngineeringLockedSyndicate = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockExternal = 气闸门
     .desc = 它会打开，会关闭，没准还会把你压扁，而且门后可能只有太空。
@@ -235,16 +235,16 @@ ent-AirlockExternalWizardLocked = 气闸门
     .desc = 它会打开，会关闭，没准还会把你压扁，而且门后可能只有太空。
 
 ent-AirlockFreezer = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockFreezerHydroponicsLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockFreezerKitchenHydroLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockFreezerLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockGlassShuttle = 外部气闸门
     .desc = 连接两艘航天器所必需。
@@ -274,271 +274,271 @@ ent-AirlockGlassShuttleXenoborgLocked = 外部气闸门
     .desc = 连接两艘航天器所必需。
 
 ent-AirlockHeadOfPersonnelLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHeadOfSecurityLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHydroponics = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHydroponicsLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockHydroponicsLockedSyndicate = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockInternalAffairsLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockJanitorLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockKitchenLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockLegalLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMail = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMailLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintArmoryLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintAtmoLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintAttorneyLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintBarKitchenLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintBarLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintBlackstarLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintBrigmedLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintBrigmedParaLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintCaptainLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintCargoLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintChapelLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintChemLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintChiefEngineerLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintChiefMedicalOfficerLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintCommandLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintCommunistLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintCourtroomLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintDetectiveLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintEngiLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintHOPLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintHeadOfSecurityLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintHydroLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintInternalAffairsLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintJanitorLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintKitchenHydroLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintKitchenLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintLegalLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintMailLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintMedLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintMiningCargoLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintParamedicLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintQuartermasterLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintResearchDirectorLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintRnDLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintRnDMedLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintRoboticsLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintSalvageLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintSalvageMiningLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintSecLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintServiceLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintServiceTheatreLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintSurgeryLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintTheatreLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMaintWizardLocked = 维护通道入口
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMedTakLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMedical = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMedicalLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMedicalMorgueLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMedicalMorgueMaintLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMedicalScienceLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMining = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMiningCargo = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMiningCargoLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockMiningLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockNrepLocked = 气闸门
     .desc = 它会打开，会关闭，没准还会把你压扁。
 
 ent-AirlockParamedic = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockParamedicLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockQuartermasterLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockResearchDirectorLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRetroMining = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRetroMiningLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRetroSalvage = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRetroSalvageLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRetroSalvageMining = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRetroSalvageMiningLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRobotics = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockRoboticsLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSalvage = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSalvageLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSalvageMining = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSalvageMiningLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockScience = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockScienceLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSecurity = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSecurityInternalAffairsLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSecurityLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockServiceLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockServiceTheatreLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockShuttle = 外部气闸门
     .desc = 连接两艘航天器所必需。
@@ -562,46 +562,46 @@ ent-AirlockShuttleXenoborg = 外部气闸门
     .desc = 连接两艘航天器所必需。
 
 ent-AirlockSurgery = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSurgeryLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSyndicate = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSyndicateLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSyndicateNukeopLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockSyndicatePirateLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockTheatreLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockVaultLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockVirology = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockVirologyLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockVisitorLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockWizardLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockXeno = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AirlockXenoMaintLocked = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-AppraisalTool = 估价仪
     .desc = 账房先生的挚友，与银河市场保持量子连接，再棘手的物品也能估价。它还会告诉你板条箱里是否装着已完成的悬赏货物。
@@ -616,7 +616,7 @@ ent-BaseMobJaunt = 灵界漫步
     .desc = 此处残留着一道人形身影的淡淡痕迹
 
 ent-BigBox = 纸板箱
-    .desc = 嗯？只是个盒子……
+    .desc = 嗯？只是个箱子……
 
 ent-BladeServerRack = 刀片服务器机架
     .desc = 一具线条利落的钢制机架，可容纳数台刀片服务器。功能紧凑，造型时尚。
@@ -679,7 +679,7 @@ ent-BlastDoorWindowsOpen = 防爆门
     .desc = 上面写着“爆破老弟”。
 
 ent-BookConspiracies = 他们不想让你知道的事
-    .desc = 一本写满奇异内容的书，读起来令人不安。
+    .desc = 多页纸上涂满了潦草的字迹。你真的应该读这个吗？
 
 ent-BoxMagiCircuitBoards = 法则电路提箱
     .desc = 用于携带电路板的大号提箱。
@@ -712,7 +712,7 @@ ent-ClothingShoesSpecificMoffers = 蛾绒拖鞋
     .desc = 制作这双拖鞋的过程中没有飞蛾受到伤害。
 
 ent-ClothingUniformJumpsuitChameleon = 黑色连体衣
-    .desc = 通用黑色连体衣，没有职级标识。
+    .desc = 一件没有任何军衔标记的通用黑色连体衣。
 
 ent-ClownKudzu = 肌腱
     .desc = 一团迅速增生的滑腻筋腱。你他喵的干嘛停下来盯着它看？！
@@ -843,7 +843,7 @@ ent-FloorSnowChasm = 深渊
     .desc = 你根本看不到底。
 
 ent-FoodCookedLizardPlate = 火山喷发
-    .desc = 一件展现森林消亡的艺术品。
+    .desc = 一件展示森林毁灭的艺术作品。
 
 ent-FoodPizzaNutribrick = 营养砖披萨
     .desc = 顶上铺着大块紧实的营养砖粒。
@@ -870,7 +870,7 @@ ent-HospitalCurtains = 帘幕
     .desc = 汞含量低于 1%。
 
 ent-HospitalCurtainsOpen = 帘幕
-    .desc = 汞含量低于 1%。
+    .desc = 含汞量低于 1%。
 
 ent-KitchenSpike = 挂肉钩
     .desc = 一根用来从动物身上取肉的挂钩。
@@ -942,7 +942,7 @@ ent-PianoInstrument = 钢琴
     .desc = 现在就弹《Needles》钢琴曲。
 
 ent-PinionAirlock = 气闸门
-    .desc = 它会打开，会关闭，没准还会把你压扁。
+    .desc = 它会开，会关，还可能把你压扁。
 
 ent-PinpointerDerelictXenoborg = ??$%%#? 定位针
     .desc = 一台手持追踪装置，指向 %()@#^!!??? 的方位

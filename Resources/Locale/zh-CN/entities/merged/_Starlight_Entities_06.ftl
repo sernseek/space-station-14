@@ -29,7 +29,7 @@ ent-BibleEdda = 诗体埃达
     .desc = 北欧萨迦的主要来源。
 
 ent-BibleKoans = 禅宗公案
-    .desc = 牧师读过之后顿悟了。
+    .desc = 读完此书后，牧师开悟了。
 
 ent-BibleLiberChaotica = 混沌之书
     .desc = 这为什么不是违禁品？
@@ -184,13 +184,13 @@ ent-WeaponMechCombatTaser = PBT“和平使者”挂载式泰瑟枪
     .desc = 非致命挂载式泰瑟枪，可击晕入侵者。
 
 ent-WeaponMechCombatShotgun = LBX AC 10“散射”
-    .desc = 一把挂载式霰弹枪，能在近距离作战环境中迅速解决目标。 # 🌟Starlight-Change Description fix
+    .desc = 一把挂载式霰弹枪，能在近距离作战环境中迅速解决目标。
 
 ent-WeaponMechCombatShotgunIncendiary = FNX-99“哈迪斯”卡宾枪
-    .desc = 改装为发射燃烧弹药的挂载式霰弹枪。 # 🌟Starlight-Change Description fix
+    .desc = 改装为发射燃烧弹药的挂载式霰弹枪。
 
 ent-WeaponMechCombatUltraRifle = Ultra AC-2 机甲步枪
-    .desc = 廉价可靠的点射步枪。 # 🌟Starlight-Change Description fix
+    .desc = 廉价可靠的点射步枪。
 
 ent-WeaponMechCombatUltraAC54 = ULTRA AC54“哈奇开斯”转管炮
     .desc = 发射全金属被甲弹的先进转管自动炮。仅限管理员使用。
@@ -202,16 +202,16 @@ ent-WeaponMechCombatAMLG90 = AMLG-90“掠夺者”
     .desc = 为实现最大火力而设计的强力先进点射激光机枪。
 
 ent-WeaponMechCombatXray = S-1 X 射线投射器
-    .desc = 发射 X 射线的实验型机甲武器，可同时造成浅层和深层辐射灼伤。 # 🌟Starlight-Change Description fix
+    .desc = 发射 X 射线的实验型机甲武器，可同时造成浅层和深层辐射灼伤。
 
 ent-WeaponMechCombatMissileRack8 = SRM-8 轻型导弹架
-    .desc = 发射低当量导弹。威力相对较弱，但能够压制敌方阵地。 # 🌟Starlight-Change Description fix
+    .desc = 发射低当量导弹。威力相对较弱，但能够压制敌方阵地。
 
 ent-WeaponMechCombatMissileRack6 = BRM-6 导弹架
-    .desc = 一组重型导弹，旨在给敌人带来彻底的毁灭。 # 🌟Starlight-Change Description fix
+    .desc = 一组重型导弹，旨在给敌人带来彻底的毁灭。
 
 ent-WeaponMechCombatFlashbangLauncher = SGL-6 闪光弹发射器
-    .desc = 一具转轮式榴弹发射器，可制造闪光弹并将其射向不守规矩的人群。 # 🌟Starlight-Change Description fix
+    .desc = 一具转轮式榴弹发射器，可制造闪光弹并将其射向不守规矩的人群。
 
 ent-WeaponMechSniperMime = S.H.H.“寂灭”卡宾枪
     .desc = 哑剧演员的发明。实地测试表明，目标倒下前甚至来不及惨叫。
@@ -321,7 +321,7 @@ ent-RipleyMKIIChassis = 里普利 MK-II 底盘
     .desc = 正在建造中的里普利 MK-II 机甲。
 
 ent-MechRipley2 = 里普利 APLU MK-II
-    .desc = “MK-II”配有用于太空作业的加压舱，更强的夹钳能够强行撬开门，但额外重量降低了它的速度。 # 🌟Starlight-Change
+    .desc = “MK-II”配有用于太空作业的加压舱，更强的夹钳能够强行撬开门，但额外重量降低了它的速度。
 
 ent-MechPaddy = 帕迪
     .desc = 自主动力装载单元帕迪亚型。由 MK-II 里普利改装而来，设计用于轻型安保任务。
@@ -336,10 +336,10 @@ ent-MechDurand = 杜兰德
     .desc = 缓慢但厚重的战斗外骨骼，其拳击在狭窄空间中格外可怕。异种恨透了它！
 
 ent-MechMarauder = 掠夺者
-    .desc = 看来我们都有救了。 # ERT mech
+    .desc = 看来我们都有救了。
 
 ent-MechSeraph = 炽天使
-    .desc = 这是你最后能看到的东西。 # Death Squad mech
+    .desc = 这是你最后能看到的东西。
 
 ent-MechGygaxSyndie = 暗黑盖吉斯
     .desc = 一台用于邪恶目的的改装盖吉斯。装甲板背面刻着“赛博桑公司”。
@@ -836,13 +836,13 @@ ent-PurpleSlimeExtract = 紫色史莱姆提取物
 ent-BlueSlimeExtract = 蓝色史莱姆提取物
 
 ent-SheetRGlass5 = 强化玻璃
-    .desc = 一张强化玻璃。
+    .desc = 一片钢化玻璃。
 
 ent-SheetPlasteel5 = 塑钢
-    .desc = 一张金属板，在空间站内用途广泛。
+    .desc = 一片金属，空间站上常用于各种用途。
 
 ent-SheetSteel15 = 钢
-    .desc = 一张金属板，在空间站内用途广泛。
+    .desc = 一片金属，空间站上常用于各种用途。
 
 ent-MetalSlimeExtract = 金属色史莱姆提取物
 
@@ -925,12 +925,12 @@ ent-AdamantineSlimeExtractFilled = 精金色史莱姆提取物（已填充）
 ent-FloorBluespaceEntity = 蓝空间地板
 
 ent-FloorTileItemBluespace = 蓝空间地砖
-    .desc = 拿来当投掷武器应该相当不错。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-FloorSepiaXenobiologyEntity = 棕褐色地板
 
 ent-FloorTileItemSepiaXenobiology = 棕褐色地砖
-    .desc = 拿来当投掷武器应该相当趁手。
+    .desc = 这些用来当投掷武器还挺像回事的。
 
 ent-SlimeSteroidPotion = 史莱姆类固醇药剂
 

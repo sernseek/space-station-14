@@ -1,5 +1,5 @@
-ent-ClothingBeltCargo = 货运工具腰带 # Starlight
-    .desc = 可容纳各种货运相关物品。 # Starlight
+ent-ClothingBeltCargo = 货运工具腰带
+    .desc = 可容纳各种货运相关物品。
 
 ent-MobIPC = 乌里斯特·麦克机器人
 
@@ -42,7 +42,7 @@ ent-NuclearReactorFlatpack = 核反应堆平板包装
     .desc = 用于建造核反应堆的平板包装。部件另售。
 
 ent-GasTurbineFlatpack = 燃气轮机平板包装
-    .desc = 用于建造燃气轮机的平板包装。部件另售。 # Starlight Edit: Parts sold separately.
+    .desc = 用于建造燃气轮机的平板包装。部件另售。
 
 ent-RadiationBlockingProjector = 辐射屏障投射器
     .desc = 至少能暂时挡住分层或熔毁产生的致命辐射。
@@ -89,7 +89,7 @@ ent-BaseReactorGasChannel = 气体通道棒
 ent-BaseReactorHeatExchanger = 换热棒
     .desc = 核反应堆使用的换热器。
 
-ent-CerenkiteReactorFuelRod = 瑟伦矿燃料棒 # These are your basic, semi-harmless fuel rods
+ent-CerenkiteReactorFuelRod = 瑟伦矿燃料棒
     .desc = 核反应堆用燃料棒。
 
 ent-UraniumReactorFuelRod = 铀燃料棒
@@ -110,7 +110,7 @@ ent-UraniumGlassReactorFuelRod = 铀玻璃燃料棒
 ent-MeatReactorFuelRod = 肉质燃料棒
     .desc = 燃料棒——等等，它是不是活的？
 
-ent-BohrumReactorControlRod = 玻尔合金控制棒 # what the crew start with
+ent-BohrumReactorControlRod = 玻尔合金控制棒
     .desc = 核反应堆用控制棒组件。
 
 ent-SteelReactorControlRod = 钢制控制棒

@@ -281,7 +281,7 @@ ent-HolosignFalseShutter = 卷帘门？
     .desc = 一扇卷帘门，大概吧？
 
 ent-ITGTrackerImplanter = ITG 追踪植入器
-    .desc = 一支专为注射皮下植入物设计的一次性注射器。
+    .desc = 一支一次性注射器，专用于注射皮下植入体。
 
 ent-ITGTrackingImplant = ITG 追踪植入物
     .desc = 该植入物附有接入宇航服传感网络的追踪装置，以及远征频道的状态监测器。
@@ -365,13 +365,13 @@ ent-LockerCasinoFilled = 赌场金库储物柜
     .desc = 存放庄家筹码的黑金配色储物柜。仅限赌场员工使用。
 
 ent-LockerSalvageMedic = 打捞医师储物柜
-    .desc = 纳米传讯制式储物单元。
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerSalvageMedicFilled = 打捞医师储物柜
-    .desc = 纳米传讯制式储物单元。
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-LockerSalvageMedicFilledHardsuit = 打捞医师储物柜
-    .desc = 纳米传讯制式储物单元。
+    .desc = 一个标准配发的纳米传讯储物柜。
 
 ent-MagazineCognitoWood = 《科尼伍德》第 1 期
     .desc = 一本关于扭曲心智的狄奥娜超级英雄科尼伍德的漫画书。头条写着："毅力、慵懒与树枝——超级若虫大联合！"

@@ -46,7 +46,7 @@ ent-ClothingHeadsetRD = 研究主管耳机
 ent-ClothingHeadsetSecurity = 安保部耳机
     .desc = 你们的精锐安保力量使用的耳机。
 
-ent-ClothingHeadsetBrigmedic = 狱医耳机 # Starlight
+ent-ClothingHeadsetBrigmedic = 狱医耳机
     .desc = 一副能帮你听清临终惨叫的耳机。
 
 ent-ClothingHeadsetService = 服务部耳机

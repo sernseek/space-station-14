@@ -204,7 +204,7 @@ ent-HoloRestrainerCyber = 全息拘束器
     .desc = 生成坚固但会消散的全息手铐。
 
 ent-HandcuffsHolographic = 全息手铐
-    .desc = 用来拘押罪犯和其他混蛋。
+    .desc = 用来拘留罪犯和其他混蛋。
 
 ent-VialCyber = 赛博小瓶
     .desc = 集成在你手臂里的液体储存装置！
@@ -411,7 +411,7 @@ ent-Magazine50mmRocketEmpty = 50毫米火箭弹弹匣（空）
 
 
 ent-Bullet60mmRocketEMP = EMP火箭弹
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 ent-CartridgeRocketEMP = EMP火箭榴弹
     .desc = 为RPG-7发射器设计的PG-7 EMP弹头。命中时释放聚焦电磁脉冲，干扰电子设备和电力系统，但不会造成结构损伤，也不会爆炸。
@@ -420,7 +420,7 @@ ent-GrenadeEMPTarnyx = EMP炮射榴弹
     .desc = 为SSG-塔尼克斯火炮设计的大型EMP榴弹。命中时释放强力电磁脉冲，大范围干扰舰船电子设备，但不会造成结构损伤。
 
 ent-BulletGrenadeEMPTarnyx = EMP炮弹
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 
 ent-MagazineBoxBattery = 弹药盒（激光）
@@ -858,15 +858,15 @@ ent-MagazineShotgunBreach = 12号破门弹鼓
 
 
 ent-BulletLightRifleRubber = 弹头（.20步枪橡胶）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 
 ent-BulletPistolRubber = 弹头（.35自动橡胶）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 
 ent-BulletRifleRubber = 弹头（0.20步枪橡胶）
-    .desc = 如果你能看到这个，那你多半已经死了！
+    .desc = 如果你能看见这东西，那你多半已经死了！
 
 
 ent-SpeedLoaderMagnumRubber = 快速装弹器（.45马格南橡胶）

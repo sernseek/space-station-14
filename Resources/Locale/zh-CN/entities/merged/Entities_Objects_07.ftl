@@ -188,7 +188,7 @@ ent-Jug = 水壶
     .desc = 用于盛装大量化学品或溶液。突突是非常不明智的。
 
 ent-ChemistryEmptyVial = 小瓶
-    .desc = 小瓶。
+    .desc = 一个小瓶。
 
 ent-ChemistryEmptyVialSmall = 迷你瓶
     .desc = 较小的小瓶。
@@ -441,7 +441,7 @@ ent-PestSpray = 害虫喷雾剂
     .desc = 这是一些除虫喷雾！不要吸气！
 
 ent-HydroponicsToolMiniHoe = 迷你锄头
-    .desc = 用于除草或抓背。
+    .desc = 用于除草，或者挠背。
 
 ent-HydroponicsToolClippers = 植物剪
     .desc = 用于从植物中采集样本的工具。
@@ -646,7 +646,7 @@ ent-MedicatedSuture = 药缝线
     .desc = 一种浸有药物的缝合线，可有效治疗钝器创伤并闭合伤口。
 
 ent-Bloodpack = 血包
-    .desc = 包含由 NanoTrasen 先进医学科学创造的突破性通用血液替代品。 # SL
+    .desc = 包含由 NanoTrasen 先进医学科学创造的突破性通用血液替代品。
 
 ent-Tourniquet = 止血带
     .desc = 止血！希望如此。
@@ -681,7 +681,7 @@ ent-Hypospray = 下喷
     .desc = 一种无菌注射器，用于向患者快速给药。
 
 ent-SyndiHypo = Gorlex 注射器
-    .desc = 用于快速给药的无菌注射器。 Cyber​​sun 根据 NanoTrasen 设计进行逆向工程，为 Gorlex Marauders 的医护兵限量生产这些产品。 # SL
+    .desc = 用于快速给药的无菌注射器。 Cyber​​sun 根据 NanoTrasen 设计进行逆向工程，为 Gorlex Marauders 的医护兵限量生产这些产品。
 
 ent-BorgHypo = 博吉波
     .desc = 一种无菌注射器，用于向患者快速给药。该集成模型专门供医疗博格使用。
@@ -786,7 +786,7 @@ ent-Scalpel = 手术刀
     .desc = 用于切开肉的手术工具。
 
 ent-ScalpelShiv = 刀
-    .desc = 一块尖尖的玻璃，打磨到边缘并用胶带包裹起来作为手柄。 # Could become a decent tool or weapon with right tool mods.
+    .desc = 一块尖尖的玻璃，打磨到边缘并用胶带包裹起来作为手柄。
 
 ent-ScalpelAdvanced = 高级手术刀
     .desc = 采用更昂贵的材料制成，更锋利，通常更可靠。
@@ -801,7 +801,7 @@ ent-Saw = 金属锯
     .desc = 用于将木材和其他物体切割成碎片。或者锯骨头，以防万一。
 
 ent-SawImprov = 斩波器
-    .desc = 邪恶的锯齿状刀片，由您能找到的任何令人讨厌的锋利物品制成。 # It would make a pretty decent weapon, given there are more space for some tool mods too.
+    .desc = 邪恶的锯齿状刀片，由您能找到的任何令人讨厌的锋利物品制成。
 
 ent-SawElectric = 圆锯
     .desc = 用于重型切削。

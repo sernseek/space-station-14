@@ -41,10 +41,10 @@ ent-CasinoChipCase = 赌场筹码箱
     .desc = 一只镶金边的黑色箱子。可以上锁，让台面筹码完好无损地送到赌桌。
 
 ent-CasinoIDCardBrigmed = 加摩拉狱医ID卡
-    .desc = 进出空间站各区域所需的ID卡。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-CasinoIDCardTreasurer = 加摩拉财务主管ID卡
-    .desc = 进出空间站各区域所需的ID卡。
+    .desc = 在空间站各处区域通行所必需的卡片。
 
 ent-CasinoPDABrigmed = 加摩拉狱医PDA
     .desc = 把他们包扎好，送回赌桌。庄家永远是赢家。
@@ -239,7 +239,7 @@ ent-ClothingHeadHatFedoraPress = 记者软呢帽
     .desc = 帽带上别着一张写着“PRESS”的小纸条。简直就是万能通行证！
 
 ent-ClothingHeadHatHoodWinterRoboAlt = 白色机器人学冬衣帽兜
-    .desc = 一个为你的头部保暖的帽兜。
+    .desc = 一顶用来给头部保暖的兜帽。
 
 ent-ClothingHeadHelmetETO = ETO干员头盔
     .desc = 为ETO干员设计的头盔，提供基础防护。
@@ -281,7 +281,7 @@ ent-ClothingNeckCentralCommandMedalValor = 中央指挥部英勇勋章
     .desc = 由中央指挥部颁发，表彰英勇之举。
 
 ent-ClothingNeckExplosiveCollarBox = 安全炸药箱
-    .desc = 对有抱负的雇佣兵很有用，无论你为公司、国家还是别的什么人而战。或者只是用来煎一个超级大的蛋饼。
+    .desc = 对有志成为雇佣兵的人来说相当实用，无论你是在为公司、为国家还是为别的什么势力而战。或者只是想打一份超大的煎蛋卷。
 
 ent-ClothingNeckFoxfire = 狐火护符
     .desc = 戴上它之后，飘忽的鬼火便开始跟随你。
@@ -365,7 +365,7 @@ ent-ClothingOuterVestWebETOLead = ETO领队网状背心
     .desc = 为领队设计的高防护网状背心。
 
 ent-ClothingOuterWinterRoboAlt = 白色机器人学冬衣
-    .desc = 用“合成”动物皮毛制成的厚重外套。
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
 
 ent-ClothingOuterWireVest = 绳索背带
     .desc = 一堆绳结，用来把东西固定在背上。
@@ -377,10 +377,10 @@ ent-ClothingShoesBootsMagSalvage = 打捞磁力靴
     .desc = 一双磁力靴，照着某位TSF老哥的推进器背包图纸改装得颇有品味。可储存0.75升气体。
 
 ent-ClothingShoesBootsWinterBlue = 蓝色冬靴
-    .desc = 毛茸茸的靴子，帮你熬过最寒冷的冬天。
+    .desc = 毛茸茸的靴子，帮你熬过最寒冷的严冬。
 
 ent-ClothingShoesBootsWinterRobo = 机器人学冬靴
-    .desc = 毛茸茸的靴子，帮你熬过最寒冷的冬天。
+    .desc = 毛茸茸的靴子，帮你熬过最寒冷的严冬。
 
 ent-ClothingShoesWhiteAnkleBoots = 白色短靴
     .desc = 这双靴子生来就是用来走路的……现在是白色款！
