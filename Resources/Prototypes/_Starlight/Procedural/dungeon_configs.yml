@@ -697,3 +697,114 @@
     - id: SpawnMobCockroach
       weight: .5
     - id: RandomSpawner
+
+- type: dungeonConfig
+  id: Hive
+  layers:
+  - !type:PrefabDunGen
+    roomWhitelist:
+      tags:
+      - Hive
+    presets:
+    - HiveGrid
+
+  - !type:CorridorDunGen
+    width: 2
+    tile: FloorXeno
+
+  - !type:DungeonEntranceDunGen
+    count: 1
+    tile: FloorXeno
+    contents: HiveDungeonEntrance
+
+  - !type:RoomEntranceDunGen
+    tile: FloorXeno
+    contents: HiveDungeonEntrance
+
+  - !type:EntranceFlankDunGen
+    tile: FloorXeno
+    contents: XenoWindow
+
+  - !type:ExternalWindowDunGen
+    tile: FloorXeno
+    contents: XenoWindow
+
+  # No wallmounts
+
+  - !type:BoundaryWallDunGen
+    tile: FloorXeno
+    wall: WallReinforcedChitin
+    cornerWall: WallSolidChitin
+
+  - !type:JunctionDunGen
+    width: 1
+    tile: FloorXeno
+    contents: HiveDungeonEntrance
+
+  - !type:JunctionDunGen
+    width: 1
+    tile: FloorXeno
+    contents: HiveDungeonEntrance
+
+- type: entityTable
+  id: HiveDungeonEntrance
+  table: !type:GroupSelector
+    children:
+    - id: AirlockXenoDoorBump
+
+- type: entityTable
+  id: XenoWall
+  table: !type:GroupSelector
+    children:
+    - id: AirlockXenoDoorBump
+    - id: WallSolidChitin
+
+- type: entityTable
+  id: XenoWindow
+  table: !type:GroupSelector
+    children:
+    - id: AirlockXenoDoorBump
+    - id: XenoResinWindow
+
+- type: entityTable
+  id: BaseAirlockFan
+  table: !type:AllSelector
+    children:
+    - id: AirlockExternalGlass
+    - id: AtmosDeviceFanTiny
+
+- type: entityTable
+  id: BaseCorridorSide
+  table: !type:GroupSelector
+    children:
+    - !type:GroupSelector
+      weight: 3
+      children:
+      - id: RandomVending
+        weight: 6
+      - id: RandomVendingMedicalCivilian
+        weight: 1
+      - id: MachineFrameDestroyed
+        weight: 2
+    - !type:GroupSelector
+      weight: 5
+      children:
+      - id: TableGlass
+        weight: 5
+      - id: TableGlassFlipped
+        weight: 2
+      - id: TableFrame
+        weight: 1
+      - id: BenchComfy
+        weight: 4
+    - !type:GroupSelector
+      weight: 4
+      children:
+      - id: ClosetFireFilled
+        weight: 8
+      - id: ClosetEmergencyFilledRandom
+        weight: 8
+      - id: ClosetEmergencyN2FilledRandom
+        weight: 4
+      - id: ClosetL3ScienceFilled
+        weight: 2

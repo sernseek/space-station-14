@@ -27,6 +27,7 @@ public sealed partial class MoverController : SharedMoverController
     // who was active on the first substep. UpdateAfterSolve clears the used-set so we re-stamp it on
     // coasted substeps, else the client friction controller stops skipping our movers.
     private readonly List<EntityUid> _predictedUsed = new();
+    private readonly HashSet<EntityUid> _relayMovementVisited = []; // Starlight
     // Starlight end
 
     public override void Initialize()
@@ -51,23 +52,53 @@ public sealed partial class MoverController : SharedMoverController
         // Enable prediction if an entity is controlled by the player
         if (entity.Owner == _playerManager.LocalEntity)
             args.IsPredicted = true;
+
+        // Starlight start
+        if (entity.Owner != _playerManager.LocalEntity)
+            return;
+
+        if (RelayQuery.TryComp(entity, out var relay) && Transform(entity).ParentUid == relay.RelayEntity)
+            args.BlockPrediction = true;
+        // Starlight end
     }
 
+    // Starlight - start
     private void OnUpdateRelayTargetPredicted(Entity<MovementRelayTargetComponent> entity, ref UpdateIsPredictedEvent args)
     {
-        if (entity.Comp.Source == _playerManager.LocalEntity)
-            args.IsPredicted = true;
+        if (_playerManager.LocalEntity is not { } localPlayer)
+            return;
+
+        var visited = new HashSet<EntityUid> { entity.Owner };
+        var source = entity.Comp.Source;
+        while (source.IsValid() && visited.Add(source))
+        {
+            if (source == localPlayer)
+            {
+                args.IsPredicted = true;
+                return;
+            }
+
+            if (!TryComp<MovementRelayTargetComponent>(source, out var relayTarget))
+                return;
+
+            source = relayTarget.Source;
+        }
     }
+    // Starlight - end
 
     private void OnUpdatePullablePredicted(Entity<PullableComponent> entity, ref UpdateIsPredictedEvent args)
     {
-        // Enable prediction if an entity is being pulled by the player.
-        // Disable prediction if an entity is being pulled by some non-player entity.
-
-        if (entity.Comp.Puller == _playerManager.LocalEntity)
+        // Starlight - start
+        // Predict pulled entities alongside the local player, including through RemoteControl's relay target.
+        var puller = entity.Comp.Puller;
+        if (puller is { } pullerUid
+            && (pullerUid == _playerManager.LocalEntity
+                || (TryComp<MovementRelayTargetComponent>(pullerUid, out var relayTarget)
+                    && relayTarget.Source == _playerManager.LocalEntity)))
             args.IsPredicted = true;
-        else if (entity.Comp.Puller != null)
+        else if (puller != null)
             args.BlockPrediction = true;
+        // Starlight - end
 
         // TODO recursive pulling checks?
         // What if the entity is being pulled by a vehicle controlled by the player?
@@ -124,16 +155,27 @@ public sealed partial class MoverController : SharedMoverController
 
         _predictedUsed.Clear();
 
-        if (RelayQuery.TryGetComponent(player, out var relayMover))
-        {
-            HandleClientsideMovement(relayMover.RelayEntity, moverFrameTime);
-            if (_substepGating && UsedMobMovement.TryGetValue(relayMover.RelayEntity, out var relayUsed) && relayUsed)
-                _predictedUsed.Add(relayMover.RelayEntity);
-        }
-
+        // Starlight - start
+        _relayMovementVisited.Clear();
+        _relayMovementVisited.Add(player);
         HandleClientsideMovement(player, moverFrameTime);
         if (_substepGating && UsedMobMovement.TryGetValue(player, out var playerUsed) && playerUsed)
             _predictedUsed.Add(player);
+
+        var current = player;
+        while (RelayQuery.TryGetComponent(current, out var relayMover))
+        {
+            var relayEntity = relayMover.RelayEntity;
+            if (!relayEntity.IsValid() || !_relayMovementVisited.Add(relayEntity))
+                break;
+
+            HandleClientsideMovement(relayEntity, moverFrameTime);
+            if (_substepGating && UsedMobMovement.TryGetValue(relayEntity, out var relayUsed) && relayUsed)
+                _predictedUsed.Add(relayEntity);
+            current = relayEntity;
+        }
+        // Starlight - end
+
         // Starlight end
     }
 

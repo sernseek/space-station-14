@@ -10,8 +10,10 @@ using Content.Server.Silicons.Borgs;
 using Content.Server.Wires;
 using Content.Shared._Afterlight.Silicons.Borgs;
 using Content.Shared._Starlight.Computers.RemoteControl;
+using Content.Shared._Starlight.Mechs.Components;
 using Content.Shared._Starlight.Silicons;
 using Content.Shared._Starlight.Silicons.Borgs;
+using Content.Shared.CombatMode;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.DeviceLinking;
 using Content.Shared.Hands.EntitySystems;
@@ -25,9 +27,12 @@ using Content.Shared.Movement.Systems;
 using Content.Shared.Power.Components;
 using Content.Shared.Silicons.Borgs.Components;
 using Content.Shared.Silicons.Borgs;
+using Content.Shared.StatusIcon.Components;
 using Content.Shared.Throwing;
 using Content.Shared.UserInterface;
 using Content.Shared.Verbs;
+using Content.Shared.Vehicle.Systems;
+using Content.Shared.Weapons.Melee;
 using Content.Shared.Wires;
 using Robust.Server.Player;
 using Robust.Shared.Containers;
@@ -272,11 +277,14 @@ public sealed class RemoteControlConsoleTest : GameTest
                     Assert.That(remoteControl.TryGetBody((consoleUid, console), out var body), Is.True);
                     Assert.That(body, Is.EqualTo(remote));
                     Assert.That(console.Controller, Is.EqualTo(controller));
+                    Assert.That(SEntMan.HasComponent<RemoteControlActiveComponent>(remote), Is.True);
+                    Assert.That(SEntMan.HasComponent<StatusIconComponent>(remote), Is.True);
                     Assert.That(SEntMan.GetComponent<RelayInputMoverComponent>(controller).RelayEntity,
                         Is.EqualTo(remote));
                 });
 
                 SEntMan.EventBus.RaiseLocalEvent(consoleUid, toggleMessage);
+                Assert.That(SEntMan.HasComponent<RemoteControlActiveComponent>(remote), Is.False);
                 Assert.That(SEntMan.HasComponent<RelayInputMoverComponent>(controller), Is.False);
 
                 SetChannel(RemoteControlChannel.Format(secondRemoteBrain.Channel));
@@ -363,7 +371,7 @@ public sealed class RemoteControlConsoleTest : GameTest
         try
         {
             var coordinates = new MapCoordinates(0, 0, mapId);
-            var toyRemote = SEntMan.SpawnEntity("HandheldRemoteControlExpedition", coordinates);
+            var toyRemote = SEntMan.Spawn("HandheldRemoteControlToy", coordinates);
             var remote = SEntMan.SpawnEntity("PlushieRouny", coordinates);
             var user = SEntMan.SpawnEntity("MobHuman", coordinates);
             var activatable = SEntMan.GetComponent<ActivatableUIComponent>(toyRemote);
@@ -417,7 +425,7 @@ public sealed class RemoteControlConsoleTest : GameTest
             try
             {
                 var coordinates = new MapCoordinates(0, 0, mapId);
-                var toyRemote = SEntMan.SpawnEntity("HandheldRemoteControlExpedition", coordinates);
+                var toyRemote = SEntMan.Spawn("HandheldRemoteControlToy", coordinates);
                 var remote = SEntMan.SpawnEntity("PlushieRouny", coordinates);
                 var user = SEntMan.SpawnEntity("MobHuman", coordinates);
                 var itemToggle = SEntMan.GetComponent<ItemToggleComponent>(toyRemote);
@@ -1179,6 +1187,123 @@ public sealed class RemoteControlConsoleTest : GameTest
     }
 
     [Test]
+    public async Task MechPilotRemoteControlHidesBorgModuleActionsAndHands()
+    {
+        EntityUid? map = null;
+        EntityUid? mech = null;
+        EntityUid? chassis = null;
+        EntityUid? module = null;
+        EntityUid? brain = null;
+        EntityUid consoleUid = default;
+        EntityUid controller = default;
+        NetEntity moduleAction = default;
+
+        try
+        {
+            await Server.WaitAssertion(() =>
+            {
+                var mapSystem = Server.System<SharedMapSystem>();
+                map = mapSystem.CreateMap(out var mapId);
+                var coordinates = new MapCoordinates(0, 0, mapId);
+                mech = SEntMan.Spawn("MechRipleyFilled", coordinates);
+                chassis = SEntMan.Spawn("BorgChassisSelectable", coordinates);
+                module = SEntMan.Spawn("BorgModuleCable", coordinates);
+                brain = SEntMan.Spawn("RemoteControlBrain", coordinates);
+                consoleUid = SEntMan.Spawn("RemoteControlConsole", coordinates);
+                controller = SEntMan.Spawn(null, coordinates);
+            });
+
+            await Server.WaitRunTicks(5);
+
+            await Server.WaitAssertion(() =>
+            {
+                var chassisUid = chassis.Value;
+                var moduleUid = module.Value;
+                var brainUid = brain.Value;
+                var mechUid = mech.Value;
+                var containerSystem = Server.System<SharedContainerSystem>();
+                var borg = SEntMan.GetComponent<BorgChassisComponent>(chassisUid);
+                var borgSystem = Server.System<BorgSystem>();
+
+                Assert.That(containerSystem.Insert(moduleUid, borg.ModuleContainer), Is.True);
+                borgSystem.SetActive((chassisUid, borg), true);
+
+                var selectable = SEntMan.GetComponent<SelectableBorgModuleComponent>(moduleUid);
+                Assert.That(selectable.ModuleSwapActionEntity, Is.Not.Null);
+                moduleAction = SEntMan.GetNetEntity(selectable.ModuleSwapActionEntity!.Value);
+
+                Assert.That(containerSystem.Insert(brainUid, borg.BrainContainer), Is.True);
+
+                var console = SEntMan.GetComponent<RemoteControlConsoleComponent>(consoleUid);
+                console.RemoteBrain = brainUid;
+                console.BorgActivatedByRemote = true;
+                SetTestController(consoleUid, console, controller);
+                SEntMan.EventBus.RaiseLocalEvent(consoleUid,
+                    new BoundUIOpenedEvent(RemoteControlUIKey.Key, consoleUid, controller));
+
+                var ui = Server.System<SharedUserInterfaceSystem>();
+                Assert.That(ui.TryGetUiState<RemoteControlConsoleBuiState>(
+                    consoleUid, RemoteControlUIKey.Key, out var initialState), Is.True);
+                Assert.That(initialState!.Actions, Does.Contain(moduleAction));
+                Assert.That(initialState.Hands, Is.Not.Empty);
+                Assert.That(borg.SelectedModule, Is.EqualTo(moduleUid));
+                Assert.That(Server.System<VehicleSystem>().TryEnter(mechUid, chassisUid), Is.True);
+            });
+
+            await Server.WaitRunTicks(1);
+            await Server.WaitAssertion(() =>
+            {
+                var chassisUid = chassis!.Value;
+                var borg = SEntMan.GetComponent<BorgChassisComponent>(chassisUid);
+                var ui = Server.System<SharedUserInterfaceSystem>();
+
+                Assert.That(SEntMan.HasComponent<MechPilotComponent>(chassisUid), Is.True);
+                Assert.That(borg.SelectedModule, Is.Null);
+                Assert.That(borg.SelectedModuleBeforeMech, Is.EqualTo(module));
+                Assert.That(ui.TryGetUiState<RemoteControlConsoleBuiState>(
+                    consoleUid, RemoteControlUIKey.Key, out var pilotingState), Is.True);
+                Assert.That(pilotingState!.Actions, Does.Not.Contain(moduleAction));
+                Assert.That(pilotingState.Hands, Is.Empty);
+
+                Assert.That(Server.System<VehicleSystem>().TryExit(mech.Value), Is.True);
+            });
+
+            await Server.WaitRunTicks(2);
+            await Server.WaitAssertion(() =>
+            {
+                var chassisUid = chassis!.Value;
+                var borg = SEntMan.GetComponent<BorgChassisComponent>(chassisUid);
+                var ui = Server.System<SharedUserInterfaceSystem>();
+
+                Assert.That(SEntMan.HasComponent<MechPilotComponent>(chassisUid), Is.False);
+                Assert.That(borg.SelectedModule, Is.EqualTo(module));
+                Assert.That(borg.SelectedModuleBeforeMech, Is.Null);
+                Assert.That(ui.TryGetUiState<RemoteControlConsoleBuiState>(
+                    consoleUid, RemoteControlUIKey.Key, out var exitedState), Is.True);
+                Assert.That(exitedState!.Actions, Does.Contain(moduleAction));
+                Assert.That(exitedState.Hands, Is.Not.Empty);
+            });
+        }
+        finally
+        {
+            if (map is { } mapUid)
+            {
+                await Server.WaitPost(() =>
+                {
+                    if (chassis is { } chassisUid
+                        && brain is { } brainUid
+                        && SEntMan.TryGetComponent<BorgChassisComponent>(chassisUid, out var borg))
+                    {
+                        Server.System<SharedContainerSystem>().Remove(brainUid, borg.BrainContainer);
+                    }
+
+                    SEntMan.DeleteEntity(mapUid);
+                });
+            }
+        }
+    }
+
+    [Test]
     public async Task RemoteControlPowerPrototypesHaveExpectedValues() => await Server.WaitAssertion(() =>
     {
         var mapSystem = Server.System<SharedMapSystem>();
@@ -1190,7 +1315,7 @@ public sealed class RemoteControlConsoleTest : GameTest
             var handheld = SEntMan.SpawnEntity("HandheldRemoteControl", coordinates);
             var antagHandheld = SEntMan.SpawnEntity("HandheldRemoteControlAntag", coordinates);
             var antagMindHandheld = SEntMan.SpawnEntity("HandheldRemoteControlAntagMind", coordinates);
-            var toyRemote = SEntMan.SpawnEntity("HandheldRemoteControlExpedition", coordinates);
+            var toyRemote = SEntMan.Spawn("HandheldRemoteControlToy", coordinates);
             var computer = SEntMan.SpawnEntity("RemoteControlConsole", coordinates);
             var playerAi = SEntMan.SpawnEntity("AiHeld", coordinates);
 
@@ -1560,8 +1685,7 @@ public sealed class RemoteControlConsoleTest : GameTest
     [TestCase(false, false)]
     [TestCase(true, false)]
     [TestCase(true, true)]
-    public async Task RemovingBrainPreservesConnection(bool controlling, bool previousRelay)
-    {
+    public async Task RemovingBrainPreservesConnection(bool controlling, bool previousRelay) =>
         await Server.WaitAssertion(() =>
         {
             var mapSystem = Server.System<SharedMapSystem>();
@@ -1569,35 +1693,41 @@ public sealed class RemoteControlConsoleTest : GameTest
             var mover = Server.System<SharedMoverController>();
             var remoteControl = Server.System<RemoteControlConsoleSystem>();
             var ui = Server.System<SharedUserInterfaceSystem>();
+            var appearanceSystem = Server.System<SharedAppearanceSystem>();
             var map = mapSystem.CreateMap(out var mapId);
             var coordinates = new MapCoordinates(0, 0, mapId);
 
             try
             {
-                var chassis = SEntMan.SpawnEntity("BorgChassisGeneric", coordinates);
-                var brain = SEntMan.SpawnEntity("RemoteControlBrain", coordinates);
+                var chassis = SEntMan.Spawn("BorgChassisGeneric", coordinates);
+                var brain = SEntMan.Spawn("RemoteControlBrain", coordinates);
                 var borg = SEntMan.GetComponent<BorgChassisComponent>(chassis);
+                var brainAppearance = SEntMan.GetComponent<AppearanceComponent>(brain);
                 Assert.That(containerSystem.Insert(brain, borg.BrainContainer), Is.True);
 
-                var consoleUid = SEntMan.SpawnEntity("RemoteControlConsole", coordinates);
+                var consoleUid = SEntMan.Spawn("RemoteControlConsole", coordinates);
                 var console = SEntMan.GetComponent<RemoteControlConsoleComponent>(consoleUid);
-                var observerConsoleUid = SEntMan.SpawnEntity("RemoteControlConsole", coordinates);
+                var observerConsoleUid = SEntMan.Spawn("RemoteControlConsole", coordinates);
                 var observerConsole = SEntMan.GetComponent<RemoteControlConsoleComponent>(observerConsoleUid);
-                var user = SEntMan.SpawnEntity(null, coordinates);
-                var originalRelay = SEntMan.SpawnEntity(null, coordinates);
+                var user = SEntMan.Spawn("MobHuman", coordinates);
+                var originalRelay = SEntMan.Spawn(null, coordinates);
                 console.RemoteBrain = brain;
                 observerConsole.RemoteBrain = brain;
-                console.Users.Add(user);
                 observerConsole.Users.Add(user);
 
                 if (controlling)
                 {
-                    SetTestController(consoleUid, console, user);
-                    console.PreviousRelayEntity = previousRelay ? originalRelay : null;
-                    mover.SetRelay(user, chassis);
+                    if (previousRelay)
+                        mover.SetRelay(user, originalRelay);
+
+                    Assert.That(ui.TryOpenUi(consoleUid, RemoteControlUIKey.Key, user), Is.True);
+                    Assert.That(console.Controller, Is.EqualTo(user));
                 }
+                else
+                    console.Users.Add(user);
 
                 Assert.That(containerSystem.Remove(brain, borg.BrainContainer), Is.True);
+                appearanceSystem.SetData(brain, RemoteControlBrainVisuals.Connected, true, brainAppearance);
 
                 Assert.Multiple(() =>
                 {
@@ -1606,6 +1736,8 @@ public sealed class RemoteControlConsoleTest : GameTest
                     Assert.That(console.Users, Does.Contain(user));
                     Assert.That(observerConsole.Users, Does.Contain(user));
                     Assert.That(console.Controller, Is.EqualTo(controlling ? user : (EntityUid?) null));
+                    Assert.That(SEntMan.HasComponent<RemoteControlActiveComponent>(chassis), Is.False);
+                    Assert.That(SEntMan.HasComponent<RemoteControlActiveComponent>(brain), Is.EqualTo(controlling));
                     Assert.That(console.PreviousRelayEntity, Is.Null);
                     Assert.That(remoteControl.TryGetControlledEntity(user, out var remote), Is.EqualTo(controlling));
                     if (controlling)
@@ -1625,13 +1757,28 @@ public sealed class RemoteControlConsoleTest : GameTest
                         Assert.That(state.Inventory, Is.Empty);
                     }
                 });
+
+                if (controlling)
+                {
+                    SEntMan.EventBus.RaiseLocalEvent(consoleUid,
+                        new BoundUIClosedEvent(RemoteControlUIKey.Key, consoleUid, user));
+
+                    Assert.That(console.Controller, Is.Null);
+                    Assert.That(
+                        appearanceSystem.TryGetData(
+                            brain,
+                            RemoteControlBrainVisuals.Connected,
+                            out bool connected,
+                            brainAppearance),
+                        Is.True);
+                    Assert.That(connected, Is.False);
+                }
             }
             finally
             {
                 SEntMan.DeleteEntity(map);
             }
         });
-    }
 
     [Test]
     public async Task RemotelyControlledBorgReactivatesWhenCellRecharges()
@@ -1753,6 +1900,17 @@ public sealed class RemoteControlConsoleTest : GameTest
             ControllerAccessibilityChecked = false;
             ControllerAccessibilityHandled = false;
             ControllerAccessible = false;
+        }
+
+        public RemoteControlUiInteractionActorEvent RaiseRemoteUiInteractionActor(
+            EntityUid controller,
+            EntityUid target,
+            Enum uiKey,
+            bool isOpenAttempt)
+        {
+            var args = new RemoteControlUiInteractionActorEvent(controller, target, uiKey, isOpenAttempt);
+            RaiseLocalEvent(ref args);
+            return args;
         }
 
         private void OnBoundInterfaceMessageAttempt(ref BoundUserInterfaceMessageAttempt args)

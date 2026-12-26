@@ -208,30 +208,28 @@ public abstract partial class SharedDoAfterSystem : EntitySystem
         if (args.EventTarget is { Valid: true } eventTarget && !Exists(eventTarget))
             return true;
 
-        if (!TryComp(args.User, out TransformComponent? userXform))
-            return true;
-
-        TransformComponent? targetXform = null;
-        if (args.Target is { } target && !TryComp(target, out targetXform))
-            return true;
-
-        if (args.Used is { } @using && !Exists(@using))
-            return true;
-
         // TODO: Re-use existing xform query for these calculations.
         if (args.BreakOnMove && !(!args.BreakOnWeightlessMove && _gravity.IsWeightless(args.User)))
         {
-            // Whether the user has moved too much from their original position.
-            if (!_transform.InRange(userXform.Coordinates, doAfter.UserPosition, args.MovementThreshold))
+            if (!TryComp(doAfter.MovementEntity, out TransformComponent? movementXform)) // Starlight
                 return true;
 
-            // Whether the distance between the user and target(if any) has changed too much.
-            if (targetXform != null &&
-                targetXform.Coordinates.TryDistance(EntityManager, userXform.Coordinates, out var distance))
+            // Whether the effective movement entity has moved too much from its original position.
+            if (!_transform.InRange(movementXform.Coordinates, doAfter.UserPosition, args.MovementThreshold))
+                return true;
+
+            // Whether the distance between the effective movement entity and the target(if any) has changed too much.
+            // Starlight Start
+            if (args.Target is { } target)
             {
-                if (Math.Abs(distance - doAfter.TargetDistance) > args.MovementThreshold)
+                if (!TryComp(target, out TransformComponent? targetXform))
+                    return true;
+
+                if (targetXform.Coordinates.TryDistance(EntityManager, movementXform.Coordinates, out var distance)
+                    && Math.Abs(distance - doAfter.TargetDistance) > args.MovementThreshold)
                     return true;
             }
+            // Starlight End
         }
 
         // Whether the user and the target are too far apart.
@@ -285,7 +283,6 @@ public abstract partial class SharedDoAfterSystem : EntitySystem
         var hasNoSpecificComponents = !HasComp<StationAiOverlayComponent>(args.User) && !HasComp<AbductorScientistComponent>(args.User) && !HasComp<AbductorAgentComponent>(args.User);
         if (args.RequireCanInteract && !_actionBlocker.CanInteract(args.User, args.Target) && hasNoSpecificComponents)
             return true;
-
 
         return false;
     }

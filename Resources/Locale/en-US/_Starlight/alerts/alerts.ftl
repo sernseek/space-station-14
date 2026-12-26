@@ -15,12 +15,16 @@ alerts-gps-name = [color=green]AstroNav Mass Scanner[/color]
 alerts-gps-desc = You have an AstroNav cartridge in your PDA, allowing you to view an in-built mass scanner! [color=orange]Click this[/color] to toggle the menu.
 alerts-held-breath-name = [color=lightblue]Held breath[/color]
 alerts-held-breath-desc = You are [color=lightblue]holding your breath[/color]! Click the alert to stop holding your breath, preferably before you suffocate.
+alerts-predator-hunt-name = Predator Hunt
+alerts-predator-hunt-desc = A fire dragon has marked you as prey. Your movement speed is reduced by 8%.
 alerts-souldebt-name = [color=purple]Soul Debt[/color]
 alerts-souldebt-desc = Your soul will be reclaimed upon your death, preventing your revival.
 alerts-surge-name = [color=yellow]Stamina Surge[/color]
 alerts-surge-desc = You have increased stamina regeneration and resistance [color=red]at the cost of increased hunger drain[/color]
 alerts-tracking-scent-name = Tracking scent
 alerts-tracking-scent-desc = You're actively following a scent trail. You can't keep track of it forever.
+alerts-tiredness-name = Tiredness
+alerts-tiredness-desc = You are getting increasingly tired. Going too long without rest will be debillitating.
 alerts-wrapped-name = [color=lightblue]Wrapped up[/color]
 alerts-wrapped-desc = You are [color=red]wrapped up[/color]! Click the alert to attempt to unwrap yourself.
 alerts-zoomies-name = [color=lightblue]Zoomies!![/color]
