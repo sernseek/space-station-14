@@ -180,3 +180,13 @@ loadout-group-atmospheric-technician-id = 大气技师 ID
 loadout-group-ties = 领带
 
 loadout-group-bartender-eyewear = 酒保眼镜
+
+loadout-group-mining-specialist-outerclothing = 采矿专员外衣
+
+loadout-group-mining-specialist-shoes = 采矿专员鞋子
+
+loadout-group-mining-specialist-backpack = 采矿专员背包
+
+loadout-group-radiohost-disks = 黑胶唱片
+
+loadout-group-radiohost-ads = 广告

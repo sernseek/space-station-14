@@ -5,7 +5,7 @@
     <GuideEntityEmbed Entity="MobFelionoid" Caption=""/>
   </Box>
 
-  一种体型较小、步伐轻盈的猫科物种。
+  猫科人是一种体型较小、以步伐轻盈著称的猫科物种。
 
   ## 年龄与姓名
   猫科人的寿命与人类相近，不过年老时会出现更多并发症。
@@ -17,11 +17,24 @@
   徒手爪击造成[color=red]3[/color]点切割伤害，攻击频率是人类的[color=yellow]2[/color]倍。
   因此，他们更容易[color=yellow]推搡[/color]和[color=red]缴械[/color]他人。
 
-  此外，猫科人的跑动速度比人类[color=lightgreen]快 25%[/color]——前提是[color=yellow]不穿鞋[/color]；穿鞋时则快[color=lightgreen]5%[/color]。
+  与人类相比，休息充分的猫科人跑动速度[color=lightgreen]快 25%[/color]。
 
   猫科人也更容易受到伤害：
   - 累积[color=red]85[/color]点伤害时进入濒危状态。
   - 累积[color=red]170[/color]点伤害时死亡。
+
+  ## 浅眠
+  处于浅眠状态时，他们仍能听到周围动静，并通过声音感知[color=yellow]10 米[/color]范围内的附近实体。
+
+  ## 小睡时间
+  若约[color=yellow]25 分钟[/color]没有小睡，疲倦会使他们的行走和奔跑速度降低[color=yellow]5%[/color]。达到[color=red]30 分钟[/color]后，减速幅度会达到[color=red]25%[/color]。
+
+  ## 打呼噜
+  如果猫科人在睡眠时身负伤势，他们会自动开始打呼噜，缓慢恢复灼热、寒冷、钝击、切割、穿刺与失血伤害，并止住出血。
+  当被受伤的类人生物抱在怀中时，猫科人也会自动打呼噜，协助对方愈合伤势。
+
+  ## 飞扑
+  猫科人可以纵身跃入毫无防备的类人生物怀中——在他们眼里，这些人就是行走的睡垫。[color=yellow]飞扑[/color]动作需要摇晃尾巴蓄力[color=yellow]2 秒[/color]；移动会打断蓄力。空手的目标可以接住并抱起飞扑而来的猫科人；否则，撞击会将双方一同扑倒。飞扑的冷却时间为[color=yellow]30 秒[/color]。
 
   ## 武器后坐力
   猫科人会被大口径武器推着移动。大口径武器每开一枪，都会令其受到[color=yellow]耐力伤害[/color]。

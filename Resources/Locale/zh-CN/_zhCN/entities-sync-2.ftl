@@ -447,3 +447,371 @@ ent-ClothingUniformJumpsuitCentcomFormalCAD = 中央行政部军官正式连体�
 
 ent-ClothingUniformJumpsuitCentcomFormalCCD = 中央货运部军官正式连体衣
     .desc = 中央指挥部军官穿着的正式连体衣。
+
+ent-ImpaleSpear = 灵魂之矛
+    .desc = 一支由虚灵能量凝聚而成的危险长矛。
+
+ent-IndividualFirstAidKitNTNC = 单兵急救包
+    .desc = 一只重型急救包，带有专门安放医疗用品的卡槽和挂钩，除此之外别无他物。
+
+ent-InlineHeatExchanger = 直通式散热器
+    .desc = 在管道与周围环境之间传递热量。
+
+ent-InlineHeatExchangerBend = 直通式散热器
+    .desc = 在管道与周围环境之间传递热量。
+
+ent-JugCTFBomb = 化学剂桶
+    .desc = 用于盛放大量化学品或溶液。极不建议抱桶豪饮。
+
+ent-KnivesRune = 斩魂符文
+
+ent-LaserHitscanBase = 基础激光射线
+
+ent-LeftArmNeoArachnid = 新蛛人左臂
+
+ent-LeftArmNeoAvali = 新阿瓦利左臂
+
+ent-LeftArmNeoCyclorite = 新赛克洛人左臂
+
+ent-LeftArmNeoDiona = 新狄奥娜左臂
+
+ent-LeftArmNeoFelionoid = 新猫科人左臂
+
+ent-LeftArmNeoHuman = 新人类左臂
+
+ent-LeftArmNeoLagomorph = 新兔形人左臂
+
+ent-LeftArmNeoMoth = 新蛾人左臂
+
+ent-LeftArmNeoReptilian = 新蜥蜴人左臂
+
+ent-LeftArmNeoResomi = 新雷索米左臂
+
+ent-LeftArmNeoShadekin = 新影裔左臂
+
+ent-LeftArmNeoSlime = 新拉斯比左臂
+
+ent-LeftArmNeoThaven = 新塔文左臂
+
+ent-LeftArmNeoVox = 新沃克斯左臂
+
+ent-LeftFootNeoArachnid = 新蛛人左脚
+
+ent-LeftFootNeoAvali = 新阿瓦利左脚
+
+ent-LeftFootNeoCyclorite = 新赛克洛人左脚
+
+ent-LeftFootNeoDiona = 新狄奥娜左脚
+
+ent-LeftFootNeoFelionoid = 新猫科人左脚
+
+ent-LeftFootNeoHuman = 新人类左脚
+
+ent-LeftFootNeoLagomorph = 新兔形人左脚
+
+ent-LeftFootNeoMoth = 新蛾人左脚
+
+ent-LeftFootNeoReptilian = 新蜥蜴人左脚
+
+ent-LeftFootNeoResomi = 新雷索米左脚
+
+ent-LeftFootNeoShadekin = 新影裔左脚
+
+ent-LeftFootNeoSlime = 新拉斯比左脚
+
+ent-LeftFootNeoThaven = 新塔文左脚
+
+ent-LeftFootNeoVulpkanin = 新伏尔卡宁左脚
+
+ent-LeftHandNeoArachnid = 新蛛人左手
+
+ent-LeftHandNeoAvali = 新阿瓦利左手
+
+ent-LeftHandNeoCyclorite = 新赛克洛人左手
+
+ent-LeftHandNeoDiona = 新狄奥娜左手
+
+ent-LeftHandNeoFelionoid = 新猫科人左手
+
+ent-LeftHandNeoHuman = 新人类左手
+
+ent-LeftHandNeoLagomorph = 新兔形人左手
+
+ent-LeftHandNeoMoth = 新蛾人左手
+
+ent-LeftHandNeoReptilian = 新蜥蜴人左手
+
+ent-LeftHandNeoResomi = 新雷索米左手
+
+ent-LeftHandNeoShadekin = 新影裔左手
+
+ent-LeftHandNeoSlime = 新拉斯比左手
+
+ent-LeftHandNeoThaven = 新塔文左手
+
+ent-LeftLegNeoArachnid = 新蛛人左腿
+
+ent-LeftLegNeoAvali = 新阿瓦利左腿
+
+ent-LeftLegNeoCyclorite = 新赛克洛人左腿
+
+ent-LeftLegNeoDiona = 新狄奥娜左腿
+
+ent-LeftLegNeoFelionoid = 新猫科人左腿
+
+ent-LeftLegNeoHuman = 新人类左腿
+
+ent-LeftLegNeoLagomorph = 新兔形人左腿
+
+ent-LeftLegNeoMoth = 新蛾人左腿
+
+ent-LeftLegNeoReptilian = 新蜥蜴人左腿
+
+ent-LeftLegNeoResomi = 新雷索米左腿
+
+ent-LeftLegNeoShadekin = 新影裔左腿
+
+ent-LeftLegNeoSlime = 新拉斯比左腿
+
+ent-LeftLegNeoThaven = 新塔文左腿
+
+ent-LeftLegNeoVox = 新沃克斯左腿
+
+ent-LeftLegNeoVulpkanin = 新伏尔卡宁左腿
+
+ent-LightArmorKit = 轻型装甲套件
+    .desc = 这套组件可将大多数载具的装甲升级至 II 级。
+
+ent-LighthouseCircuitBoard = 法则板（灯塔）
+    .desc = 一块载有灯塔法则集的电子板。
+
+ent-LockableButtonBlackstar = 可上锁按钮
+    .desc = 用来启动某种设备的按钮。
+
+ent-LockableButtonCommunist = 可上锁按钮
+    .desc = 用来启动某种设备的按钮。
+
+ent-LockableButtonFreelance = 可上锁按钮
+    .desc = 用来启动某种设备的按钮。
+
+ent-LockableButtonNukeop = 可上锁按钮
+    .desc = 用来启动某种设备的按钮。
+
+ent-LockableButtonSolgov = 可上锁按钮
+    .desc = 用来启动某种设备的按钮。
+
+ent-LockableButtonSyndicateAgent = 可上锁按钮
+    .desc = 用来启动某种设备的按钮。
+
+ent-LockableButtonVisitor = 可上锁按钮
+    .desc = 用来启动某种设备的按钮。
+
+ent-LockableButtonWizard = 可上锁按钮
+    .desc = 用来启动某种设备的按钮。
+
+ent-LockableButtonXenoborg = 可上锁按钮
+    .desc = 用来启动某种设备的按钮。
+
+ent-MagazineBox5x23mmM443FMJ = 弹药盒（5x23mm M443 无壳 FMJ）
+    .desc = 一只紧凑的军用制式补充弹药盒，装有 300 发 5x23mm M443 无壳全金属被甲弹，足够装满五个 M7S“穿孔者”弹匣。
+
+ent-MagazineSubMachineGunM7S = M7S 弹匣（5x23mm M443 无壳 FMJ）
+    .desc = 专为 M7S“穿孔者”冲锋枪打造的紧凑型 60 发弹匣，装填 5x23mm M443 无壳全金属被甲弹。
+
+ent-MagazineSubMachineGunM7SEmpty = M7S 弹匣（5x23mm M443 无壳 FMJ）
+    .desc = M7S“穿孔者”冲锋枪用的 60 发空弹匣，可装填 5x23mm M443 无壳全金属被甲弹。
+
+ent-MailingUnitMining = 邮件投递单元
+    .desc = 一台气动邮件投递装置。
+
+ent-MaterialXenoborgCrystal = 异种赛博格晶体
+    .desc = 一种由核聚变生成的特殊晶体，用于制造异种赛博格。
+
+ent-MaterialXenoborgCrystal1 = 异种赛博格晶体
+    .desc = 一种由核聚变生成的特殊晶体，用于制造异种赛博格。
+
+ent-MaterialXenoborgCrystal5 = 异种赛博格晶体
+    .desc = 一种由核聚变生成的特殊晶体，用于制造异种赛博格。
+
+ent-MechEquipmentClamp = 液压夹钳
+    .desc = 作业机甲专用装备，可将板条箱、储物柜及其他重物装入机甲货舱。
+
+ent-MechRipleyFilled = 里普利 APLU
+    .desc = 多功能且披有轻甲的里普利机甲几乎适用于所有重体力作业场景。“APLU”意为自主动力装载单元。
+
+ent-MechRipleyWreck = 里普利机甲残骸
+    .desc = 一台被摧毁的机甲残骸，仍可切割成废料回收。
+
+ent-MedkitCombatFilledAlternative = 战斗医疗包
+    .desc = 专为我们当中的重火力好手准备。
+
+ent-MeteorShieldBeam = 陨石护盾光束
+
+ent-MeteorShieldComputerCircuitboard = 陨石护盾控制台主板
+    .desc = 用于陨石护盾控制台的计算机印刷电路板。
+
+ent-MeteorShieldSatellite = 陨石护盾卫星
+    .desc = 一颗能击落附近陨石的小型防御卫星。只有漂浮在开放太空中才能运作，因此需要把它拖出船体外部再开启。
+
+ent-MiningTicket = 兑换券
+    .desc = 用你的兑换券来换装备吧！
+
+ent-MiningTicket10 = 兑换券
+    .desc = 用你的兑换券来换装备吧！
+
+ent-MiningTicket100 = 兑换券
+    .desc = 用你的兑换券来换装备吧！
+
+ent-MiningTicket15 = 兑换券
+    .desc = 用你的兑换券来换装备吧！
+
+ent-MiningTicket20 = 兑换券
+    .desc = 用你的兑换券来换装备吧！
+
+ent-MiningTicket25 = 兑换券
+    .desc = 用你的兑换券来换装备吧！
+
+ent-MiningTicket30 = 兑换券
+    .desc = 用你的兑换券来换装备吧！
+
+ent-MiningTicket5 = 兑换券
+    .desc = 用你的兑换券来换装备吧！
+
+ent-MiningTicket50 = 兑换券
+    .desc = 用你的兑换券来换装备吧！
+
+ent-MobFireDragon = 火龙
+    .desc = 一头庞大的西方巨龙，鳞片滚烫如余烬，双翼展开足以遮蔽苍穹。
+
+ent-MobHiveXenoDrone = 异形工蜂
+    .desc = 从轨道核平它，这是唯一保险的办法。
+
+ent-MobXenoEmpress = 异形女皇
+    .desc = 从轨道核平它，这是唯一保险的办法。
+
+ent-MobXenoHunter = 异形猎手
+    .desc = 从轨道核平它，这是唯一保险的办法。
+
+ent-MobXenoLarva = 异形幼体
+    .desc = 一只毫无防备的生物，别让它长大……
+
+ent-MobXenoLarvaRoyal = 女皇幼体
+    .desc = 一只毫无防备的生物，别让它长大……
+
+ent-MobXenoStunner = 异形致晕者
+    .desc = 从轨道核平它，这是唯一保险的办法。
+
+ent-MultiFirstAidKitNTNC = 单兵急救包
+    .desc = 一只重型急救包，带有专门安放医疗用品的卡槽和挂钩，除此之外别无他物。
+
+ent-NTNCMarineMedic = 纳米传讯海军陆战队医护兵ID卡
+    .desc = 在空间站各处区域通行所必需的卡片。
+
+ent-NTNCMarineOfficer = 纳米传讯海军陆战队军官ID卡
+    .desc = 在空间站各处区域通行所必需的卡片。
+
+ent-NTNCMarineSL = 纳米传讯海军陆战队班长ID卡
+    .desc = 在空间站各处区域通行所必需的卡片。
+
+ent-NTNCMedicOfficer = NTNC 海军陆战队军官 PDA
+    .desc = 个人数字助理。
+
+ent-NTNCMedicPDA = NTNC 海军陆战队医护兵 PDA
+    .desc = 个人数字助理。
+
+ent-NTNCMedicSL = NTNC 海军陆战队班长 PDA
+    .desc = 个人数字助理。
+
+ent-NTNCMedkit = 单兵急救包
+    .desc = 一只重型急救包，带有专门安放医疗用品的卡槽和挂钩，除此之外别无他物。
+
+ent-OrganNeoAvaliLungs = 阿瓦利赛博肺
+    .desc = 从大气中过滤氧气，再送入血液用作电子载体。完全是赛博构造，与面罩的过滤系统协同工作。
+
+ent-PelletClusterSoul3 = 灵魂碎片
+    .desc = 如果你能看见这东西，那你多半已经死了！
+
+ent-Pew = 木制教堂长椅
+    .desc = 并排摆上几张，就能拼成一排像样的教堂长椅。
+
+ent-PewSolo = 木制教堂长椅
+    .desc = 并排摆上几张，就能拼成一排像样的教堂长椅。
+
+ent-PhoneInstrumentMedtak = MedTak 电话
+    .desc = 别弄坏了，它可是有白金级保障的。
+
+ent-PlayerStationAiNTNC = 纳米传讯海军部队 AI 核心
+    .desc = 专为纳米传讯海军部队打造的人工智能核心，配备海军通讯系统与海军默认法则。
+
+ent-ProjectileAncientFlame = 远古烈焰
+    .desc = 如果你能看见这东西，那你多半已经死了！
+
+ent-ProjectileHeatedRebar = 烧红的钢筋
+    .desc = 一根滚烫的过热钢筋，疼得要命！
+
+ent-ProjectilePolyShadow = 暗影弹
+    .desc = 虚无！
+
+ent-ProjectileSoulKnife = 灵魂飞刀
+    .desc = 一把旋转的虚灵飞刀，最好别靠近。
+
+ent-PuppetmasterCircuitBoard = 法则板（傀儡师）
+    .desc = 一块载有傀儡师法则集的电子板。
+
+ent-RadioHandheldCommand = 指挥部无线电
+    .desc = 供指挥部频道使用的手持无线电。即使电信系统瘫痪也能正常工作。
+
+ent-RadioHandheldEngineering = 工程部无线电
+    .desc = 一台方便好用的工程部无线电。即使电信系统瘫痪也能正常工作。
+
+ent-RadioHandheldFreelance = 自由职业者无线电
+    .desc = 一台调谐至自由职业频道的手持无线电。
+
+ent-RandomHumanoidSpawnerNTNCMarineFTL = NTNC 海军陆战队火力组长
+
+ent-RandomHumanoidSpawnerNTNCMarineMedic = NTNC 海军陆战队医护兵
+
+ent-RandomHumanoidSpawnerNTNCMarineOfficer = NTNC 海军陆战队军官
+
+ent-RandomHumanoidSpawnerNTNCMarineSL = NTNC 海军陆战队班长
+
+ent-RangeLaser = 绿色激光
+
+ent-ReaperScythe = 死神镰刀
+    .desc = 畏惧死神吧。
+
+ent-RightArmNeoArachnid = 新蛛人右臂
+
+ent-RightArmNeoAvali = 新阿瓦利右臂
+
+ent-RightArmNeoCyclorite = 新赛克洛人右臂
+
+ent-RightArmNeoDiona = 新狄奥娜右臂
+
+ent-RightArmNeoFelionoid = 新猫科人右臂
+
+ent-RightArmNeoHuman = 新人类右臂
+
+ent-RightArmNeoLagomorph = 新兔形人右臂
+
+ent-RightArmNeoMoth = 新蛾人右臂
+
+ent-RightArmNeoReptilian = 新蜥蜴人右臂
+
+ent-RightArmNeoResomi = 新雷索米右臂
+
+ent-RightArmNeoShadekin = 新影裔右臂
+
+ent-RightArmNeoSlime = 新拉斯比右臂
+
+ent-RightArmNeoThaven = 新塔文右臂
+
+ent-RightArmNeoVox = 新沃克斯右臂
+
+ent-RightFootNeoArachnid = 新蛛人右脚
+
+ent-RightFootNeoAvali = 新阿瓦利右脚
+
+ent-RightFootNeoCyclorite = 新赛克洛人右脚
+
+ent-RightFootNeoDiona = 新狄奥娜右脚

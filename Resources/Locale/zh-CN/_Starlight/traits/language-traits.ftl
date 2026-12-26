@@ -58,3 +58,7 @@ trait-language-cygnistandard-desc = 你通过居住或其他途径学会了USSP�
 trait-language-nexusintegrated-name = 联结整合语
 
 trait-language-nexusintegrated-desc = 你拥有联结上行植入体，尽管你并非阿瓦利人或雷索米人。你很可能在他们的文化中长大，或是在长期痴迷与文化沉浸后设法弄到了一个。你必须不是实验体，且懂得抓挠语才能选择此特质。
+
+trait-language-phibia-name = 菲比亚语
+
+trait-language-phibia-desc = 你会说菲比亚语，即两栖人的语言。虽然它与大多数蜥蜴人所说的龙语是远亲，但岁月的流逝几乎磨灭了它们同源的所有痕迹。

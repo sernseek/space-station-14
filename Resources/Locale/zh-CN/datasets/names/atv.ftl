@@ -12,5 +12,5 @@ descriptions-atv-dataset-11 = 笨拙调整的流浪汉。
 descriptions-atv-dataset-12 = 艺术悲剧志愿者。
 descriptions-atv-dataset-13 = 自动墨西哥卷空缺。
 descriptions-atv-dataset-14 = 又一幅绝佳景色。
-descriptions-atv-dataset-15 = 所有处男。
+descriptions-atv-dataset-15 = 绝对是维吉里乌斯。
 descriptions-atv-dataset-16 = 一辆糟糕的载具。

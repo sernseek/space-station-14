@@ -35,3 +35,7 @@ uplink-fake-stamps-desc = 用辛迪加仿制的正版印章糊弄整个空间站
 uplink-joke-stamps-name = 恶作剧印章盒
 
 uplink-joke-stamps-desc = 专为那些真的、真的特别想羞辱某人的时刻准备。
+
+uplink-gorilla-grenade-name = 压缩大猩猩手榴弹
+
+uplink-gorilla-grenade-desc = 一枚压缩了 3 只大猩猩的手榴弹——别指望它们对你友善。

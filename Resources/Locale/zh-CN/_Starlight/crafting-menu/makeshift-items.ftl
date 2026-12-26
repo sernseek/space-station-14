@@ -226,3 +226,13 @@ crafting-menu-name-molo = 莫洛托夫鸡尾酒
 crafting-menu-text-molo = 任何不满分子的经典之选，掌心之中的无政府主义。
 
 construction-graph-tag-drink-bottle = 任意大玻璃瓶
+
+crafting-menu-text-slicer = 一把土制锯片发射器。
+
+construction-graph-oxytank = 任意气罐
+
+crafting-menu-text-crossbow = 构思精巧的磁力弩设计，自由人的武器。
+
+construction-graph-signaltrigger = 信号触发器
+
+construction-graph-tag-powercellhigh = 大容量动力电池

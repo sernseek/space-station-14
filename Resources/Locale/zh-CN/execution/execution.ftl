@@ -40,3 +40,11 @@ execution-popup-self-gun-complete-internal = 你朝自己的头部开了一枪�
 execution-popup-self-melee-complete-external = { CAPITALIZE(THE($attacker)) }割开了自己的喉咙！
 execution-popup-self-gun-complete-external = { CAPITALIZE(THE($attacker)) }朝自己的头部开了一枪！
 # Starlight end
+
+execution-popup-self-initial-internal = 你将 {THE($weapon)} 抵在自己的喉咙上。
+
+execution-popup-self-initial-external = { CAPITALIZE(THE($attacker)) }将 {$weapon} 抵在自己的喉咙上。
+
+execution-popup-self-complete-internal = 你割开了自己的喉咙！
+
+execution-popup-self-complete-external = { CAPITALIZE(THE($attacker)) }割开了自己的喉咙！

@@ -3,6 +3,7 @@ using Content.Client.Guidebook.Richtext;
 using Content.IntegrationTests.Fixtures;
 using Robust.Shared.ContentPack;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Utility;
 using System.Linq;
 using Content.Shared.Guidebook;
 
@@ -27,17 +28,23 @@ public sealed class GuideEntryPrototypeTests : GameTest
 
         foreach (var proto in prototypes)
         {
+            ResPath[] paths = [];
             await client.WaitAssertion(() =>
             {
-                foreach (var path in new[] { proto.Text, resMan.GetLocalizedGuide(proto.Text) }.Distinct())
+                paths = new[] { proto.Text, resMan.GetLocalizedGuide(proto.Text) }.Distinct().ToArray();
+            });
+
+            foreach (var path in paths)
+            {
+                await client.WaitAssertion(() =>
                 {
                     using var reader = resMan.ContentFileReadText(path);
                     Assert.That(parser.TryAddMarkup(new Document(), reader.ReadToEnd()), $"Failed to parse guidebook: {proto.Id} ({path})");
-                }
-            });
+                });
 
-            // Avoid styleguide update limit
-            await client.WaitRunTicks(1);
+                // Avoid styleguide update limit
+                await client.WaitRunTicks(1);
+            }
         }
     }
 }

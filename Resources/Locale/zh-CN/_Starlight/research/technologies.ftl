@@ -63,3 +63,9 @@ research-technology-modular-hud-modules-arsenal-t2 = 高级安保 HUD 模块
 research-technology-modular-hud-modules-medical-t2 = 医疗 HUD 模块
 
 research-technology-radio-music-communication = 广播音乐通讯
+
+research-technology-vehicle-basic-parts = 基础载具零件
+
+research-technology-vehicle-advanced-parts = 高级载具零件
+
+research-technology-vehicle-security-parts = 安保载具零件

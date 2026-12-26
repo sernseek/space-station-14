@@ -33,3 +33,7 @@ marking-NeoAvaliVisorLightless-lightless = 无灯阿瓦利面罩
 marking-NeoAvaliVisorColorable = 可变色屏幕阿瓦利面罩
 
 marking-NeoAvaliVisorColorable-colorable = 可变色屏幕阿瓦利面罩
+
+marking-NeoAvaliLEDFaceBasic = 精简阿瓦利LED
+
+marking-NeoAvaliLEDFaceBasic-face = 精简阿瓦利LED

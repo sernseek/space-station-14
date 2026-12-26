@@ -10385,3 +10385,119 @@ map-string-mails = 邮件区
 map-string-small-classroom = 小教室
 # Stairs
 map-string-stairs = 楼梯
+
+## 以下由 compose_map_strings.py 按词元词典组合生成，
+## 需要润色的条目直接改这里的值即可（本工具不会覆盖已有 key）。
+
+# APC (Ame/Engineering Maints)
+map-string-apc-ame-engineering-maints = AME 工程维护通道 APC
+# APC (Artifact Room 1)
+map-string-apc-artifact-room-1 = 神器室 1 APC
+# APC (Artifact Room 2)
+map-string-apc-artifact-room-2 = 神器室 2 APC
+# APC (Atmospheric Front Desk)
+map-string-apc-atmospheric-front-desk = Atmospheric 前台 APC
+# APC (Atmospheric General)
+map-string-apc-atmospheric-general = Atmospheric 综合 APC
+# APC (Atmospheric Maints)
+map-string-apc-atmospheric-maints = Atmospheric 维护通道 APC
+# APC (Captains Office)
+map-string-apc-captains-office = 舰长办公室 APC
+# APC (Cargo)
+map-string-apc-cargo = 货运 APC
+# APC (Chemist Lab)
+map-string-apc-chemist-lab = 化学师实验室 APC
+# APC (Communication/Camera Servers)
+map-string-apc-communication-camera-servers = Communication 摄像头服务器 APC
+# APC (Courthouse)
+map-string-apc-courthouse = 法院 APC
+# APC (Cryo Hallway)
+map-string-apc-cryo-hallway = 冷冻走廊 APC
+# APC (Crystal Cove)
+map-string-apc-crystal-cove = 晶体湾 APC
+# APC (Downtown Maints)
+map-string-apc-downtown-maints = Downtown 维护通道 APC
+# APC (Drugstore Front)
+map-string-apc-drugstore-front = 药店前 APC
+# APC (Drugstore Lab)
+map-string-apc-drugstore-lab = 药店实验室 APC
+# APC (East General Hallway)
+map-string-apc-east-general-hallway = 东综合走廊 APC
+# APC (Engineering Front Desk)
+map-string-apc-engineering-front-desk = 工程前台 APC
+# APC (Engineering General)
+map-string-apc-engineering-general = 工程综合 APC
+# APC (EVA Storage/Security Front Desk)
+map-string-apc-eva-storage-security-front-desk = EVA 储藏安保前台 APC
+# APC (Evac/Detective)
+map-string-apc-evac-detective = 撤离侦探 APC
+# APC (Janitor/Sec Maints)
+map-string-apc-janitor-sec-maints = 清洁工安保维护通道 APC
+# APC (Lawyer/NCT Office)
+map-string-apc-lawyer-nct-office = 律师 NCT 办公室 APC
+# APC (Medical Department's Substation)
+map-string-apc-medical-department-s-substation = 医疗 Department's 变电站 APC
+# APC (Medical Front Desk)
+map-string-apc-medical-front-desk = 医疗前台 APC
+# APC (Mining)
+map-string-apc-mining = 采矿 APC
+# APC (North General Hallway)
+map-string-apc-north-general-hallway = 北综合走廊 APC
+# APC (Nuclear Reactor)
+map-string-apc-nuclear-reactor = 核反应堆 APC
+# APC (PA)
+map-string-apc-pa = 粒子加速器 APC
+# APC (Psychologist/Clown/Mime)
+map-string-apc-psychologist-clown-mime = 心理师小丑默剧演员 APC
+# APC (Robotic/Surgery Rooms)
+map-string-apc-robotic-surgery-rooms = Robotic 手术室室 APC
+# APC (Science Front Area)
+map-string-apc-science-front-area = 科研前区 APC
+# APC (Science Storage Room)
+map-string-apc-science-storage-room = 科研储藏室 APC
+# APC (Security locker room/ Brigmedic)
+map-string-apc-security-locker-room-brigmedic = 安保更衣室狱医 APC
+# APC (Security's Garage)
+map-string-apc-security-s-garage = 安保 Garage APC
+# APC (TEG Power bank)
+map-string-apc-teg-power-bank = TEG 电力银行 APC
+# APC (The Engine Change)
+map-string-apc-the-engine-change = 引擎更衣 APC
+# APC (Training Room)
+map-string-apc-training-room = 训练室 APC
+# APC (Warehouse)
+map-string-apc-warehouse = 仓库 APC
+# APC (Xenobiology maints)
+map-string-apc-xenobiology-maints = 异种生物学维护通道 APC
+# APC (Zookeeper)
+map-string-apc-zookeeper = 饲养员 APC
+# Back Airlock
+map-string-back-airlock = 后气闸门
+# Blank Room
+map-string-blank-room = Blank 室
+# Clothing
+map-string-clothing = 服装
+# Engi External
+map-string-engi-external = 工程外部
+# Front Dock
+map-string-front-dock = 前船坞
+# Main engine north
+map-string-main-engine-north = 主引擎北
+# Mining Bay air alarm
+map-string-mining-bay-air-alarm = 采矿舱空气警报器
+# Power Core #
+map-string-power-core = 电力核心
+# Reactor SMES
+map-string-reactor-smes = 反应堆 SMES
+# Reactor substation
+map-string-reactor-substation = 反应堆变电站
+# Shuttle Workshop
+map-string-shuttle-workshop = 穿梭机工坊
+# South cargo bay
+map-string-south-cargo-bay = 南货运舱
+# The Engine Change Shop
+map-string-the-engine-change-shop = 引擎更衣商店
+# Virology North
+map-string-virology-north = 病毒学北
+# Virology South
+map-string-virology-south = 病毒学南

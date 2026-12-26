@@ -61,3 +61,11 @@ chat-emote-msg-arf = 汪汪。
 chat-emote-msg-blink = 眨眼。
 
 chat-emote-msg-drool = 流口水。
+
+chat-emote-name-dragon-roar = 龙吼
+
+chat-emote-name-fire-dragon-roar = 怒吼
+
+chat-emote-msg-dragon-roar = 发出一声雷鸣般的怒吼！
+
+chat-emote-msg-fire-dragon-roar = 发出怒吼！

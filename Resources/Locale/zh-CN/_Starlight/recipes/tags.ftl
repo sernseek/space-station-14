@@ -20,3 +20,13 @@ construction-graph-tag-remote-signaller-adv = 一个高级遥控信号器
 construction-graph-tag-airlock-cycler-electronics = 气闸门控制器电子元件
 
 drone-construction-guide-string = 将左右赛博格手臂插入无人机外壳。
+
+construction-graph-tag-mercenary-hardsuit = 雇佣兵硬质宇航服
+
+construction-graph-tag-empress-chitin = 女皇甲壳
+
+construction-recipe-inline-heat-exchanger = 直通式散热器
+
+construction-recipe-inline-heat-exchanger-bend = 直通式散热器弯头
+
+construction-graph-tag-mining-hardsuit = 采矿硬质宇航服

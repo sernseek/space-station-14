@@ -13,11 +13,12 @@ blood-bound-round-end = [color=white]{CAPITALIZE($name)}[/color]（[color=gray]{
 blood-bound-recruiter-greeting =
     你是一名血契者。
     你已获得与一名船员立下血誓的能力。
+    留意可以加入你血誓的船员头顶的图标。
     请明智地使用此能力，并完成纳尔西之子交给你的目标。
 
 blood-bound-role-greeting =
-    你已被立下血誓。
-    听从你的血契者，帮助他们完成目标。
+    你已被纳入血誓。
+    你与你的血契者共享相同的目标。请通力合作完成它们。
 
 blood-bound-briefing = 与你的血契者合作，完成你的所有目标。
 
@@ -66,3 +67,9 @@ objective-condition-blood-bound-firestake-description = 我们需要烧死{$coun
     [one]人
     *[other]人
     } 于{$zone}的火刑柱上，且须在他们还活着时。
+
+blood-bound-partner-departed = 你的血契者已离开。你将保留原有目标，并可与一名新搭档立下血誓。
+
+objective-condition-blood-bound-cannibalism = 食用 {$count} 份智慧生物的肉。
+
+objective-condition-blood-bound-cannibalism-description = 我们需要食用来自不同人的器官、肢体或肉，或者食用以智慧生物的肉制成的不同菜肴。

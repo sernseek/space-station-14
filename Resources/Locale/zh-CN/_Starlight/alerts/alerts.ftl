@@ -45,3 +45,11 @@ alerts-nanochat-desc = 你收到了一条新消息！
 alerts-tracking-scent-name = 追踪气味
 
 alerts-tracking-scent-desc = 你正在积极跟随气味痕迹。你无法永远追踪下去。
+
+alerts-predator-hunt-name = 掠食狩猎
+
+alerts-predator-hunt-desc = 一条火龙已将你标记为猎物。你的移动速度降低 8%。
+
+alerts-tiredness-name = 疲倦
+
+alerts-tiredness-desc = 你正变得越来越疲倦。过长时间不休息会让你虚弱不堪。

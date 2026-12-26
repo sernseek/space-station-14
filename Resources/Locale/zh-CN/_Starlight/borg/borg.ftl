@@ -61,3 +61,5 @@ borg-type-unselected-transponder = 赛博格
 borg-type-unselected-name = 未选择
 
 borg-type-unselected-desc = 尚未选择类型的空白机壳。
+
+borg-ui-swappable-modules-label = 可更换模块：

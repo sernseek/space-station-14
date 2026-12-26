@@ -100,3 +100,5 @@ loadout-tab-search = 搜索物品
 loadout-tab-antags = 敌对角色
 
 loadout-tab-species = 物种
+
+loadout-tab-folder-tooltip = 共 {$count} 件类似“{$item}”的物品。点击显示全部。

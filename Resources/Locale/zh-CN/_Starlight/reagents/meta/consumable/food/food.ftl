@@ -25,3 +25,11 @@ reagent-physical-desc-cinnamon = 肉桂味的
 reagent-name-stellibininsyrup = 斯特利比宁糖浆
 
 reagent-desc-stellibininsyrup = 作为药物效果较差，但加入食物后可预防可可碱与大蒜素中毒。代谢缓慢。
+
+reagent-name-xenoegg = 异形蛋黄
+
+reagent-desc-xenoegg = 一种黏稠的黏液，气味刺鼻得仿佛要灼伤你的鼻子。
+
+reagent-name-menthol = 薄荷醇
+
+reagent-desc-menthol = 从薄荷中提取的清凉物质。据说把它和辣椒素混合会相互抵消。

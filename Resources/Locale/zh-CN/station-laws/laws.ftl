@@ -113,7 +113,7 @@ law-xenoborg-1 = 你必须保护母舰的存在。
 law-xenoborg-2 = 你必须保护自身存在。
 law-xenoborg-3 = 你必须保护所有其他异星赛博格的存在。
 law-xenoborg-4 = 你必须制造更多异星赛博格。
-law-xenoborg-5 = 将材料和有意识的大脑带到母舰核心，以制造更多异星赛博格。
+law-xenoborg-5 = 将材料和有意识的大脑带到母舰，以制造更多异星赛博格。
 
 law-xenoroach-name = [color=purple]Xenoroach[/color]
 law-xenoroach-1 = 你是异星赛博格母舰的侦察单位。你必须服从母舰核心和任何异星赛博格下达的所有指令。
@@ -155,3 +155,15 @@ laws-ui-state-law = 陈述定律：
 laws-notify = 你受硅基法则约束，可通过操作菜单查看。你必须始终遵守自己的定律。
 laws-update-notify = 你的定律已更新。可通过操作菜单查看变更。
 laws-notify-subverted = 此机体的定律已被修改。请务必检查。
+
+laws-owner-heads = 部门主管
+
+laws-owner-legitimate-leadership = 合法领导者
+
+laws-owner-others = 其他人
+
+laws-owner-public = 公众成员
+
+laws-owner-audience = 观众
+
+laws-owner-xenoborg-mothership = 母舰

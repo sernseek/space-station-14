@@ -22,4 +22,6 @@ names-syndicate-normal-dataset-21 = 尤尼福姆
 names-syndicate-normal-dataset-22 = 维克托
 names-syndicate-normal-dataset-23 = 威士忌
 names-syndicate-normal-dataset-24 = 埃克斯射线
-names-syndicate-normal-dataset-25 = 祖鲁
+names-syndicate-normal-dataset-25 = 扬基
+
+names-syndicate-normal-dataset-26 = 祖鲁

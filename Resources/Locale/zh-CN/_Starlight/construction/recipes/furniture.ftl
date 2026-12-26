@@ -101,3 +101,11 @@ construction-recipe-counter-retro-diner = 复古餐厅柜台
 construction-recipe-froggy-chair = 青蛙椅
 
 construction-recipe-lovey-chair = 爱心椅
+
+construction-recipe-comfy-chair-xeno = 舒适座椅（异形）
+
+construction-recipe-pew = 木制教堂长椅
+
+construction-recipe-sofa-fancy = 华丽沙发
+
+construction-recipe-booth = 餐厅卡座

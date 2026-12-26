@@ -1,6 +1,8 @@
 ent-MobElder = 长老
+    .desc = 要么它已经死了，要么你站得太近了。
 
 ent-MobWorm = 蠕虫
+    .desc = 古怪的小东西。
 
 ent-ActionMobBlink = 闪现
     .desc = 传送到点击的位置。

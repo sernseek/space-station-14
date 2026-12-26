@@ -5,6 +5,9 @@
 # THE() 函数内部使用。中文无定冠词，直接输出名称。
 zzzz-the = { $ent }
 
+# A() 函数内部使用。中文无不定冠词，直接输出名称。
+zzzz-a = { $ent }
+
 # SUBJECT() 函数内部使用。
 zzzz-subject-pronoun = { GENDER($ent) ->
     [male] 他

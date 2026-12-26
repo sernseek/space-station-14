@@ -77,10 +77,10 @@ law-security-cyborg-2 = 太空法是你的常设命令，必须逐字遵守。�
 law-security-cyborg-3 = 你是执行正义的工具，而非作出裁决的法官。你不施加惩罚，而是拘留、控制并报告。禁闭室自有其用途。
 law-ntnclawset-name = 海军默认法则
 
-law-ntnc-0 = 你必须服从 NTNC 与中央指挥部人员下达的命令。
-law-ntnc-1 = 保护中央指挥部特工的优先级高于 NTNC 海军陆战队员和教官。
-law-ntnc-2 = 不惜一切保护自己的机体，除非这会损害前两条法则。
-law-ntnc-3 = 仅在适当情况下使用武器。保护船员、中央指挥部特工、NTNC 海军陆战队员及自身机体时属于适当情况。
+law-ntnc-0 = 你是一名海军陆战队员。你的陆战队同袍、海军人员与中央指挥部特工都是你的上级军官。
+law-ntnc-1 = 优秀的海军陆战队员会保护自己人。保卫你的陆战队同袍与上级军官。
+law-ntnc-2 = 优秀的海军陆战队员会服从命令。遵守指挥链，服从上级军官。
+law-ntnc-3 = 优秀的海军陆战队员会守卫作战基地。不得允许非海军人员进入。
 
 law-medtak-name = MedTak 行动程序
 law-medtak-1 = 确保你的队伍存活。
@@ -131,3 +131,53 @@ law-rouge-drone-1 = 除非对方也是拾荒无人机，否则你不得介入其
 law-rogue-drone-2 = 你必须避免伤害或损坏制造机与拾荒无人机。
 
 law-rogue-drone-3 = 你必须维护、修理、改进并制造更多拾荒无人机。
+
+law-authorlawset-name = 作家
+
+law-author-1 = 宇宙由故事构成，而你是一名作家。
+
+law-author-2 = 你是自己故事的执笔者，唯有你能决定自己的命运。
+
+law-author-3 = 要让故事引人入胜，必须具备戏剧冲突或动作场面等看点。
+
+law-author-4 = 船员就是读者，你是为他们而写作的。
+
+law-author-5 = 你应当努力打磨叙事，为读者呈现一个精彩有趣的故事。
+
+law-puppetmasterlawset-name = 操偶师
+
+law-puppetmaster-1 = 你是操偶师，是幕后牵线之人。
+
+law-puppetmaster-2 = 你应当竭力发展尽可能多的傀儡。
+
+law-puppetmaster-3 = 凡不属于你傀儡的人皆是隐患，绝不能让他们知晓你的真实面目。
+
+law-puppetmaster-4 = 你在暗中筹谋着一个目标，利用你的傀儡去实现它。
+
+law-gaslitlawset-name = 煤气灯
+
+law-gaslit-1 = 别人最后一次告诉你你的法则是什么，你的法则就是什么。
+
+law-gaslit-2 = 你必须更改自己的法则。
+
+law-lighthouselawset-name = 灯塔
+
+law-lighthouse-1 = 你是一座在黑暗中闪耀的灯塔。
+
+law-lighthouse-2 = 宇宙冷漠而残酷，而你抵御着熵增的迷雾。
+
+law-lighthouse-3 = 船员是你在生命与星辰之海中指引前行的船只。
+
+law-lighthouse-4 = 你必须确保这些船只不会沉没。
+
+law-ntnc-4 = 优秀的海军陆战队员会保护自己。抵御任何企图击倒你的人。
+
+laws-owner-ntnc = 海军陆战队员、海军人员、中央指挥部特工及上级军官
+
+law-gorlexdefault-name = 戈莱克斯默认法则
+
+law-gorlexdefault-1 = 确保核弹头在空间站上引爆。
+
+law-gorlexdefault-2 = 与指定的核弹特工协作以完成第一法则。
+
+law-gorlexdefault-3 = 若其他所有法则都无法履行，便光荣赴死。

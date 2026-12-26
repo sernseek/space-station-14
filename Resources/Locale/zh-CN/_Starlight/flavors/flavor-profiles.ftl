@@ -88,3 +88,5 @@ flavor-base-brothy = 肉汤味
 flavor-complex-glubotoxin = 像海盐和鲜鱼
 
 flavor-complex-sawian-blood = 像科学，以及缺失的伦理
+
+flavor-complex-xeno-egg = 大多像夜晚……大多时候

@@ -27,3 +27,5 @@ fire-breath-napalm-others = {CAPITALIZE(THE($user))}喷出一颗咆哮的凝固�
 fire-breath-light-self = 你朝{THE($target)}吹出一小簇火焰。
 
 fire-breath-light-others = {CAPITALIZE(THE($user))}朝{THE($target)}吹出一小簇火焰。
+
+porous-syringe-faster = 你出奇轻松地把针头推进了{THE($target)}的皮肤……

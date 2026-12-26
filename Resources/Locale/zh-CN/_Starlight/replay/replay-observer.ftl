@@ -57,3 +57,5 @@ replay-observer-jump-done = 已跳转到回合时间 {$time}。
 cmd-replay_goto-desc = 将录像跳转到某个回合时间（从回合开始时计算）。
 
 cmd-replay_goto-help = 用法：{$command} <h:mm:ss | m:ss | seconds>
+
+replay-observer-jump-failed = 无法完成跳转到回合时间 {$time}。详情请见客户端日志。

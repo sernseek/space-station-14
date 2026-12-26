@@ -16,3 +16,5 @@ species-custom-name-doll = 血肉造物
 species-name-experiment = 实验
 
 species-name-sawian = 萨维安
+
+species-name-amphibii = 两栖人

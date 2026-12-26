@@ -157,3 +157,5 @@ stack-chitin = {$amount ->
     [1]团甲壳蜡
     *[other]团甲壳蜡
 }
+
+stack-sawblade = 锯片

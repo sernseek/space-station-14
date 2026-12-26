@@ -554,3 +554,23 @@ marking-LagomorphLegGauzeR-leg_gauze_R = 右腿纱布
 marking-LagomorphLegGauzeL = 左腿纱布
 
 marking-LagomorphLegGauzeL-leg_gauze_L = 左腿纱布
+
+marking-UndergarmentTopBinderLagomorph = 束胸
+
+marking-UndergarmentTopBinderLagomorph-binder_top = 束胸
+
+marking-UndergarmentBottomBoxersLagomorph = 平角裤
+
+marking-UndergarmentBottomBoxersLagomorph-boxer_bottoms = 平角裤
+
+marking-UndergarmentTopBraLagomorph = 胸罩
+
+marking-UndergarmentTopBraLagomorph-bra_top = 胸罩
+
+marking-UndergarmentBottomPantiesLagomorph = 内裤
+
+marking-UndergarmentBottomPantiesLagomorph-panty_bottoms = 内裤
+
+marking-UndergarmentTopTanktopLagomorph = 背心
+
+marking-UndergarmentTopTanktopLagomorph-tank_top = 背心

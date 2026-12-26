@@ -43,3 +43,11 @@ reagent-desc-phytovitalin = 一种复杂化合物，仅源自少数狄奥娜，�
 reagent-name-mycophylin = 真菌亲和素
 
 reagent-desc-mycophylin = 一种由狄奥娜生理产生的奇怪真菌化合物。身体如何利用它，似乎完全取决于身体由什么构成。
+
+reagent-name-salicylic-acid = 水杨酸
+
+reagent-desc-salicylic-acid = 一种兼具止痛效果的高级外伤药物。仅在经消化吸收时起效，过量服用会导致化学灼伤。
+
+reagent-name-synthol = 合成薄荷醇
+
+reagent-desc-synthol = 一种可咀嚼的治疗药物，能改善身体对灼烧与极端温度的应对能力。过量服用可能引起咽喉刺激。

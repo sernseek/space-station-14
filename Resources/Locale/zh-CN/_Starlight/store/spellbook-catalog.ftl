@@ -79,3 +79,55 @@ spellbook-icepillars-desc = 在你面前召唤一排颇为坚固的冰柱，可�
 spellbook-eruption-name = 喷发
 
 spellbook-eruption-desc = 召唤一枚符文，两秒后开始在广域范围内喷射火焰弹片。
+
+spellbook-soulmancer-name = 魂术师之道
+
+spellbook-soulmancer-desc = 为最残酷的灵魂研习者量身打造的护甲与法术套装。痛苦与死亡是你的誓言，而你必将亲历二者。
+
+spellbook-summoncursedskull-name = 召唤诅咒颅骨
+
+spellbook-summoncursedskull-desc = 召唤一颗诅咒颅骨，它会搜寻附近的目标并在接触时爆炸，使其陷入眩晕。
+
+spellbook-soulknives-name = 切割符文
+
+spellbook-soulknives-desc = 召唤数颗法球，充能完毕后会化为旋转的灵体飞刀。
+
+spellbook-scythe-name = 死神镰刀
+
+spellbook-scythe-desc = 一把巨大的镰刀，由受尽折磨的灵魂磨砺而成，它只渴望变得愈发锋利。
+
+spellbook-impale-name = 穿刺
+
+spellbook-impale-desc = 在十字形区域内召唤数支长矛，刺穿所有站在其中的人。
+
+spellbook-shadowpassage-name = 暗影通道
+
+spellbook-shadowpassage-desc = 凝视面前的墙壁，将其崩解为虚无。
+
+spellbook-annihilation-name = 湮灭大符文
+
+spellbook-annihilation-desc = 将你无底的恶意具现为一枚符文，湮灭其中的一切；你对其免疫。
+
+spellbook-fogcloud-name = 迷雾之云
+
+spellbook-fogcloud-desc = 召唤一团遮蔽视线的迷雾，它会自行缓慢扩散。
+
+spellbook-harmcurse-name = 伤痛诅咒
+
+spellbook-harmcurse-desc = 召唤一座厄咒图腾，向范围内的所有人射击。
+
+spellbook-gravityrune-name = 重力符文
+
+spellbook-gravityrune-desc = 召唤一枚将附近一切拉向自身的符文，千万别站得太近！
+
+spellbook-slowcurse-name = 迟缓诅咒
+
+spellbook-slowcurse-desc = 召唤一座厄咒图腾，在其周围持续生成灵魂蛛网。像你这样的魂术师对它们免疫。
+
+spellbook-shadowjaunt-name = 暗影漫步
+
+spellbook-shadowjaunt-desc = 化作无形的暗影形态并穿墙而过！
+
+spellbook-shadowboon-name = 暗影赐福
+
+spellbook-shadowboon-desc = 一套供魂术师在战前使用的附魔。

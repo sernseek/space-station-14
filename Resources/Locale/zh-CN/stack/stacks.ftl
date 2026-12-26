@@ -17,20 +17,20 @@ stack-gunpowder = 火药
 stack-cardboard = 纸板
 
 stack-bones = {$amount} 根骨头
-stack-cloth = {$amount} 块布料
+stack-cloth = 布料
 stack-lv-cable = {$amount} 段低压电缆
 stack-mv-cable = {$amount} 段中压电缆
 stack-hv-cable = {$amount} 段高压电缆
 stack-explosive-cord = {$amount} 段导爆索
 stack-wood-plank = {$amount} 块木板
-stack-durathread = {$amount} 根耐久线
+stack-durathread = 耐久线
 stack-rods = {$amount} 根金属棒
 stack-meat-sheet = {$amount} 张肉片
 stack-space-carp-tooth = {$amount} 颗太空鲤鱼牙齿
 stack-paper = {$amount} 张纸
 stack-diamond = {$amount} 颗钻石
-stack-silk = {$amount} 份丝绸
-stack-cotton = {$amount} 份棉花
+stack-silk = 丝绸
+stack-cotton = 棉花
 stack-artifact-fragment = {$amount} 块遗物碎片
 
 # best materials
@@ -218,3 +218,5 @@ stack-white-steel-horizontal-slats-tile-bordered = 白钢包边横条地砖
 stack-white-steel-vertical-slats-tile-bordered = 白钢包边竖条地砖
 
 stack-white-steel-slats-tile-continuous = 白钢连续条地砖
+
+stack-xenoborg-crystal = 异星赛博格水晶

@@ -55,6 +55,7 @@ cmd-replay-recording-stats-result = 时长：{$time} 分钟，刻数：{$ticks}�
 
 # 时间控制界面
 replay-time-box-scrubbing-label = 动态拖动
+replay-time-box-time-scale-label = 速度：{$speed}x
 replay-time-box-replay-time-label = 录制时间：{$current} / {$end}（{$percentage}%）
 replay-time-box-server-time-label = 服务器时间：{$current} / {$end}
 replay-time-box-index-label = 索引：{$current} / {$total}

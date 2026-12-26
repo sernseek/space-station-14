@@ -426,3 +426,94 @@ ent-MagazineFashion5 = 《时尚狂》第 20 期
 
 ent-MagazineFashion6 = 《时尚狂》第 22 期
     .desc = 一本收录各种时尚灵感与资讯的杂志。头条写着："适合团队与小队的配色统一穿搭创意"
+
+ent-WeaponOilGun = 喷油枪
+    .desc = 这把枪会发射异星赛博格燃油安瓿，让有机生物滑倒，或在直接命中时使其变得易燃。枪口还附带一簇小火苗，能把他们点着！
+
+ent-WeaponPulseLMG = MK-I 至点
+    .desc = 一挺原型脉冲轻机枪。
+
+ent-WeaponRangeFinderXenoborg = 异星赛博格测距仪
+
+ent-WeaponRocketLauncherXenoborg = XB MRL-97-D 火箭发射器
+    .desc = 一具配装特种爆破火箭弹的外星火箭发射器。
+
+ent-WeaponScienceCrossbow = 科研弩
+    .desc = 一把构思精巧的重弩，利用磁力将金属棒加热并高速射出。
+
+ent-WeaponSubMachineGunM7SVentilator = M7S 通风者冲锋枪
+    .desc = M7S 是一款结构极其紧凑的冲锋枪，由纳米传讯轻武器部门专为满足海军陆战队在狭小空间内使用紧凑型枪械的需求而设计。凭借精密的内部枪械组件和可观的停止作用，M7S 尽管体积小巧，却拥有卓越的实战效能。得益于紧凑的设计与高度可靠性，该武器在海军陆战队特种作战人员中得到了广泛列装。
+
+ent-WizardSmoke2 = 烟雾
+
+ent-WoodenBenchSolo = 木制长椅
+    .desc = 被木刺扎到了？好吧，至少它很环保。
+
+ent-XenoHive = 异形巢穴
+    .desc = 异形的聚集地。
+
+ent-XenoborgAccessBreaker = 异星赛博格认证干扰器
+    .desc = 一种由异星赛博格研发的权限清除装置，用于干扰数字门锁。
+
+ent-XenoborgBioKnife = 生物匕首
+    .desc = 会自行贴合特定的代谢体结构，并对这类目标造成额外伤害！
+
+ent-XenoborgDeflectorField = 偏导力场
+    .desc = 由交错力场构成的能量矩阵，能够偏转弹射物。威力强大，但持续时间短暂。
+
+ent-XenoborgExtractor = 异星赛博格提取器
+    .desc = 从电网抽取电能，通过核聚变制造异星赛博格晶体。
+
+ent-XenoborgExtractorAnchored = 异星赛博格提取器
+    .desc = 从电网抽取电能，通过核聚变制造异星赛博格晶体。
+
+ent-XenoborgExtractorFlatpack = 异星赛博格提取器平板包装
+    .desc = 用于建造异星赛博格提取器的平板包装。
+
+ent-XenoborgFireLaser = 异星赛博格燃烧激光射线
+
+ent-XenoborgHeavyLaser = 蓝色高能激光射线
+
+ent-XenoborgJawsOfLife = 异星赛博格死亡之钳
+    .desc = 适合撬开有机生物藏身其后的栓锁门。
+
+ent-XenoborgLaser = 蓝色增幅激光射线
+
+ent-XenoborgModuleAdvancedTool = 异星赛博格高级工具模块
+    .desc = 包含高阶异星赛博格技术的高级工程模块。
+
+ent-XenoborgModuleBioKinfe = 异星赛博格生物匕首模块
+    .desc = 配有生物匕首的模块。
+
+ent-XenoborgModuleBurstFireLaser = 异星赛博格连发燃烧激光模块
+    .desc = 配有连发燃烧激光枪的模块。
+
+ent-XenoborgModuleConstruction = 异星赛博格建造模块
+    .desc = 一件能赋予赛博格新能力的技术模块。
+
+ent-XenoborgModuleDeflectorField = 异星赛博格偏导力场模块
+    .desc = 配有自充能偏导力场投射器的模块。
+
+ent-XenoborgModuleGuidedMissileLauncher = 异星赛博格制导导弹发射器模块
+    .desc = 配有制导导弹发射器和用于设定目标的测距仪的模块。
+
+ent-XenoborgModuleHeavyRadioactive = 异星赛博格辐射模块
+    .desc = 能让异星赛博格向外散发辐射能量的模块。
+
+ent-XenoborgModuleNaniteGun = 异星赛博格纳米枪模块
+    .desc = 让异星赛博格装备一把可发射晶体的纳米枪的模块。
+
+ent-XenoborgModuleOilGun = 异星赛博格喷油枪模块
+    .desc = 配有一把可发射易燃燃油安瓿的枪械的模块。
+
+ent-XenoborgModuleRocket = 火箭发射器模块
+    .desc = 配有一具专为摧毁建筑结构而设计的火箭发射器的模块。
+
+ent-XenoborgModuleZap = 异星赛博格电击模块
+    .desc = 切断异星赛博格的接地装置，使其全身带电的模块。真是令人震惊！
+
+ent-XenoborgOilChemistryAmpoule = 安瓿
+    .desc = 折断即可打开。
+
+ent-XenoborgStorageBag = 遗物收纳袋
+    .desc = 用来存放逝者随身物品的收纳袋。

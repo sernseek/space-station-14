@@ -16,7 +16,9 @@
   ## 目标
 
   你的主要目标是杀死空间站内所有智慧生物、收集其脑，并将脑带到母舰核心。目标既可以是生物脑，也可以是正电子脑。
-  收集材料，制造更多异星赛博格躯体。
+
+  使用异星赛博格提取器从空间站窃取电力，生产异星赛博格水晶，以制造更多异星赛博格躯体。
+
   不惜一切代价保护母舰。
 
   ## 母舰核心
@@ -28,7 +30,7 @@
 
   ### 将船员纳入你的队伍：
   <Box>
-    <GuideEntityEmbed Entity="MachineArtifactCrusher" Caption="躯体粉碎机"/>
+    <GuideEntityEmbed Entity="MachineArtifactCrusherXenoborg" Caption="躯体粉碎机"/>
   </Box>
   作为母舰，你必须壮大自己的赛博格军团。为此，你必须转化所有能找到的智慧生物。具体步骤如下：
   - 1. 让异星赛博格把死亡船员带到你的工坊，并放入躯体粉碎机
@@ -61,17 +63,17 @@
   [bold]初始专属模块：[/bold]
   <Box>
     <GuideEntityEmbed Entity="XenoborgModuleAccessBreaker" Caption="异星赛博格权限破解模块"/>
-    <GuideEntityEmbed Entity="XenoborgModuleFireExtinguisher" Caption="异星赛博格灭火器模块"/>
   </Box>
 
   [bold]工程异星赛博格还会自带一些工程模块，例如：[/bold]
   <Box>
-    <GuideEntityEmbed Entity="BorgModuleAdvancedTool" Caption="赛博格高级工具模块"/>
-    <GuideEntityEmbed Entity="BorgModuleConstruction" Caption="赛博格建造模块"/>
+    <GuideEntityEmbed Entity="XenoborgModuleAdvancedTool" Caption="赛博格高级工具模块"/>
+    <GuideEntityEmbed Entity="XenoborgModuleConstruction" Caption="赛博格建造模块"/>
   </Box>
+
+  [bold]升级专属模块：[/bold]
   <Box>
-    <GuideEntityEmbed Entity="BorgModuleRCD" Caption="工程赛博格模块"/>
-    <GuideEntityEmbed Entity="BorgModuleCable" Caption="赛博格线缆模块"/>
+    <GuideEntityEmbed Entity="XenoborgModuleDoorControl" Caption="异星赛博格门控模块"/>
   </Box>
 
   ### 重型异星赛博格
@@ -88,7 +90,7 @@
 
   [bold]升级专属模块：[/bold]
   <Box>
-    <GuideEntityEmbed Entity="XenoborgModuleHeavyLaser" Caption="异星赛博格重型激光模块"/>
+    <GuideEntityEmbed Entity="XenoborgModuleHeavyLaser" Caption="异星赛博格激光炮模块"/>
   </Box>
 
   ### 侦察异星赛博格
@@ -125,12 +127,31 @@
 
   [bold]升级专属模块：[/bold]
   <Box>
-    <GuideEntityEmbed Entity="XenoborgModuleSuperCloakDevice" Caption="异星赛博格隐形装置模块"/>
+    <GuideEntityEmbed Entity="XenoborgModuleSuperCloakDevice" Caption="异星赛博格完全隐形模块"/>
   </Box>
+
+  ## 异星赛博格提取器
+  <Box>
+    <GuideEntityEmbed Entity="XenoborgExtractor" Caption="异星赛博格提取器"/>
+    <GuideEntityEmbed Entity="MaterialXenoborgCrystal" Caption="异星赛博格水晶"/>
+  </Box>
+  提取器是异星赛博格壮大军团所必需的机器。它会从连接的线缆中窃取电力，以生产异星赛博格水晶。
+
+  母舰核心可消耗 10 份钢生产一份异星赛博格提取器平板包装。
+
+  固定后，它会开始从下方的高压电缆中抽取电力。
+
+  每当内置电池充满，它就会生产一块异星赛博格水晶。
+
+  它消耗 240kW 电力，每 15 秒生产一块异星赛博格水晶。
+
+  [bold]注意！[/bold]它会触发异常耗电设备警报！任何使用电力监控设备的人都会察觉到异常。
 
   ## 准备与战术
   在通过 FTL 跃迁到空间站附近前，务必关闭 IFF。
+
   发起进攻前，异星赛博格应讨论战术，并决定优先袭击哪些目标。
+
   异星赛博格应尽量在不被发现的情况下收集智慧生物脑。威胁隐藏得越久，异星赛博格就会变得越危险。
 
   ## 母舰与异星赛博格法则

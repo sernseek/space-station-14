@@ -3,11 +3,11 @@ roles-req-any-role-required-fail = 你需要拥有 {$discord} 上以下任意身
 
 requirements-playtime =
     { $tracker ->
-        [overall] 你还需要在 {$server} 服务器游玩 {$time} 的总时长。
-       *[other] 你还需要在 {$server} 服务器以 {$tracker} 游玩 {$time}。
+        [Overall] 你在 [color=yellow]{$server}[/color] 服务器的总游戏时长为 [color=yellow]{TOSTRING($current, "0")}[/color]，要求为 [color=lightblue]{TOSTRING($required, "0")}[/color]。
+       *[other] 你在 [color=yellow]{$server}[/color] 服务器上的 {$tracker} 游戏时长为 [color=yellow]{TOSTRING($current, "0")}[/color]，要求为 [color=lightblue]{TOSTRING($required, "0")}[/color]。
     }
 
-roles-req-discord-starlight = 🌟 STARLIGHT／星光 🌟
+roles-req-discord-starlight = STARLIGHT
 roles-req-discord-wizden = Wizden
 
 roles-req-mentor-roles = 导师
@@ -28,3 +28,5 @@ triesteport-main = TRIESTEPORT
 overall = 总计
 
 roles-req-staff-mapper = 官方制图员
+
+roles-req-discord-rmc = RMC-14

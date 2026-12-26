@@ -52,8 +52,8 @@ public sealed partial class TacticalVisorOverlay : Robust.Client.Graphics.Overla
         Visor = visor;
         Wearer = wearer;
         _filter = _prototypes.Index(FilterShader).Instance();
-        _font = _resources.GetFont("/Fonts/RobotoMono/RobotoMono-Regular.ttf", 10);
-        _bold = _resources.GetFont("/Fonts/RobotoMono/RobotoMono-Bold.ttf", 11);
+        _font = _resources.GetFont(new[] { "/Fonts/RobotoMono/RobotoMono-Regular.ttf", "/Fonts/NotoSansSC/NotoSansCJKsc-Regular.otf" }, 10); // zh-CN
+        _bold = _resources.GetFont(new[] { "/Fonts/RobotoMono/RobotoMono-Bold.ttf", "/Fonts/NotoSansSC/NotoSansCJKsc-Bold.otf" }, 11); // zh-CN
         _started = _timing.RealTime;
     }
 

@@ -185,3 +185,11 @@ ghost-role-information-bombroach-name = 炸弹蟑螂
 ghost-role-information-bombroach-description = 你是辛迪加特工身边忠心耿耿、训练有素的害虫，随身携带皮可炸弹。至死效忠你的主人！
 
 ghost-role-information-bombroach-rules = 你与召唤你的特工同为[color={role-type-team-antagonist-color}][bold]{role-type-team-antagonist-name}[/bold][/color]。
+
+ghost-role-information-fire-dragon-name = 火龙
+
+ghost-role-information-fire-dragon-description = 与你结交的太空鲤鱼一同守卫你的地下城。你的力量令人畏惧，但庞大的身躯让你比太空龙行动更缓慢。
+
+ghost-role-information-syndicate-listening-op-name = 辛迪加监听特工
+
+ghost-role-information-syndicate-listening-op-description = 你是一名精通欺骗与破坏之道的训练有素的特工。使用你的工具监听附近的空间站，并协助站内的所有特工获取他们所需的情报与支援。

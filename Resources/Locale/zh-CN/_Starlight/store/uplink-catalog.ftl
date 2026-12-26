@@ -236,3 +236,19 @@ uplink-estoc-desc = 一把指定射手步枪，配备中距离光学瞄具，适
 uplink-chameleon-bundle-name = 变色龙套装箱
 
 uplink-chameleon-bundle-desc = 一个装有背包的箱子，里面的物品运用变色龙技术，让你能伪装成空间站上几乎任何东西，甚至更多！
+
+uplink-combat-medkit-alt-name = 替代型战斗医疗包
+
+uplink-combat-medkit-alt-desc = 装满贴片和药丸而非寻常物资的医疗包。
+
+uplink-suspicious-trenchcoat-name = 可疑灰色风衣
+
+uplink-suspicious-trenchcoat-desc = 从侦探那里偷来的装甲风衣，喷涂成了灰色，并去除了安保标识。
+
+uplink-evil-synthesizer-name = 辛迪加合成器
+
+uplink-evil-synthesizer-desc = 为你卑劣阴谋配乐的绝佳乐器。
+
+uplink-fulton-briefcase-name = 富尔顿公文包
+
+uplink-fulton-briefcase-desc = 内含 5 个富尔顿回收装置和 1 个信标，唯有最顶尖的特工才能发挥它的最大潜力。

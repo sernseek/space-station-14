@@ -255,3 +255,5 @@ cosmiccult-rift-empowered-briefing =
     使用虚空碎裂会消耗这份力量，但你对虚空的免疫依然保留；这是未来之事的预演。
 
 cosmiccult-leader-lost-message = 当你的执事{$old}落入无信者之手时，一声刺耳的尖叫在你脑海中回荡。{$new}现在继承了领导者的职责。
+
+cosmiccult-astral-ghost = {$name}，迷失者

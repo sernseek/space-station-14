@@ -12,11 +12,11 @@ ipc-drain-power-alt-verb = 汲取电力
 ipc-ui-menu-title = IPC 控制面板
 ipc-ui-console-separator = =======================================
 ipc-ui-console-header-1 = = _____ _____   _____    ____   _____
-ipc-ui-console-header-2 = =|_   _|  __ ╲ / ____|  / __ ╲ / ____|
+ipc-ui-console-header-2 = =|_   _|  __ \ / ____|  / __ \ / ____|
 ipc-ui-console-header-3 = =  | | | |__ )| |      | |  | | (___
-ipc-ui-console-header-4 = =  | | |  ___/| |      | |  | |╲___ ╲
+ipc-ui-console-header-4 = =  | | |  ___/| |      | |  | |\___ \
 ipc-ui-console-header-5 = = _| |_| |    | |____  | |__| |____) |
-ipc-ui-console-header-6 = =|_____|_|     ╲_____|  ╲____/|_____/
+ipc-ui-console-header-6 = =|_____|_|     \_____|  \____/|_____/
 ipc-ui-console-diagnostics-section = 系统诊断：
 ipc-ui-console-status = 状态
 ipc-ui-console-brain = 脑部组件
@@ -61,7 +61,7 @@ alerts-ipc-fans-speed-high-name = 高度冷却
 alerts-ipc-fans-speed-high-desc = 冷却子系统正以最大功率运行，即将过热。
 
 alerts-ipc-fans-speed-turbo-name = 涡轮冷却
-alerts-ipc-fans-speed-turbo-desc = 冷却子系统正超出最高安全热极限运行，检测到系统损伤！
+alerts-ipc-fans-speed-turbo-desc = 冷却子系统已超出最高安全热极限运行，检测到系统损伤！
 
 alerts-ipc-fans-efficiency-low-name = 冷却效率低
 alerts-ipc-fans-efficiency-low-desc = 大气环境未达到最佳条件，冷却效果受损。
@@ -69,6 +69,6 @@ alerts-ipc-fans-efficiency-low-desc = 大气环境未达到最佳条件，冷却
 alerts-ipc-fans-off-name = 无法启动冷却！
 alerts-ipc-fans-off-desc = 极度危险！大气环境导致冷却子系统无法启动！
 
-ipc-verb-eject-brain = 大脑
+ipc-verb-eject-brain = 脑部组件
 
 ipc-verb-eject-encryption-keys = 加密密钥

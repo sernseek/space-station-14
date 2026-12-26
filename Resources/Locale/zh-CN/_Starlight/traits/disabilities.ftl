@@ -17,3 +17,11 @@ trait-pollen-allergic-desc = 你对花粉过敏。
 trait-xeno-vision-name = 蜂巢视觉
 
 trait-xeno-vision-desc = 你的眼睛专门用来一眼识别异种蜂巢的成员。绿色会突显出来，而其他所有颜色对你而言都变得黯淡。
+
+trait-heat-sensitive-name = 畏热
+
+trait-heat-sensitive-desc = 你来自寒冷之地，从未适应过炎热。你会更早开始过热，并从灼烧与过热中受到略微更多的伤害。
+
+trait-cold-sensitive-name = 畏寒
+
+trait-cold-sensitive-desc = 你来自温暖之地，从未适应过寒冷。你会更早开始受冻，并从冻伤与失温中受到略微更多的伤害。

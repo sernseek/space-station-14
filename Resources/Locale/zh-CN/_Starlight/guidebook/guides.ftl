@@ -293,3 +293,5 @@ guide-entry-carnival-treaty = 嘉年华条约
 guide-entry-combustion-turbine = 燃烧涡轮机
 
 guide-entry-gasses = 普通气体
+
+guide-entry-bluespace-artillery = 蓝空间火炮

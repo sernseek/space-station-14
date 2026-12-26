@@ -21,7 +21,7 @@ borg-ui-menu-title = 赛博格界面
 borg-ui-charge-label = 电量：{$charge}%
 borg-ui-no-brain = 未装入大脑
 borg-ui-remove-battery = 移除
-borg-ui-modules-label = 模块：
+borg-ui-modules-label = 默认模块：
 borg-ui-module-counter = {$actual}/{$max}
 
 # Transponder

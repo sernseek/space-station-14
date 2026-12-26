@@ -93,3 +93,11 @@ signal-port-description-logic-random-input = 接收任意信号以触发随机�
 signal-port-name-timer = 计时器
 
 signal-port-description-timer = 启动设备的计时器倒计时。
+
+signal-port-name-target-receiver = 目标接收器
+
+signal-port-description-target-receiver = 从目标探测器接收目标信息。
+
+signal-port-name-target-source = 目标探测器
+
+signal-port-description-target-source = 向目标接收器发送目标信息。

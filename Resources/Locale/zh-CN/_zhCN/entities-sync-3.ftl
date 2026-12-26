@@ -438,3 +438,370 @@ ent-FoodVoxIceCream = 沃克斯冰淇淋
 ent-FreezeRayWiz = 冰冻射线巫师
 
 ent-FreezeRune2Wiz = 冰冻符文
+
+ent-RightFootNeoFelionoid = 新猫科人右脚
+
+ent-RightFootNeoHuman = 新人类右脚
+
+ent-RightFootNeoLagomorph = 新兔形人右脚
+
+ent-RightFootNeoMoth = 新蛾人右脚
+
+ent-RightFootNeoReptilian = 新蜥蜴人右脚
+
+ent-RightFootNeoResomi = 新雷索米右脚
+
+ent-RightFootNeoShadekin = 新影裔右脚
+
+ent-RightFootNeoSlime = 新拉斯比右脚
+
+ent-RightFootNeoThaven = 新塔文右脚
+
+ent-RightFootNeoVulpkanin = 新伏尔卡宁右脚
+
+ent-RightHandNeoArachnid = 新蛛人右手
+
+ent-RightHandNeoAvali = 新阿瓦利右手
+
+ent-RightHandNeoCyclorite = 新塞克洛莱特右手
+
+ent-RightHandNeoDiona = 新狄奥娜右手
+
+ent-RightHandNeoFelionoid = 新猫科人右手
+
+ent-RightHandNeoHuman = 新人类右手
+
+ent-RightHandNeoLagomorph = 新兔形人右手
+
+ent-RightHandNeoMoth = 新蛾人右手
+
+ent-RightHandNeoReptilian = 新蜥蜴人右手
+
+ent-RightHandNeoResomi = 新雷索米右手
+
+ent-RightHandNeoShadekin = 新影裔右手
+
+ent-RightHandNeoSlime = 新拉斯比右手
+
+ent-RightHandNeoThaven = 新塔文右手
+
+ent-RightLegNeoArachnid = 新蛛人右腿
+
+ent-RightLegNeoAvali = 新阿瓦利右腿
+
+ent-RightLegNeoCyclorite = 新塞克洛莱特右腿
+
+ent-RightLegNeoDiona = 新狄奥娜右腿
+
+ent-RightLegNeoFelionoid = 新猫科人右腿
+
+ent-RightLegNeoHuman = 新人类右腿
+
+ent-RightLegNeoLagomorph = 新兔形人右腿
+
+ent-RightLegNeoMoth = 新蛾人右腿
+
+ent-RightLegNeoReptilian = 新蜥蜴人右腿
+
+ent-RightLegNeoResomi = 新雷索米右腿
+
+ent-RightLegNeoShadekin = 新影裔右腿
+
+ent-RightLegNeoSlime = 新拉斯比右腿
+
+ent-RightLegNeoThaven = 新塔文右腿
+
+ent-RightLegNeoVox = 新沃克斯右腿
+
+ent-RightLegNeoVulpkanin = 新伏尔卡宁右腿
+
+ent-RuneAnnihilation = 湮灭大符文
+    .desc = 你的本能在疯狂尖叫，你绝对不想靠近。
+
+ent-RuneGravity = 重力符文
+
+ent-RuneGravityEffect = 绑架者腺体效果
+
+ent-RuneSummonHarmCurse = 召唤五芒星阵
+
+ent-RuneSummonSlowCurse = 召唤五芒星阵
+
+ent-Runeknifespawn = 法球
+
+ent-SLRandomCargoCorpseSpawner = 随机尸体生成器
+
+ent-SLRandomCommandCorpseSpawner = 随机尸体生成器
+
+ent-SLRandomEngineerCorpseSpawner = 随机尸体生成器
+
+ent-SLRandomMedicCorpseSpawner = 随机尸体生成器
+
+ent-SLRandomScienceCorpseSpawner = 随机尸体生成器
+
+ent-SLRandomSecurityCorpseSpawner = 随机尸体生成器
+
+ent-SLRandomServiceCorpseSpawner = 随机尸体生成器
+
+ent-SLSalvageHumanCorpseSpawner = 随机尸体生成器
+
+ent-SLSpawnMobSyndicateFootSoldier = 辛迪加步兵生成器
+
+ent-SLSpawnMobSyndicateFootSoldierPilot = 辛迪加穿梭机驾驶员生成器
+
+ent-SLVendingMachineSalvageITGWallMount = 壁挂式打捞票券机
+    .desc = 只需加入资本主义！
+
+ent-SecSiren = 安保警笛
+    .desc = 打开这玩意儿，那些灰潮分子就会像蟑螂一样四散奔逃，或者一拥而上围殴你……谁知道呢？
+
+ent-ShadowJaunt = 暗影漫步
+    .desc = 这里残留着一丝模糊的人形痕迹。
+
+ent-ShadowKudzuWiz = 黑暗雾霭
+
+ent-ShadowSeal = 暗影法印
+    .desc = 供魂术师在战前施展的一套附魔。
+
+ent-SignClothing = 服装室标牌
+    .desc = 一块指示服装售货机位置的标牌。
+
+ent-SignGarage = 车库标牌
+    .desc = 一块指示载具存放位置的标牌。
+
+ent-SignTransitTube = 传输管道室标牌
+    .desc = 一块指示传输管道站位置的标牌。
+
+ent-SofaFancy = 豪华沙发
+    .desc = 看起来很舒服。
+
+ent-SofaFancySolo = 豪华沙发
+    .desc = 看起来很舒服。
+
+ent-SpawnMobHostileSilicon = 敌对硅基体生成器
+
+ent-SpawnPointGhostSyndicateListeningOp = 辛迪加监听特工幽灵角色生成点
+
+ent-SpawnVehicleATV = ATV 全地形车生成器
+
+ent-SpawnVehicleATVNanoTrasen = NTV 全地形车生成器
+
+ent-SpawnVehicleClownCar = 小丑车生成器
+
+ent-SpawnVehicleJanicart = 清洁车生成器
+
+ent-SpawnVehicleMotorcycle = 摩托车生成器
+
+ent-SpawnVehicleScooterElectric = 电动滑板车生成器
+
+ent-SpawnVehicleScooterElectricCommand = 电动滑板车生成器
+
+ent-SpawnVehicleScooterElectricSecurity = 电动滑板车生成器
+
+ent-SpawnVehicleScooterElectricSyndicate = 电动滑板车生成器
+
+ent-SpawnVehicleUnicycle = 独轮车生成器
+
+ent-SpawnVehicleUnicycleFolded = 独轮车生成器
+
+ent-SpawnVehicleWheelchair = 轮椅生成器
+
+ent-SpawnVehicleWheelchairBlue = 轮椅生成器
+
+ent-SpawnVehicleWheelchairBlueFolded = 轮椅生成器
+
+ent-SpawnVehicleWheelchairFolded = 轮椅生成器
+
+ent-SpawnVehicleWheelchairRed = 轮椅生成器
+
+ent-SpawnVehicleWheelchairRedFolded = 轮椅生成器
+
+ent-SpiderWebSoul = 灵魂蛛网
+    .desc = 类似蜘蛛网的丝网，丝线闪烁着非自然的能量。
+
+ent-StationAiBrainNTNC = 纳米传讯海军陆战队 AI
+    .desc = 能够自发产生神经活动的人工大脑。
+
+ent-StationAiHoloNTNC = AI 之眼
+    .desc = AI 的观察器。
+
+ent-StationGoalsComputerCircuitboard = 空间站目标控制台主板
+    .desc = 用于空间站目标控制台的计算机印刷电路板。
+
+ent-StationGoalsConsoleFlatpack = 空间站目标控制台平板包装
+    .desc = 用于建造空间站目标控制台的平板包装。
+
+ent-StatusEffectFlashed = 闪光致盲
+
+ent-StatusEffectPredatorHunt = 捕食者狩猎
+
+ent-StatusEffectSlowdownNoMobState = 减速
+
+ent-SteelBenchSolo = 钢制长椅
+    .desc = 为地铁打造的长椅。非常标准的设计。
+
+ent-SummonCursedSkull = 诅咒头骨
+    .desc = 一颗由魔法驱动、受痛苦驱使的飞行头骨。
+
+ent-SummoningImpale = 蓄势长矛
+
+ent-SummoningSkull = 诅咒头骨
+
+ent-SurgeryStepInsertSlimeCore = 植入核心
+
+ent-TacticalVisorAdministrationCircuitboard = 目镜管理控制台主板
+    .desc = 用于目镜管理控制台的计算机电路板。
+
+ent-TotemSlowCurse = 迟缓厄咒
+
+ent-TowingRope = 牵引绳
+    .desc = 一根把东西绑在一起的顺手绳子。
+
+ent-TurretHarmCurse = 伤害厄咒
+    .desc = 一件充满怨毒的魔法咒物，存在的唯一目的就是残害它所见到的一切。
+
+ent-VehicleATV = ATV 全地形车
+    .desc = 全地块载具。
+
+ent-VehicleATVFilled = ATV 全地形车
+    .desc = 全地块载具。
+
+ent-VehicleATVNanoTrasen = NTV 全地形车
+    .desc = ATV 的豪华变体。
+
+ent-VehicleATVNanoTrasenFilled = NTV 全地形车
+    .desc = ATV 的豪华变体。
+
+ent-VehicleAirTank = 载具空气罐
+    .desc = 一种能储存大量空气的特制气罐。
+
+ent-VehicleAirTankFilled = 载具空气罐
+    .desc = 一种能储存大量空气的特制气罐。
+
+ent-VehicleClownCar = 小丑车
+    .desc = 里面究竟藏着何等恐怖……
+
+ent-VehicleClownCarFilled = 小丑车
+    .desc = 里面究竟藏着何等恐怖……
+
+ent-VehicleJanicart = 清洁车
+    .desc = 清洁工信赖的坐骑。
+
+ent-VehicleJanicartFilled = 清洁车
+    .desc = 清洁工信赖的坐骑。
+
+ent-VehicleKeyATV = ATV 钥匙
+    .desc = 以为这看起来只是一把钥匙？ATV 钥匙的意思可是“其实是两把载具钥匙（Actually Two Vehicle keys）”。
+
+ent-VehicleKeyBase = 载具钥匙
+
+ent-VehicleKeyClowncar = 小丑车钥匙
+    .desc = 通往不可名状之邪恶的钥匙……
+
+ent-VehicleKeyElectronicSyndicate = 通用电子钥匙
+    .desc = 通往未来的更邪恶 USB。同时适用于标准和安保配发的电动滑板车。
+
+ent-VehicleKeyJanicart = 清洁车钥匙
+    .desc = 有趣的设计。
+
+ent-VehicleKeyMotorcycle = 摩托车钥匙
+    .desc = 一辆酷毙了的载具的钥匙。
+
+ent-VehicleKeyNTV = NTV 钥匙
+    .desc = NTV 的钥匙。
+
+ent-VehicleKeyScooterElectric = 电动滑板车钥匙
+    .desc = 通往现在的 USB。
+
+ent-VehicleKeyScooterElectricCommand = 电动滑板车钥匙
+    .desc = 通往未来的 USB。
+
+ent-VehicleKeyScooterElectricSecurity = 电动滑板车钥匙
+    .desc = 通往未来的邪恶 USB。
+
+ent-VehicleMotorcycle = 摩托车
+    .desc = 坏到骨子里。
+
+ent-VehicleMotorcycleFilled = 摩托车
+    .desc = 坏到骨子里。
+
+ent-VehicleScooterElectric = 电动滑板车
+
+ent-VehicleScooterElectricCommand = 电动滑板车
+    .desc = 交通出行的未来。由网络论坛版主们的守护圣人圣詹姆斯推广开来。
+
+ent-VehicleScooterElectricCommandArmoredLight = 电动滑板车
+    .desc = 交通出行的未来。由网络论坛版主们的守护圣人圣詹姆斯推广开来。
+
+ent-VehicleScooterElectricCommandFilled = 电动滑板车
+    .desc = 交通出行的未来。由网络论坛版主们的守护圣人圣詹姆斯推广开来。
+
+ent-VehicleScooterElectricFilled = 电动滑板车
+
+ent-VehicleScooterElectricSecurity = 电动滑板车
+    .desc = 交通出行的未来。由网络论坛版主们的守护圣人圣詹姆斯推广开来。
+
+ent-VehicleScooterElectricSecurityFilled = 电动滑板车
+    .desc = 交通出行的未来。由网络论坛版主们的守护圣人圣詹姆斯推广开来。
+
+ent-VehicleScooterElectricSyndicate = 电动滑板车
+    .desc = 一辆漆成红色、印有辛迪加标志的电动滑板车。
+
+ent-VehicleScooterElectricSyndicateArmoredLight = 电动滑板车
+    .desc = 一辆漆成红色、印有辛迪加标志的电动滑板车。
+
+ent-VehicleScooterElectricSyndicateFilled = 电动滑板车
+    .desc = 一辆漆成红色、印有辛迪加标志的电动滑板车。
+
+ent-VehicleScooterElectricTurbo = 涡轮电动滑板车
+    .desc = 升级版电动滑板车，全方位都更胜一筹。
+
+ent-VehicleScooterElectricTurboFilled = 涡轮电动滑板车
+    .desc = 升级版电动滑板车，全方位都更胜一筹。
+
+ent-VehicleTransport = 运输艇
+    .desc = 用于货物运输或探索的基础太空载具。
+
+ent-VehicleTransportFueledKeys = 运输艇
+    .desc = 用于货物运输或探索的基础太空载具。
+
+ent-VehicleUnicycle = 独轮车
+    .desc = 它只有一个轮子！
+
+ent-VehicleUnicycleFolded = 独轮车
+    .desc = 它只有一个轮子！
+
+ent-VehicleWheelchair = 轮椅
+    .desc = 带大轮子的椅子。看起来你可以自己推着它移动。
+
+ent-VehicleWheelchairBlue = 蓝色轮椅
+    .desc = 带大轮子的椅子。看起来你可以自己推着它移动。
+
+ent-VehicleWheelchairBlueFolded = 蓝色轮椅
+    .desc = 带大轮子的椅子。看起来你可以自己推着它移动。
+
+ent-VehicleWheelchairFolded = 轮椅
+    .desc = 带大轮子的椅子。看起来你可以自己推着它移动。
+
+ent-VehicleWheelchairRed = 红色轮椅
+    .desc = 带大轮子的椅子。看起来你可以自己推着它移动。
+
+ent-VehicleWheelchairRedFolded = 红色轮椅
+    .desc = 带大轮子的椅子。看起来你可以自己推着它移动。
+
+ent-VentFan = 通风扇
+    .desc = 一种用于在载具座舱内外抽排气的特制风扇。
+
+ent-VinylWelcomeToSS14 = 黑胶唱片：欢迎来到 SS14
+    .desc = 一首关于电子游戏的音乐。作者：Alice
+
+ent-WeaponBurstFireLaserXenoborg = 异星赛博格连发激光枪
+    .desc = 一种外星武器，将连发激光导入棱镜，使目标瞬间起火。
+
+ent-WeaponGuidedMissileLauncherXenoborg = XB GML-78
+    .desc = 一具制导导弹发射器。
+
+ent-WeaponMakeshiftSlicer = 切割枪
+    .desc = 一把土制锯片发射器，专治超大号害虫。它牺牲了精准度，却用撕裂伤补了回来。
+
+ent-WeaponNaniteGun = 纳米枪
+    .desc = 一把奇异的枪械，发射包裹在水晶碎片中的纳米机器人，能治疗赛博格，却会伤害低等的血肉生物。

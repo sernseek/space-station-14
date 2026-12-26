@@ -314,7 +314,7 @@ ui-options-light-tonemap = 柔和光照
 
 ui-options-light-tonemap-tooltip = 在光线重叠处对高光进行柔和衰减，避免贴图过曝。
 
-ui-options-gi = 光线反弹（实验性）
+ui-options-gi = 光线反弹
 
 ui-options-gi-tooltip = 被照亮的墙壁会将部分光线反射回周围地面，光线也会绕过角落和穿过门口。会消耗部分 GPU 时间。
 
@@ -394,3 +394,33 @@ ui-options-trace = 显示子弹轨迹
 
 ui-options-trace-tooltip = 如果你在射击时卡顿，请取消勾选此项，
                            命中扫描就不会显示飞行子弹后方的烟雾贴图。
+
+ui-options-perf-warning = 可能对帧率造成较大影响。
+
+ui-options-general-surgery = 手术
+
+ui-options-surgery-alternative-access = 备用手术界面打开方式
+
+ui-options-surgery-alternative-access-tooltip =
+    禁用手持合适物品左键点击打开手术界面的方式，改为需要右键点击并在
+    上下文菜单中选择“{ surgery-verb-perform }”。有助于避免误触弹出手术界面。
+
+ui-options-ear-ring-volume = 爆炸后耳鸣：
+
+ui-options-graphics-preset = 画质预设
+
+ui-options-graphics-preset-desc = 一次性设置光照质量、环境光遮蔽、视差质量、粒子质量、脚印可见度、光线反弹与屏幕特效。“自动”初始为“高”，若游戏中帧率持续偏低则会自动降低预设。手动修改其中任意一项都将切换为“自定义”。
+
+ui-options-graphics-preset-auto = 自动
+
+ui-options-graphics-preset-auto-current = 自动（{ $level }）
+
+ui-options-graphics-preset-low = 低
+
+ui-options-graphics-preset-medium = 中
+
+ui-options-graphics-preset-high = 高
+
+ui-options-graphics-preset-ultra = 极高
+
+ui-options-graphics-preset-custom = 自定义

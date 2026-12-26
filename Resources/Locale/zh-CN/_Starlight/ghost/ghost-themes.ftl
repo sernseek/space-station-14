@@ -177,3 +177,15 @@ ghost-theme-skeleton-desc = 骷髅。
 ghost-theme-sheet-desc = 可爱的床单。
 
 ghost-theme-cat-desc = 一只可爱的小猫。
+
+ghost-theme-retro-name = 复古
+
+ghost-theme-rmc-marine-name = RMC 陆战队员
+
+ghost-theme-rmc-xenoid-name = RMC 异形
+
+ghost-theme-retro-desc = 小心吃豆老兄！
+
+ghost-theme-rmc-marine-desc = 仍在执勤。
+
+ghost-theme-rmc-xenoid-desc = 为了蜂巢！

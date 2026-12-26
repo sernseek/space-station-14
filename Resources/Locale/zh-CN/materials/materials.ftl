@@ -41,3 +41,5 @@ materials-raw-uranium = 铀原矿
 materials-raw-bananium = 香蕉原矿
 materials-raw-salt = 盐原矿
 materials-raw-diamond = 钻石原矿
+
+materials-xenoborg-crystal = 异星赛博格水晶

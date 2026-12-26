@@ -47,3 +47,7 @@ bounty-item-dragon = 龙肉
 bounty-item-reactor = 远征机甲反应堆
 
 bounty-item-akms = AKMS
+
+bounty-item-xenos = 蜂巢异种尸体
+
+bounty-item-xeno-omelette = 异种煎蛋卷

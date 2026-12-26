@@ -176,3 +176,11 @@ language-Penguin-description = 嘎！
 language-Spore-name = 孢子
 
 language-Spore-description = 通过真菌孢子交流。
+
+language-RunicDraconic-name = 符文龙语
+
+language-RunicDraconic-description = 真龙的语言。每一个符文既记录了读音，也记录了说话者必须如何吐纳气息。掌握这些符文需要数年的潜心修习。据说只有龙族后裔才能准确发出其中的音节。
+
+language-Phibia-name = 菲比亚语
+
+language-Phibia-description = 两栖人的语言，流传于那些不愿仅仅受限于陆地与星海、转而栖身江河与海洋的脆弱蜥蜴人后裔之间。

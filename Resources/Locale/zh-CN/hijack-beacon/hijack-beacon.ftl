@@ -1,10 +1,10 @@
-hijack-beacon-announcement-sender = 自动贸易站
+hijack-beacon-announcement-sender = 星际贸易公会
 
-hijack-beacon-announcement-activated = 注意！检测到有人试图突破自动贸易站防火墙！预计 {$time} 秒后防火墙被突破！
+hijack-beacon-announcement-activated = 注意！检测到有人试图突破自动贸易站的防火墙！预计 {$time} 秒后防火墙将被突破！派驻该贸易站的打捞小队将妥善处理此事，任何未经许可擅自采取对抗行动的行为都可能导致被列为敌对目标。
 
-hijack-beacon-announcement-deactivated = 防火墙突破失败。防火墙完整性已部分恢复。祝您愉快！
+hijack-beacon-announcement-deactivated = 我们已收到消息，针对自动贸易站防火墙的入侵企图已被阻止。贸易站保修不再面临失效风险。
 
-hijack-beacon-announcement-success = 成功断开自动贸易站防火墙。{$fine} spessos 已从空间站资金转移至 [%ERROR%]。您的贸易站保修现已失效。本次事件已被上报。
+hijack-beacon-announcement-success = 我们检测到共有 {$fine} spesos 从空间站资金被转入一个未经授权的账户。您的贸易站保修现已失效，本次事件已上报至最近的 NT-CC 主管当局。
 
 hijack-beacon-examine-await-activate = 信标 [color=green]已就绪，可激活[/color]。
 
@@ -18,7 +18,7 @@ hijack-beacon-popup-unanchor = 信标会自行从地面脱离锚定。
 
 hijack-beacon-verb-activate-text = 启动
 
-hijack-beacon-verb-activate-message = 信标只能在自动贸易站的空置地块上启动。
+hijack-beacon-verb-activate-message = 信标只能在自动贸易站的空置买卖托盘上启动。
 
 hijack-beacon-verb-deactivate-text = 停用
 

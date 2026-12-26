@@ -1,0 +1,3 @@
+prayer-chat-notify-medtak = 医疗特遣队
+
+prayer-popup-notify-medtak-sent = 你给医疗特遣队最高指挥部留下了一条语音留言……

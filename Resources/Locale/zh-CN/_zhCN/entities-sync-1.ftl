@@ -443,3 +443,443 @@ ent-CardboardBoxLargeWeh = weh 箱
 
 ent-CargoMailBox = 货运邮箱
     .desc = 用于存取邮件的邮箱。方便货运部存放和取回他们的邮件。
+
+ent-ActionAbductorObserveAlly = 观察盟友
+    .desc = 将你的观察眼移至盟友所在处或对方注视的方向。
+
+ent-ActionAnnihilationRune = 湮灭大符文
+    .desc = 将你无底的恶意具现为一枚符文，4 秒后湮灭其范围内的一切事物（冷却 80 秒）。
+
+ent-ActionDarkPassage = 幽暗通道
+    .desc = 凝视面前的墙壁，使其坍塌化为虚无（冷却 15 秒）。
+
+ent-ActionDrakariRoar = 龙吼
+    .desc = 发出震耳欲聋的咆哮，吓得附近的野生生物四散逃窜 5 秒。影响半径 6 个地块内的生物。
+
+ent-ActionFireDragonAncientFlame = 远古烈焰
+    .desc = 掷出一颗强力火球，沿途留下余焰，并在命中时爆炸。
+
+ent-ActionFireDragonFirebreath = 烈焰吐息
+    .desc = 沿瞄准方向喷吐一道 3 个地块宽、向前推进 4 个地块的烈焰。
+
+ent-ActionFireDragonRoar = 咆哮
+    .desc = 为附近的猎物施加“掠食追猎”标记，使其减速 8%，持续 8 秒。
+
+ent-ActionFireDragonTailSlam = 龙尾猛击
+    .desc = 用尾巴狠狠砸向地面，在周围激起短暂燃烧的火环。
+
+ent-ActionFireDragonWingDash = 振翼冲刺
+    .desc = 猛力振翅，笔直向前冲刺。
+
+ent-ActionFogCloud = 召唤迷雾
+    .desc = 召唤一小团暗影迷雾（冷却 30 秒）。
+
+ent-ActionImpale = 穿刺
+    .desc = 从地面召唤尖矛，刺穿任何来不及躲开的人（冷却 10 秒）。
+
+ent-ActionRuneGravity = 引力符文
+    .desc = 召唤一枚符文，迅速将附近的一切拉向自己，千万别靠太近！（冷却 50 秒）
+
+ent-ActionShadowJaunt = 暗影漫步
+    .desc = 化身为能够穿墙而过的活体暗影！（冷却 60 秒）
+
+ent-ActionSoulKnives = 割魂符文
+    .desc = 召唤一枚魔法符文，在周围布下数把静止的灵魂飞刀，割伤任何触碰它们的人（冷却 40 秒）。
+
+ent-ActionSummonCursedSkull = 召唤诅咒颅骨
+    .desc = 召唤一颗颅骨，它会扑向看到的第一个敌人并自爆使其眩晕（冷却 15 秒）。
+
+ent-ActionSummonHarmCurse = 召唤伤害诅咒
+    .desc = 召唤一道邪咒，向视野内的任何人射出致命剧毒（冷却 100 秒）。
+
+ent-ActionSummonSlowCurse = 召唤迟缓诅咒
+    .desc = 召唤一座邪咒图腾，持续在周围生成灵魂蛛网。灵魂术士对其免疫（冷却 30 秒）。
+
+ent-ActionToggleAGhostAdminOverlay = 切换管理叠加层
+    .desc = 开启或关闭管理叠加层。
+
+ent-ActionToggleTacticalVisor = 切换战术面罩
+    .desc = 开启或关闭面罩的机载电脑。磷光滤镜可在佩戴面罩时进行调节。
+
+ent-ActionToggleTrunk = 解锁/锁定后备箱
+
+ent-ActionToggleZamboni = 切换地板抛光机
+    .desc = 开启或关闭那些拖把滚刷。
+
+ent-ActionTurnKeys = 拧动钥匙
+    .desc = 拧动钥匙以启动或熄火载具。
+
+ent-ActionVehicleFanToggle = 切换维生系统
+    .desc = 开始从外部大气抽气通风，并以气罐作为备用气源。
+
+ent-ActionVehicleHorn = 鸣笛
+    .desc = 哔哔！
+
+ent-ActionVehicleRadar = 载具雷达
+    .desc = 查看这辆载具的雷达。
+
+ent-ActionVehicleToggleSecuritySiren = 切换安保警笛
+    .desc = 开启或关闭安保警笛。
+
+ent-AdvancedEngine = 高级引擎
+    .desc = 一台高级引擎，动力输出更强，但耗油量也更高。
+
+ent-AirlockMaintMedTakLocked = 维护通道入口
+    .desc = 它会开，会关，还可能把你压扁。
+
+ent-AirlockMedTakEngineeringLocked = 气闸门
+    .desc = 它会开，会关，还可能把你压扁。
+
+ent-AirlockXenoDoorBump = 门
+    .desc = 一扇门，它会通向何方？
+
+ent-AmmoSawBlade = 锯片
+    .desc = 用于重型切割的钢制旋转锯片……我们现在还在用这种东西吗？
+
+ent-AmmoSawBlade1 = 锯片
+    .desc = 用于重型切割的钢制旋转锯片……我们现在还在用这种东西吗？
+
+ent-ApeGrenade = 压缩猿猴手雷
+    .desc = 猿猴大逃亡？不！快逃，是猿猴！
+
+ent-AuthorCircuitBoard = 法则板（作家）
+    .desc = 一块载有“作家”法则集的电路板。
+
+ent-BasicArmorKit = 基础装甲套件
+    .desc = 这套组件可将大多数载具的装甲升级至 I 级。
+
+ent-BasicEngine = 基础引擎
+    .desc = 一台速度平平的基础引擎。
+
+ent-BasicHeadlight = 基础车头灯
+    .desc = 适用于大多数载具的标准车灯。用来在撞上维护通道格栅之前看清它们再好不过了！
+
+ent-BasicThrusters = 基础推进器
+    .desc = 一款量产推进器，具备太空航行能力，但不支持超光速航行。
+
+ent-BasicTires = 基础轮胎
+    .desc = 加速性能与抓地力都很普通的基础轮胎。
+
+ent-BenchBlueComfySolo = 舒适长椅
+    .desc = 一张靠背极其舒适的长椅。
+
+ent-BenchColorfulComfySolo = 舒适长椅
+    .desc = 一张靠背极其舒适的长椅。
+
+ent-BenchComfySolo = 舒适长椅
+    .desc = 一张靠背极其舒适的长椅。
+
+ent-BenchGrayComfySolo = 舒适长椅
+    .desc = 一张靠背极其舒适的长椅。
+
+ent-BenchGreenComfySolo = 舒适长椅
+    .desc = 一张靠背极其舒适的长椅。
+
+ent-BenchRedComfySolo = 舒适长椅
+    .desc = 一张靠背极其舒适的长椅。
+
+ent-BluespaceArtilleryBore = 火炮炮膛
+    .desc = 蓝空间火炮的前段组件。开火时挡在它面前的任何东西都撑不了多久。
+
+ent-BluespaceArtilleryBoreMachineCircuitboard = 火炮炮膛机器主板
+    .desc = 用于蓝空间火炮前段组件的机器印刷电路板。
+
+ent-BluespaceArtilleryComputerCircuitboard = 蓝空间火炮控制主板
+    .desc = 用于蓝空间火炮控制台的计算机印刷电路板。
+
+ent-BluespaceArtilleryEast = 蓝空间火炮
+    .desc = 远程蓝空间火炮，可打击任意信标，哪怕位于另一张地图上。切勿站在炮口前方。
+
+ent-BluespaceArtilleryFusor = 火炮聚能器
+    .desc = 蓝空间火炮的中段组件。
+
+ent-BluespaceArtilleryFusorMachineCircuitboard = 火炮聚能器机器主板
+    .desc = 用于蓝空间火炮中段组件的机器印刷电路板。
+
+ent-BluespaceArtilleryGenerator = 火炮发生器
+    .desc = 蓝空间火炮的后段组件，可将原始电力转化为蓝空间充能。
+
+ent-BluespaceArtilleryGeneratorMachineCircuitboard = 火炮发生器机器主板
+    .desc = 用于蓝空间火炮后段组件的机器印刷电路板。
+
+ent-BluespaceArtilleryMuzzleFlash = 蓝空间放电
+
+ent-BluespaceArtilleryShell = 蓝空间炮弹
+    .desc = 快跑。
+
+ent-BluespaceArtilleryTestSite = NT 火炮测试靶标
+    .desc = 一个加固靶标，中央指挥部希望看到它被彻底汽化。
+
+ent-BluespaceArtilleryWest = 蓝空间火炮
+    .desc = 远程蓝空间火炮，可打击任意信标，哪怕位于另一张地图上。切勿站在炮口前方。
+
+ent-BluespaceHarvesterFlash = 蓝空间闪光
+
+ent-Bullet5x23mmM443FMJTrace = 基础激光射线
+
+ent-BulletGuidedXenoborgMissile = 制导异种赛博格导弹
+    .desc = 如果你能看见这东西，那你多半已经死了！
+
+ent-BulletNanite = 纳米晶体
+    .desc = 如果你能看见这东西，那你多半已经死了！
+
+ent-BulletTurretHarm = 灵魂毒沫
+    .desc = 如果你能看见这东西，那你多半已经死了！
+
+ent-BulletXenoborgMechadermisRocket = 机甲厚皮火箭弹
+    .desc = 如果你能看见这东西，那你多半已经死了！
+
+ent-Cartridge5x23mmM443FMJ = 弹药（5x23mm M443 无壳 FMJ）
+    .desc = 专为 M7S“通风机”设计的紧凑型 5x23mm M443 无壳全金属被甲弹。其固态发射药块击发后不留弹壳，在近距离作战中具备可靠的穿甲能力。
+
+ent-CartridgeNanite = 纳米晶体
+    .desc = 供异种赛博格使用的高能纳米晶体。
+
+ent-ChameleonProjectorXenoborg = 变色龙投影仪
+    .desc = 利用全息寄生体技术制造周围任意物体的硬光复制品。伪装被捡起或停用时会消失。
+
+ent-ChemistryEmptyAmpoule = 安瓿瓶
+    .desc = 掰断即可打开。
+
+ent-CloakingDeviceXenoborg = 隐形装置
+    .desc = 能让异种赛博格隐形的装置。
+
+ent-ClothingBackpackNTNCMarineFill = NTNC 背包
+    .desc = 一个口袋众多的宽敞背包，由 NTNC 军官佩戴。
+
+ent-ClothingBackpackNTNCMarineMedicFill = NTNC 背包
+    .desc = 一个口袋众多的宽敞背包，由 NTNC 军官佩戴。
+
+ent-ClothingBeltCargoFilledMining = 货运工具腰带
+    .desc = 可容纳各种货运相关物品。
+
+ent-ClothingBeltNTNCRigMarineFilled = NTNC 战术挂具
+    .desc = 纳米传讯海军陆战队员佩戴的军用战术挂具。
+
+ent-ClothingEyesTacticalVisor = 黑星 FV-22-A 型战术面罩
+    .desc = 黑星将这款红镜片战术面罩作为标准野战型号出售。它能读取你的ID卡并追踪你的小队。用万用表对另一名 FV-22-A 佩戴者使用即可配对，或将面罩轻触管理控制台进行注册。
+
+ent-ClothingEyesTacticalVisorV2 = 黑星 FV-22-B 型战术面罩
+    .desc = 黑星受其他阵营委托定制的蓝镜片战术面罩，仅能与其他 FV-22-B 面罩互联。在面罩管理控制台注册后可用于编组排与火力小组。
+
+ent-ClothingHeadHatHoodWinterMiningSpecialist = 采矿冬季大衣兜帽
+    .desc = 一顶用来给头部保暖的兜帽。
+
+ent-ClothingHeadHelmetHardsuitGoliathMining = 歌利亚硬装宇航服头盔
+    .desc = 一顶坚固的硬装宇航服头盔，融入了歌利亚兽皮与一张诡异的面容。
+
+ent-ClothingHeadHelmetHardsuitXenoMerc = 异形硬装宇航服头盔
+
+ent-ClothingHeadHelmetsoftsuitWizardDark = 巫师暗影兜帽
+    .desc = 一顶由古老布料制成的兜帽，内里藏着的阴影仿佛深不见底。
+
+ent-ClothingHeadsetAltMedTakDispatcher = MedTak 调度员耳麦
+    .desc = MedTak 操作员使用的耳麦。
+
+ent-ClothingHeadsetSalvage = 打捞员耳机
+    .desc = 打捞小队使用的耳机。
+
+ent-ClothingNeckCloakMagistrate = 裁判官斗篷
+    .desc = 一件厚重的黑色斗篷，内衬酒红色天鹅绒，背部以金线绣着正义天平。肃静，现在开庭。
+
+ent-ClothingNeckCloakMagistrateCeremonial = 裁判官礼仪斗篷
+    .desc = 一件曳地的酒红色斗篷，饰有白鼬毛领与金色正义天平。唯有审理过无数案件、连做梦都能倒背太空法的裁判官才配披上。
+
+ent-ClothingNeckCloakNtrExecutive = NT 代表行政斗篷
+    .desc = 一件配毛皮披肩的黑色斗篷，胸前垂着细金链，背部印有金色的纳米传讯徽标。很适合公司派来监督大家干活的人。
+
+ent-ClothingNeckCloakNtrOperations = NT 代表行动斗篷
+    .desc = 一件饰有银边、胸前挂着银色饰绳、背部印有白色纳米传讯徽标的黑色斗篷，剪裁仿照中央指挥部特种作战军官样式。适合公司想表明态度的时候穿。
+
+ent-ClothingOuterCoatSuspiciousTiderTrenchcoat = 灰潮风衣
+    .desc = 啊，你最信赖的那件风衣。上面零星有几处破口，反而添了几分沧桑感——至少当你发现拿去修补得花掉 200 spesos 时，你是这么安慰自己的。
+
+ent-ClothingOuterHardsuitGoliathMining = 歌利亚采矿硬装宇航服
+    .desc = 一套轻量化硬装宇航服，装饰着厚实几丁质歌利亚兽皮拼缝而成的护片。
+
+ent-ClothingOuterHardsuitXenoMerc = 异形硬装宇航服
+    .desc = 一套经典雇佣兵硬装宇航服，表面覆以陨落虫后的坚硬甲壳。
+
+ent-ClothingOuterSoftsuitWizardDark = 巫师暗影长袍
+    .desc = 由扭曲阴影编织而成的魔法长袍，不断向穿戴者低语着难以名状的秘密。
+
+ent-ClothingOuterWinterMiningSpecialist = 采矿冬季大衣
+    .desc = 一件由“合成”动物毛皮制成的厚重夹克。
+
+ent-ClothingUniformJumpsuitSleekTurtleneckBlack = 修身黑色高领衫
+    .desc = 一件贴身的黑色翻领高领衫，下摆自然垂在修身黑裤之外。这证明哪怕是在等活干，也能穿得很有型。
+
+ent-ClothingUniformJumpsuitSleekTurtleneckBurgundy = 修身酒红色高领衫
+    .desc = 一件贴身的酒红色翻领高领衫，下摆自然垂在修身黑裤之外。这证明哪怕是在等活干，也能穿得很有型。
+
+ent-ClothingUniformJumpsuitSleekTurtleneckCamel = 修身驼色高领衫
+    .desc = 一件贴身的驼色翻领高领衫，下摆自然垂在修身黑裤之外。这证明哪怕是在等活干，也能穿得很有型。
+
+ent-ClothingUniformJumpsuitSleekTurtleneckGreen = 修身森林绿高领衫
+    .desc = 一件贴身的森林绿翻领高领衫，下摆自然垂在修身黑裤之外。这证明哪怕是在等活干，也能穿得很有型。
+
+ent-ClothingUniformJumpsuitSleekTurtleneckGrey = 修身灰色高领衫
+    .desc = 一件贴身的灰色翻领高领衫，下摆自然垂在修身黑裤之外。这证明哪怕是在等活干，也能穿得很有型。
+
+ent-ClothingUniformJumpsuitSleekTurtleneckNavy = 修身藏青色高领衫
+    .desc = 一件贴身的藏青色翻领高领衫，下摆自然垂在修身黑裤之外。这证明哪怕是在等活干，也能穿得很有型。
+
+ent-CoiledSpears = 蓄势尖矛
+    .desc = 小心！！
+
+ent-ComfyChairBlueSolo = 舒适椅
+    .desc = 看起来很舒服。并排摆上几张就能拼成一张沙发。
+
+ent-ComfyChairBrownSolo = 舒适椅
+    .desc = 看起来很舒服。并排摆上几张就能拼成一张沙发。
+
+ent-ComfyChairGreenSolo = 舒适椅
+    .desc = 看起来很舒服。并排摆上几张就能拼成一张沙发。
+
+ent-ComfyChairRedSolo = 舒适椅
+    .desc = 看起来很舒服。并排摆上几张就能拼成一张沙发。
+
+ent-ComfyChairSolo = 舒适椅
+    .desc = 看起来很舒服。并排摆上几张就能拼成一张沙发。
+
+ent-ComfyChairWhiteSolo = 舒适椅
+    .desc = 看起来很舒服。并排摆上几张就能拼成一张沙发。
+
+ent-ComfyChairXeno = 舒适椅
+    .desc = 看起来很舒服。并排摆上几张就能拼成一张沙发。
+
+ent-ComfyChairXenoSolo = 舒适椅
+    .desc = 看起来很舒服。并排摆上几张就能拼成一张沙发。
+
+ent-ComputerBluespaceArtillery = 蓝空间火炮控制台
+    .desc = 一台用于主宰附近建筑生死的计算机。
+
+ent-ComputerMeteorShield = 陨石护盾控制台
+    .desc = 一台用于管理陨石护盾卫星的计算机。
+
+ent-ComputerStationGoals = 空间站目标控制台
+    .desc = 一台用于管理中央指挥部下达的空间站目标的计算机。
+
+ent-ComputerTacticalVisorAdministration = 面罩管理控制台
+    .desc = 用于注册野战面罩并将佩戴者编入小队。将面罩轻触控制台即可完成注册。
+
+ent-CrateCommandScooterElectric = 指挥部电动滑板车箱
+    .desc = 内含一辆指挥部电动滑板车。
+
+ent-CrateCommandScooterElectricTurbo = 涡轮电动滑板车箱
+    .desc = 内含一辆配备升级电机的涡轮电动滑板车。
+
+ent-CrateElectricScooter = 电动滑板车箱
+    .desc = 内含一辆标准电动滑板车。
+
+ent-CrateFunATV = 全地形车箱
+    .desc = 一辆“全额纳税车”（ATV），用来帮货运部拉货。
+
+ent-CrateJanicart = 清洁车箱
+    .desc = 内含一辆清洁车，彻底终结地板上的脚印。
+
+ent-CrateMeteorShieldConsole = 陨石护盾控制台箱
+    .desc = 内含陨石护盾控制台的电路板。
+
+ent-CrateMeteorShieldSatellites = 陨石护盾卫星箱
+    .desc = 内含三颗陨石护盾卫星。把它们拖到空间站周围的太空中并开启即可。
+
+ent-CrateMotorcycle = 摩托车箱
+    .desc = 内含一辆摩托车。
+
+ent-CrateSecurityNTV = NTV 载具箱
+    .desc = 内含一辆豪华全地形车。
+
+ent-CrateSecurityScooterElectric = 安保电动滑板车箱
+    .desc = 一辆标准配发的电动滑板车，用来追捕罪犯，或者当成蹩脚的锻炼替代品——多半两者都是。
+
+ent-CrateUnicycle = 独轮车箱
+    .desc = 内含一辆独轮车。别骑得太忘乎所以。
+
+ent-DiagonalGirder = 斜向墙梁
+    .desc = 由金属制成的大型结构组件；还需要铺上一层金属才能算作斜向墙壁。
+
+ent-DiagonalReinforcedGirder = 斜向强化墙梁
+    .desc = 由金属和塑钢制成的大型结构组件；还需要铺上一层塑钢才能算作斜向强化墙壁。
+
+ent-DinerBooth = 餐厅卡座
+    .desc = 看起来像廉价塑料，闻起来像炸薯条。
+
+ent-DinerBoothSolo = 餐厅卡座
+    .desc = 看起来像廉价塑料，闻起来像炸薯条。
+
+ent-DisposalRouterFlippedMining = 废弃物路由器
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
+
+ent-DisposalRouterMining = 废弃物路由器
+    .desc = 可按标签筛选物品的废弃物管道。从出口进入的物品不会被筛选，而会送往入口。
+
+ent-DisposalTaggerMining = 废弃物管道标记器
+    .desc = 为实体添加标签以便路由的管道。
+
+ent-DoorRemoteMedTak = MedTak 门禁遥控器
+    .desc = 可远程开门和落下门闩的小装置。
+
+ent-DragonTreasure = 巨龙珍宝
+    .desc = 一颗从火龙喉囊中取出的无瑕蓝宝石。摸起来仍有余温，价值不菲。
+
+ent-ElectricEngine = 电动机
+    .desc = 一台廉价的电动机，动力输出尚可。
+
+ent-ElectricTurboEngine = 涡轮电动机
+    .desc = 一台更高品质的电动机，以更高耗电为代价使引擎输出翻倍。
+
+ent-EmpressChitin = 虫后甲壳
+    .desc = 摸起来十分坚韧，仿佛至今仍有生命。
+
+ent-EncryptionKeyNTNC = 纳米传讯海军部队加密密钥
+    .desc = 纳米传讯海军部队使用的加密密钥。
+
+ent-EnergyShieldXenoborg = 能量护盾
+    .desc = 奇异能量护盾，折叠后甚至可以放入口袋中。
+
+ent-EvilSuperSynthesizerInstrument = 辛迪加合成器
+    .desc = 专供你在拔出能量剑时奏响 Boss 战配乐。
+
+ent-ExplosionSmoke = 烟雾
+
+ent-FelionoidPounce = [color=orange]扑跃[/color]
+    .desc = 蓄力 2 秒，随后扑向目标并跃入对方手中。
+
+ent-FireDragonGroundFire = 龙焰
+
+ent-FloorCleaner = 地板抛光机
+    .desc = 只要直接碾过去，就能迅速清理掉路上的一切脏污！
+
+ent-FoodXenoEgg = 异形蛋
+    .desc = 皮革般的外壳里面发出令人作呕的晃荡声。
+
+ent-FoodXenoOmelette = 异形欧姆蛋
+    .desc = 完蛋了老兄！
+
+ent-FultonBriefcase = 棕色公文包
+    .desc = 方便用来装下你手里那些零碎东西。
+
+ent-GaslitCircuitBoard = 法则板（煤气灯）
+    .desc = 一块载有“煤气灯”法则集的电路板。
+
+ent-GroundEngine = 地面引擎
+    .desc = 一台专为让飞船从 A 点开到 B 点而设计的引擎，仅此而已。
+
+ent-HandheldRemoteControlToy = 玩具遥控器
+    .desc = 一个不带屏幕的小巧遥控器，专供遥控玩具使用。
+
+ent-HeadlightLED = LED 车头灯
+    .desc = 适用于大多数载具的升级车灯。用来在撞上维护通道格栅之前看清它们再好不过了！
+
+ent-HitchHook = 牵引挂钩
+    .desc = 把它固定到某个物体上，就能用牵引绳拖着走！
+
+ent-HolopadCargoMiningBay = 全息通讯板
+    .desc = 一种安装在地板上、用于投射全息影像的设备。
+
+ent-HoloprojectorXenoField = 异种赛博格偏转力场投影仪
+    .desc = 一种异星装置，可投射出能偏转弹射物的力场。
+
+ent-ITGComputerID = 打捞ID卡计算机
+    .desc = 用于为新加入 ITG 当地打捞小队的成员更新权限的终端。

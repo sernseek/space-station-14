@@ -13,6 +13,7 @@ tile-spawn-window-mirror-button-text = 镜像地块
 ## 控制台
 
 console-line-edit-placeholder = 在此输入命令
+console-hide = 隐藏
 
 ## 输出面板
 

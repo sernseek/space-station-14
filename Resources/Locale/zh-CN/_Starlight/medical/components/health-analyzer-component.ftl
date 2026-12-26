@@ -90,3 +90,13 @@ starlight-health-analyzer-abnormality-catatonic = [bold]木僵[/bold]
 starlight-health-analyzer-abnormality-hollow = [bold]空洞化[/bold]
 
 starlight-health-analyzer-abnormality-extreme-bleeding = 严重出血
+
+starlight-health-analyzer-window-entity-battery-text = 电池电量
+
+starlight-health-analyzer-abnormality-out-of-power = [bold]电量耗尽[/bold]
+
+starlight-health-analyzer-abnormality-no-power-cell = [bold]无动力电池[/bold]
+
+starlight-health-analyzer-abnormality-system-locked = [bold]系统已锁定[/bold]
+
+starlight-health-analyzer-abnormality-requires-reboot = [bold]需要重启[/bold]

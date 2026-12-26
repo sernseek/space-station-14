@@ -519,7 +519,7 @@ uplink-business-card-name = 辛迪加名片
 uplink-business-card-desc = 一张可以交给他人、证明你与辛迪加有染的名片，也可留在犯罪现场嘲弄侦探。最多只能购买三张。
 
 uplink-fake-mindshield-name = 伪造心灵护盾
-uplink-fake-mindshield-desc = 一枚可切换的植入物，开启后能模仿真正心灵护盾发出的信号，骗过对应 HUD，使其以为你装有心灵护盾。（不附赠纳米传讯品牌植入器。）
+uplink-fake-mindshield-desc = 一枚可切换的植入物，开启后能模仿真正心灵护盾发出的信号，骗过对应 HUD，使其以为你装有心灵护盾。（不附赠纳米传讯品牌植入器。）注射后该植入物默认处于关闭状态。
 
 uplink-contraband-lighter-name = 违禁打火机盒
 uplink-contraband-lighter-desc = 一个保证内含辛迪加品牌打火机的神秘盒子。无需燃料。
@@ -542,7 +542,7 @@ uplink-travel-camera-desc = 用你的摄影技巧和完全合法的相机闪光�
 
 uplink-hijack-beacon-name = 劫持信标
 
-uplink-hijack-beacon-desc = 辛迪加品牌的劫持信标，专为绕过纳米传讯品牌自动贸易站防火墙而设计。需要200秒才能生效，贸易站会宣布自己正被黑客入侵，因此请做好相应准备。
+uplink-hijack-beacon-desc = 辛迪加品牌的劫持信标，专为绕过 ITG 品牌自动贸易站的防火墙而设计。需要 360 秒才能生效，且必须放置在采购或销售托盘上；贸易站会广播自己正被黑客入侵，请做好相应准备。
 
 uplink-syndimov-law-name = 辛迪加法条电路套件
 

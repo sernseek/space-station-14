@@ -253,10 +253,12 @@ secure-terminal-unlock-escape-pods-name = 解锁逃生舱
 
 secure-terminal-unlock-escape-pods-desc = 逃生舱将被解锁，船员可自行发射。
 
-secure-terminal-unlock-escape-pods-announcement = 指挥部已授权使用撤离舱进行撤离
+secure-terminal-unlock-escape-pods-announcement = 指挥部已授权使用逃生舱进行撤离。逃生舱将在 1 分钟后准备就绪并可发射。
 
 secure-terminal-ui-veto = 否决
 
 secure-terminal-insufficient-funds = 资金不足。需要：{ $fee }₡
 
 secure-terminal-fee-held = 已暂扣 { $fee }₡，等待授权。
+
+secure-terminal-executive-authority-name = 最高行政层

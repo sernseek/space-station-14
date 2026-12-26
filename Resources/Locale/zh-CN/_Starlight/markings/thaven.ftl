@@ -223,3 +223,55 @@ marking-ThavenTailStub-stub2 = 条纹
 marking-ThavenTailThresher = 长尾鲨尾
 marking-ThavenTailThresher-thresher1 = 尾巴
 marking-ThavenTailThresher-thresher2 = 条纹
+
+marking-UndergarmentBottomBriefsThaven = 三角裤
+
+marking-UndergarmentBottomBriefsThaven-briefs = 内裤
+
+marking-UndergarmentBottomBoxersThaven = 平角裤
+
+marking-UndergarmentBottomBoxersThaven-boxers = 内裤
+
+marking-UndergarmentBottomLowridersThaven = 低腰内裤
+
+marking-UndergarmentBottomLowridersThaven-lowriders = 内裤
+
+marking-UndergarmentBottomSatinThaven = 缎面内裤
+
+marking-UndergarmentBottomSatinThaven-satin = 内裤
+
+marking-UndergarmentBottomTangaThaven = 坦加内裤
+
+marking-UndergarmentBottomTangaThaven-tanga = 内裤
+
+marking-UndergarmentTopBinderThaven = 束胸
+
+marking-UndergarmentTopBinderThaven-binder = 束胸
+
+marking-UndergarmentTopBraClassicThaven = 胸罩
+
+marking-UndergarmentTopBraClassicThaven-classic = 胸罩
+
+marking-UndergarmentTopSportsbraThaven = 运动胸罩
+
+marking-UndergarmentTopSportsbraThaven-sports = 胸罩
+
+marking-UndergarmentTopBraStraplessThaven = 无肩带胸罩
+
+marking-UndergarmentTopBraStraplessThaven-strapless = 胸罩
+
+marking-UndergarmentTopUndershirtThaven = 汗衫
+
+marking-UndergarmentTopUndershirtThaven-undershirt = 汗衫
+
+marking-UndergarmentTopGrossSleevelessThaven = 背心（邋遢）
+
+marking-UndergarmentTopGrossSleevelessThaven-grosssleeveless = 背心
+
+marking-UndergarmentTopNanotrasenThaven = 汗衫（纳米传讯）
+
+marking-UndergarmentTopNanotrasenThaven-nanotrasen = 汗衫
+
+marking-UndergarmentTopRolledThaven = 汗衫（短款）
+
+marking-UndergarmentTopRolledThaven-rolledundershirt = 汗衫

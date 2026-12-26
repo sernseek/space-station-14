@@ -83,3 +83,5 @@ store-category-salvage-cybernetics = 赛博改造
 store-category-mining-equipment = 装备
 
 store-category-mining-consumeables = 消耗品
+
+store-category-vehicles = 载具

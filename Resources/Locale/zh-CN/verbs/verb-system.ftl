@@ -37,3 +37,5 @@ verb-common-close-ui = 关闭界面
 verb-common-open-ui = 打开界面
 verb-common-enter = 进入
 verb-common-exit = 退出
+
+verb-categories-select-target = 设置目标

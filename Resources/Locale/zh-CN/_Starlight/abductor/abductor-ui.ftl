@@ -90,3 +90,9 @@ abductor-victim-none = 受害者：[color=red]无[/color]
 abductor-need-armor = [color=red][font size=16]你需要接入绑架者护甲！[/font][/color]
 
 abductor-console-balance = 余额：{ $balance }
+
+abductor-need-armor-header = [color=red][font size=16]你需要连接绑架者护甲！[/font][/color]
+
+abductor-need-armor-body = 对此控制台使用护甲以进行连接。
+    连接后，你可在此切换护甲模式。
+    锁定护甲后，在解锁前将无法穿戴或脱下该护甲。

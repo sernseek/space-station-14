@@ -34,3 +34,17 @@ construction-recipe-cell-bars-gate = 牢房栏杆（闸门）
 construction-recipe-cell-bars-broken = 牢房栏杆（破损）
 
 construction-recipe-floor-light = 地面灯
+
+construction-recipe-shuttle-window-diagonal = 穿梭机窗户（斜向）
+
+construction-recipe-mining-window-diagonal = 采矿穿梭机窗户（斜向）
+
+construction-recipe-mining-window = 采矿穿梭机窗户
+
+construction-recipe-mining-wall = 采矿穿梭机墙
+
+construction-recipe-diagonal-mining-wall = 采矿穿梭机墙（斜向）
+
+construction-recipe-diagonal-reinforced-wall = 强化墙（斜向）
+
+construction-recipe-diagonal-solid-wall = 实心墙（斜向）

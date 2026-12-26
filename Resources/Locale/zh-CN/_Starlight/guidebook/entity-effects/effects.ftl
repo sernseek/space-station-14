@@ -19,3 +19,17 @@ entity-effect-guidebook-regrow-doll-shell =
         [1] 重新生长
         *[other] 重新生长
     } 一片壳体
+
+entity-effect-guidebook-percent-health-change =
+    { $chance ->
+        [1] { $healsordeals ->
+            [heals] 均匀治疗
+            [deals] 均匀造成
+            *[both] 均匀改变生命值
+        }
+        *[other] { $healsordeals ->
+            [heals] 均匀治疗
+            [deals] 均匀造成
+            *[both] 均匀改变生命值
+        }
+    }：{ $changes }

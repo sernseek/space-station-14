@@ -48,3 +48,7 @@ ghost-own-sprite-hidden = 你的幽灵已隐藏。
 ghost-own-sprite-shown = 你的幽灵可见。
 
 ghost-own-sprite-always-visible = 你的幽灵已设为始终可见，无法隐藏。
+
+ghost-gui-respawn-button = 重生
+
+ghost-gui-shift-time = 班次时长：{$hours}小时{$minutes}分钟

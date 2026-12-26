@@ -3,7 +3,7 @@
 
 ## 紧急维护通道权限
 
-[bold]召集人：任意两名[/bold] [color=#fcdf03]指挥部[/color]成员。
+[bold]召集人：以下任意两人：[/bold] [color=#fcdf03]指挥部[/color]成员或[color=#00a2ff]空间站AI[/color]。
 
 [bold]条件：[/bold]紧急情况需要船员能在空间站内自由通行，例如引擎失控时，或战争期间已发布德尔塔警报时。
 
@@ -11,11 +11,11 @@
 
 [bold]终止条件：[/bold]紧急情况不再需要大范围维护通道或外部通行权限。
 
-[bold]终止人：[/bold]任意[color=#fcdf03]指挥部[/color]成员。
+[bold]终止人：[/bold]任意[color=#fcdf03]指挥部[/color]成员或[color=#00a2ff]空间站AI[/color]。
 
 ## 全站紧急通行权限
 
-[bold]召集人：任意两名[/bold] [color=#fcdf03]指挥部[/color]成员。
+[bold]召集人：以下任意两人：[/bold] [color=#fcdf03]指挥部[/color]成员或[color=#00a2ff]空间站AI[/color]。
 
 [bold]条件：[/bold]紧急情况需要船员能在空间站内自由通行，例如引擎失控时，或战争期间已发布德尔塔警报时。
 
@@ -23,7 +23,7 @@
 
 [bold]终止条件：[/bold]紧急情况已结束。
 
-[bold]终止人：[/bold]任意[color=#fcdf03]指挥部[/color]成员。
+[bold]终止人：[/bold]任意[color=#fcdf03]指挥部[/color]成员或[color=#00a2ff]空间站AI[/color]。
 
 ## ITG 打捞队
 
@@ -43,7 +43,7 @@
 
 ## 自毁密码
 
-[bold]召集人：以下任意两人：[/bold] [color=#fcdf03]舰长[/color]、[color=#ff4242]安保主管[/color]或[color=#2253b5]纳米传讯代表[/color]加任意一名[color=#fcdf03]指挥部[/color]成员 [bold]或[/bold] [color=#fcdf03]舰长[/color]或[color=#2253b5]纳米传讯代表[/color]加任意三名[color=#fcdf03]指挥部[/color]成员，且须经[color=#86d420]中央指挥部[/color]批准。
+[bold]召集人：[/bold][color=#fcdf03]舰长[/color]与[color=#2253b5]纳米传讯代表[/color]双方 [bold]或以下任意两人：[/bold] [color=#fcdf03]舰长[/color]、[color=#ff4242]安保主管[/color]或[color=#2253b5]纳米传讯代表[/color]加任意一名[color=#fcdf03]指挥部[/color]成员 [bold]或[/bold] [color=#fcdf03]舰长[/color]或[color=#2253b5]纳米传讯代表[/color]加任意三名[color=#fcdf03]指挥部[/color]成员，且须经[color=#86d420]中央指挥部[/color]批准。
 
 [bold]启用时间：[/bold]30 秒。
 

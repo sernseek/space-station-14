@@ -16,3 +16,5 @@ borg-slot-modules-empty = 模块
 borg-slot-powercell-empty = 电池
 borg-slot-inflatable-door-empty = 充气门
 borg-slot-inflatable-wall-empty = 充气墙
+
+borg-slot-xenoborg-crystal-empty = 异星赛博格水晶

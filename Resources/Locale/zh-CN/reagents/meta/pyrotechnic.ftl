@@ -18,3 +18,7 @@ reagent-desc-welding-fuel = 焊工用它来焊接。
 
 reagent-name-fluorosurfactant = 氟表面活性剂
 reagent-desc-fluorosurfactant = 一种全氟磺酸，与水混合时会形成泡沫。
+
+reagent-name-xenoborg-oil = 异种赛博格油
+
+reagent-desc-xenoborg-oil = 一种轻质油，用于让有机生命滑倒并燃烧。

@@ -61,12 +61,12 @@
     </ColorBox>
     <ColorBox Color="#784a4a">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        典狱长与枪炮军士
+        典狱长或枪炮军士
       </Box>
     </ColorBox>
     <ColorBox Color="#784a4a">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        典狱长与枪炮军士
+        典狱长或枪炮军士
       </Box>
     </ColorBox>
     <ColorBox>
@@ -86,12 +86,12 @@
     </ColorBox>
     <ColorBox Color="#784a4a">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        典狱长与枪炮军士
+        典狱长或枪炮军士
       </Box>
     </ColorBox>
     <ColorBox Color="#784a4a">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        典狱长与枪炮军士
+        典狱长或枪炮军士
       </Box>
     </ColorBox>
     <ColorBox>
@@ -116,7 +116,7 @@
     </ColorBox>
     <ColorBox Color="#784a4a">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        典狱长与枪炮军士
+        典狱长或枪炮军士
       </Box>
     </ColorBox>
     <ColorBox>
@@ -126,17 +126,17 @@
     </ColorBox>
     <ColorBox Color="#725225">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        相关部门主管与舰长
+        相关部门主管连同舰长
       </Box>
     </ColorBox>
     <ColorBox Color="#725225">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        相关部门主管与舰长
+        相关部门主管连同舰长
       </Box>
     </ColorBox>
     <ColorBox Color="#2d5234">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        舰长与中央指挥部
+        舰长连同中央指挥部
       </Box>
     </ColorBox>
     <ColorBox Color="#6e2d2d">
@@ -151,22 +151,22 @@
     </ColorBox>
     <ColorBox Color="#2d5234">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        相关部门主管与中央指挥部
+        相关部门主管连同中央指挥部
       </Box>
     </ColorBox>
     <ColorBox Color="#2d5234">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        相关部门主管与中央指挥部
+        相关部门主管连同中央指挥部
       </Box>
     </ColorBox>
     <ColorBox Color="#2d5234">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        舰长与中央指挥部
+        舰长连同中央指挥部
       </Box>
     </ColorBox>
     <ColorBox Color="#725225">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        安保主管与舰长
+        安保主管连同舰长
       </Box>
     </ColorBox>
   </Table>

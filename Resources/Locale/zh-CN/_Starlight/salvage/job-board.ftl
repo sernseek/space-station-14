@@ -59,3 +59,11 @@ bounty-description-salvage-weapons = 有关Finka、马卡洛夫和莫辛的研�
 bounty-description-salvage-mop = ITG的保洁团队已被ATS和穿梭机上激增的脏乱压垮了，要么别再邋遢，要么给他们弄把拖把！
 
 bounty-description-salvage-protolathe = 当地一家瓦肯生产中心缺少一件核心技术，无法生产更多模组套件。帮他们，就是帮我们！
+
+salv-job-board-name-BountySalvageXeno = 蜂巢异种尸体
+
+salv-job-board-name-BountySalvageXenoOmelette = 异种煎蛋卷
+
+bounty-description-salvage-xenos = ITG 需要来自蜂巢的击杀证明。不管是幼虫还是猎手，把尸体带回来就行。
+
+bounty-description-salvage-xeno-omelette = 当地设施协调员饿坏了，给他们弄一顿永生难忘的大餐吧。
